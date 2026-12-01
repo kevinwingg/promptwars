@@ -25,7 +25,7 @@ flowchart TD
 # 1. Create Python 3.11 virtual environment and install dependencies
 python -m venv .venv
 # Windows: .venv\Scripts\activate  |  Linux/macOS: source .venv/bin/activate
-pip install -r requirements.txt
+pip install -r requirements-full.txt  # or requirements.txt for lightweight Streamlit Cloud deploy
 
 # 2. Run the complete end-to-end demo (data + georef eval + pipeline)
 make demo

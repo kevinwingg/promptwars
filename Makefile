@@ -15,7 +15,7 @@ help:
 	@echo "  make clean           - Remove generated outputs"
 
 setup:
-	$(PYTHON) -m pip install -r requirements.txt
+	$(PYTHON) -m pip install -r requirements-full.txt
 
 data:
 	$(PYTHON) -m scripts.generate_sample_data
