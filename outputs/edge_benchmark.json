@@ -1,0 +1,13 @@
+{
+  "device": "cpu",
+  "model": "SiameseUNet (64x64 dual patch)",
+  "pytorch_cpu_latency_ms": 11.537,
+  "pytorch_cpu_fps": 86.68,
+  "onnxruntime_cpu_latency_ms": 3.55,
+  "onnxruntime_cpu_fps": 281.72,
+  "jetson_notes": {
+    "target_hardware": "NVIDIA Jetson Orin Nano / NX (TensorRT FP16 + frame_skip=3)",
+    "expected_end_to_end_fps": ">= 15 FPS (effective >= 45 FPS with N=3 frame skipping + optical-flow/ByteTrack)",
+    "int8_calibration_note": "Use 200-frame VisDrone validation calibration cache for TensorRT INT8."
+  }
+}

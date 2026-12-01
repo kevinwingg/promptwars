@@ -1,0 +1,965 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-000",
+        "name": "Ave -480m (0)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37476270852842,
+            29.756069667661897
+          ],
+          [
+            -95.37228135426886,
+            29.75606973746763
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-001",
+        "name": "Ave -480m (1)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37228135426886,
+            29.75606973746763
+          ],
+          [
+            -95.3698,
+            29.756069760736217
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-002",
+        "name": "Ave -480m (2)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.756069760736217
+          ],
+          [
+            -95.36731864573112,
+            29.75606973746763
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-003",
+        "name": "Ave -480m (3)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36731864573112,
+            29.75606973746763
+          ],
+          [
+            -95.36483729147156,
+            29.756069667661897
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-004",
+        "name": "Ave -240m (4)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37476281521343,
+            29.758234787637157
+          ],
+          [
+            -95.37228140761135,
+            29.75823485744899
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-005",
+        "name": "Ave -240m (5)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37228140761135,
+            29.75823485744899
+          ],
+          [
+            -95.3698,
+            29.7582348807196
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-006",
+        "name": "Ave -240m (6)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.7582348807196
+          ],
+          [
+            -95.36731859238863,
+            29.75823485744899
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-007",
+        "name": "Ave -240m (7)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36731859238863,
+            29.75823485744899
+          ],
+          [
+            -95.36483718478658,
+            29.75823478763716
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-008",
+        "name": "Ave +0m (8)",
+        "road_type": "primary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 50.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37476292190301,
+            29.760399906909438
+          ],
+          [
+            -95.37228146095616,
+            29.760399976727356
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-009",
+        "name": "Ave +0m (9)",
+        "road_type": "primary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 50.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37228146095616,
+            29.760399976727356
+          ],
+          [
+            -95.3698,
+            29.760400000000004
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-010",
+        "name": "Ave +0m (10)",
+        "road_type": "primary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 50.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.760400000000004
+          ],
+          [
+            -95.36731853904384,
+            29.760399976727356
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-011",
+        "name": "Ave +0m (11)",
+        "road_type": "primary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 50.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36731853904384,
+            29.760399976727356
+          ],
+          [
+            -95.36483707809698,
+            29.760399906909438
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-012",
+        "name": "Ave +240m (12)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37476302859717,
+            29.762565025472504
+          ],
+          [
+            -95.37228151430324,
+            29.762565095296527
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-013",
+        "name": "Ave +240m (13)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37228151430324,
+            29.762565095296527
+          ],
+          [
+            -95.3698,
+            29.762565118571196
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-014",
+        "name": "Ave +240m (14)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.762565118571196
+          ],
+          [
+            -95.36731848569676,
+            29.76256509529652
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-015",
+        "name": "Ave +240m (15)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36731848569676,
+            29.76256509529652
+          ],
+          [
+            -95.36483697140282,
+            29.762565025472504
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-016",
+        "name": "Ave +480m (16)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37476313529592,
+            29.764730143320158
+          ],
+          [
+            -95.37228156765262,
+            29.764730213150266
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-017",
+        "name": "Ave +480m (17)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37228156765262,
+            29.764730213150266
+          ],
+          [
+            -95.3698,
+            29.76473023642696
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-018",
+        "name": "Ave +480m (18)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.76473023642696
+          ],
+          [
+            -95.36731843234736,
+            29.764730213150266
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-019",
+        "name": "Ave +480m (19)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36731843234736,
+            29.764730213150266
+          ],
+          [
+            -95.36483686470405,
+            29.764730143320158
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-020",
+        "name": "St -480m (20)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37476270852842,
+            29.756069667661897
+          ],
+          [
+            -95.37476281521343,
+            29.758234787637157
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-021",
+        "name": "St -480m (21)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37476281521343,
+            29.758234787637157
+          ],
+          [
+            -95.37476292190301,
+            29.760399906909438
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-022",
+        "name": "St -480m (22)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37476292190301,
+            29.760399906909438
+          ],
+          [
+            -95.37476302859717,
+            29.762565025472504
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-023",
+        "name": "St -480m (23)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37476302859717,
+            29.762565025472504
+          ],
+          [
+            -95.37476313529592,
+            29.764730143320158
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-024",
+        "name": "St -240m (24)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37228135426886,
+            29.75606973746763
+          ],
+          [
+            -95.37228140761135,
+            29.75823485744899
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-025",
+        "name": "St -240m (25)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37228140761135,
+            29.75823485744899
+          ],
+          [
+            -95.37228146095616,
+            29.760399976727356
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-026",
+        "name": "St -240m (26)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37228146095616,
+            29.760399976727356
+          ],
+          [
+            -95.37228151430324,
+            29.762565095296527
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-027",
+        "name": "St -240m (27)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37228151430324,
+            29.762565095296527
+          ],
+          [
+            -95.37228156765262,
+            29.764730213150266
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-028",
+        "name": "St +0m (28)",
+        "road_type": "primary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 50.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.756069760736217
+          ],
+          [
+            -95.3698,
+            29.7582348807196
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-029",
+        "name": "St +0m (29)",
+        "road_type": "primary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 50.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.7582348807196
+          ],
+          [
+            -95.3698,
+            29.760400000000004
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-030",
+        "name": "St +0m (30)",
+        "road_type": "primary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 50.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.760400000000004
+          ],
+          [
+            -95.3698,
+            29.762565118571196
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-031",
+        "name": "St +0m (31)",
+        "road_type": "primary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 50.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.762565118571196
+          ],
+          [
+            -95.3698,
+            29.76473023642696
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-032",
+        "name": "St +240m (32)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36731864573112,
+            29.75606973746763
+          ],
+          [
+            -95.36731859238863,
+            29.75823485744899
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-033",
+        "name": "St +240m (33)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36731859238863,
+            29.75823485744899
+          ],
+          [
+            -95.36731853904384,
+            29.760399976727356
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-034",
+        "name": "St +240m (34)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36731853904384,
+            29.760399976727356
+          ],
+          [
+            -95.36731848569676,
+            29.76256509529652
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-035",
+        "name": "St +240m (35)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36731848569676,
+            29.76256509529652
+          ],
+          [
+            -95.36731843234736,
+            29.764730213150266
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-036",
+        "name": "St +480m (36)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36483729147156,
+            29.756069667661897
+          ],
+          [
+            -95.36483718478658,
+            29.75823478763716
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-037",
+        "name": "St +480m (37)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36483718478658,
+            29.75823478763716
+          ],
+          [
+            -95.36483707809698,
+            29.760399906909438
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-038",
+        "name": "St +480m (38)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36483707809698,
+            29.760399906909438
+          ],
+          [
+            -95.36483697140282,
+            29.762565025472504
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "R-039",
+        "name": "St +480m (39)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36483697140282,
+            29.762565025472504
+          ],
+          [
+            -95.36483686470405,
+            29.764730143320158
+          ]
+        ]
+      }
+    }
+  ]
+}

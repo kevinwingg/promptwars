@@ -1,0 +1,85 @@
+{
+  "synthetic": true,
+  "target_mean_error_m": 10.0,
+  "target_met_raw": true,
+  "target_met_tuned": true,
+  "estimated_boresight_bias_deg": {
+    "yaw_deg": -0.75,
+    "pitch_deg": 0.75
+  },
+  "tuning_notes": "Estimated systematic gimbal yaw/pitch boresight offset via Ground Control Points (GCPs) and applied per-track 2D ENU Kalman smoothing with slant-range/off-nadir uncertainty weighting.",
+  "raw_metrics": {
+    "count": 2202,
+    "mean_error_m": 4.283,
+    "rmse_m": 5.262,
+    "median_error_m": 3.521,
+    "p90_error_m": 8.15,
+    "pct_within_10m": 94.55
+  },
+  "tuned_metrics": {
+    "count": 2202,
+    "mean_error_m": 1.735,
+    "rmse_m": 2.258,
+    "median_error_m": 1.367,
+    "p90_error_m": 3.4,
+    "pct_within_10m": 99.64
+  },
+  "by_altitude": [
+    {
+      "altitude_m": 60.0,
+      "raw_mean_m": 3.254,
+      "tuned_mean_m": 1.101
+    },
+    {
+      "altitude_m": 90.0,
+      "raw_mean_m": 3.778,
+      "tuned_mean_m": 1.445
+    },
+    {
+      "altitude_m": 120.0,
+      "raw_mean_m": 3.873,
+      "tuned_mean_m": 1.839
+    },
+    {
+      "altitude_m": 150.0,
+      "raw_mean_m": 4.629,
+      "tuned_mean_m": 1.912
+    },
+    {
+      "altitude_m": 180.0,
+      "raw_mean_m": 5.476,
+      "tuned_mean_m": 2.128
+    }
+  ],
+  "by_off_nadir": [
+    {
+      "off_nadir_deg": 0.0,
+      "raw_mean_m": 2.907,
+      "tuned_mean_m": 1.288
+    },
+    {
+      "off_nadir_deg": 15.0,
+      "raw_mean_m": 3.472,
+      "tuned_mean_m": 1.532
+    },
+    {
+      "off_nadir_deg": 30.0,
+      "raw_mean_m": 3.254,
+      "tuned_mean_m": 1.175
+    },
+    {
+      "off_nadir_deg": 45.0,
+      "raw_mean_m": 4.568,
+      "tuned_mean_m": 1.983
+    },
+    {
+      "off_nadir_deg": 55.0,
+      "raw_mean_m": 6.826,
+      "tuned_mean_m": 2.563
+    }
+  ],
+  "plots": {
+    "altitude_plot": "C:\\Users\\kevin\\.gemini\\antigravity\\scratch\\disasteriq\\outputs\\georef_error_vs_altitude.png",
+    "off_nadir_plot": "C:\\Users\\kevin\\.gemini\\antigravity\\scratch\\disasteriq\\outputs\\georef_error_vs_offnadir.png"
+  }
+}

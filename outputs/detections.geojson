@@ -1,0 +1,4149 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36961038510361,
+          29.7602288411831
+        ]
+      },
+      "properties": {
+        "object_class": "truck",
+        "bbox": [
+          642.0,
+          214.0,
+          684.0,
+          276.0
+        ],
+        "confidence": 0.82,
+        "track_id": 1,
+        "latitude": 29.7602288411831,
+        "longitude": -95.36961038510361,
+        "timestamp": "2026-12-01T09:00:00.000Z",
+        "frame_index": 0,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 6.45,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36930487738243,
+          29.760467221108442
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          586.0,
+          0.0,
+          622.0,
+          18.0
+        ],
+        "confidence": 0.811,
+        "track_id": 2,
+        "latitude": 29.760467221108442,
+        "longitude": -95.36930487738243,
+        "timestamp": "2026-12-01T09:00:00.100Z",
+        "frame_index": 1,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 7.98,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36960980673298,
+          29.760228677614997
+        ]
+      },
+      "properties": {
+        "object_class": "truck",
+        "bbox": [
+          642.0,
+          262.0,
+          684.0,
+          326.0
+        ],
+        "confidence": 0.823,
+        "track_id": 1,
+        "latitude": 29.760228677614997,
+        "longitude": -95.36960980673298,
+        "timestamp": "2026-12-01T09:00:00.100Z",
+        "frame_index": 1,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 4.48,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3693038006917,
+          29.76046740719157
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          586.0,
+          22.0,
+          622.0,
+          60.0
+        ],
+        "confidence": 0.85,
+        "track_id": 2,
+        "latitude": 29.76046740719157,
+        "longitude": -95.3693038006917,
+        "timestamp": "2026-12-01T09:00:00.200Z",
+        "frame_index": 2,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 5.57,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3696087963545,
+          29.760228628821746
+        ]
+      },
+      "properties": {
+        "object_class": "truck",
+        "bbox": [
+          642.0,
+          310.0,
+          684.0,
+          376.0
+        ],
+        "confidence": 0.825,
+        "track_id": 1,
+        "latitude": 29.760228628821746,
+        "longitude": -95.3696087963545,
+        "timestamp": "2026-12-01T09:00:00.200Z",
+        "frame_index": 2,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.59,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36930214235075,
+          29.760467372212695
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          586.0,
+          64.0,
+          624.0,
+          102.0
+        ],
+        "confidence": 0.855,
+        "track_id": 2,
+        "latitude": 29.760467372212695,
+        "longitude": -95.36930214235075,
+        "timestamp": "2026-12-01T09:00:00.300Z",
+        "frame_index": 3,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 4.49,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36960732346137,
+          29.760228704450437
+        ]
+      },
+      "properties": {
+        "object_class": "truck",
+        "bbox": [
+          642.0,
+          360.0,
+          684.0,
+          426.0
+        ],
+        "confidence": 0.825,
+        "track_id": 1,
+        "latitude": 29.760228704450437,
+        "longitude": -95.36960732346137,
+        "timestamp": "2026-12-01T09:00:00.300Z",
+        "frame_index": 3,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.06,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36930083820364,
+          29.760467233863185
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          586.0,
+          108.0,
+          624.0,
+          146.0
+        ],
+        "confidence": 0.855,
+        "track_id": 2,
+        "latitude": 29.760467233863185,
+        "longitude": -95.36930083820364,
+        "timestamp": "2026-12-01T09:00:00.400Z",
+        "frame_index": 4,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.84,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36960649718101,
+          29.76022880215153
+        ]
+      },
+      "properties": {
+        "object_class": "truck",
+        "bbox": [
+          640.0,
+          410.0,
+          682.0,
+          480.0
+        ],
+        "confidence": 0.831,
+        "track_id": 1,
+        "latitude": 29.76022880215153,
+        "longitude": -95.36960649718101,
+        "timestamp": "2026-12-01T09:00:00.400Z",
+        "frame_index": 4,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.71,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36929943207727,
+          29.76046711145646
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          586.0,
+          150.0,
+          624.0,
+          190.0
+        ],
+        "confidence": 0.859,
+        "track_id": 2,
+        "latitude": 29.76046711145646,
+        "longitude": -95.36929943207727,
+        "timestamp": "2026-12-01T09:00:00.500Z",
+        "frame_index": 5,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.41,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36960521708374,
+          29.760229034994506
+        ]
+      },
+      "properties": {
+        "object_class": "truck",
+        "bbox": [
+          638.0,
+          462.0,
+          682.0,
+          532.0
+        ],
+        "confidence": 0.835,
+        "track_id": 1,
+        "latitude": 29.760229034994506,
+        "longitude": -95.36960521708374,
+        "timestamp": "2026-12-01T09:00:00.500Z",
+        "frame_index": 5,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.45,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36929798533305,
+          29.760467396660353
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          584.0,
+          194.0,
+          622.0,
+          234.0
+        ],
+        "confidence": 0.859,
+        "track_id": 2,
+        "latitude": 29.760467396660353,
+        "longitude": -95.36929798533305,
+        "timestamp": "2026-12-01T09:00:00.600Z",
+        "frame_index": 6,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.09,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36960382469863,
+          29.760229383549007
+        ]
+      },
+      "properties": {
+        "object_class": "truck",
+        "bbox": [
+          636.0,
+          514.0,
+          680.0,
+          586.0
+        ],
+        "confidence": 0.838,
+        "track_id": 1,
+        "latitude": 29.760229383549007,
+        "longitude": -95.36960382469863,
+        "timestamp": "2026-12-01T09:00:00.600Z",
+        "frame_index": 6,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.26,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3692964394175,
+          29.760467448579472
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          584.0,
+          238.0,
+          622.0,
+          280.0
+        ],
+        "confidence": 0.863,
+        "track_id": 2,
+        "latitude": 29.760467448579472,
+        "longitude": -95.3692964394175,
+        "timestamp": "2026-12-01T09:00:00.700Z",
+        "frame_index": 7,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.86,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.37001314071568,
+          29.76065887885877
+        ]
+      },
+      "properties": {
+        "object_class": "bus",
+        "bbox": [
+          4.0,
+          656.0,
+          54.0,
+          720.0
+        ],
+        "confidence": 0.889,
+        "track_id": 3,
+        "latitude": 29.76065887885877,
+        "longitude": -95.37001314071568,
+        "timestamp": "2026-12-01T09:00:00.700Z",
+        "frame_index": 7,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 7.23,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36960228104917,
+          29.76022955619992
+        ]
+      },
+      "properties": {
+        "object_class": "truck",
+        "bbox": [
+          634.0,
+          568.0,
+          680.0,
+          642.0
+        ],
+        "confidence": 0.846,
+        "track_id": 1,
+        "latitude": 29.76022955619992,
+        "longitude": -95.36960228104917,
+        "timestamp": "2026-12-01T09:00:00.700Z",
+        "frame_index": 7,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.12,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36929470500424,
+          29.7604675312546
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          582.0,
+          284.0,
+          622.0,
+          326.0
+        ],
+        "confidence": 0.867,
+        "track_id": 2,
+        "latitude": 29.7604675312546,
+        "longitude": -95.36929470500424,
+        "timestamp": "2026-12-01T09:00:00.800Z",
+        "frame_index": 8,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.67,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36960074853434,
+          29.760229619177533
+        ]
+      },
+      "properties": {
+        "object_class": "truck",
+        "bbox": [
+          632.0,
+          622.0,
+          678.0,
+          700.0
+        ],
+        "confidence": 0.851,
+        "track_id": 1,
+        "latitude": 29.760229619177533,
+        "longitude": -95.36960074853434,
+        "timestamp": "2026-12-01T09:00:00.800Z",
+        "frame_index": 8,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.01,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36929303753665,
+          29.760467625298567
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          580.0,
+          330.0,
+          620.0,
+          374.0
+        ],
+        "confidence": 0.872,
+        "track_id": 2,
+        "latitude": 29.760467625298567,
+        "longitude": -95.36929303753665,
+        "timestamp": "2026-12-01T09:00:00.900Z",
+        "frame_index": 9,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.53,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36959362020946,
+          29.760233142664987
+        ]
+      },
+      "properties": {
+        "object_class": "truck",
+        "bbox": [
+          628.0,
+          678.0,
+          674.0,
+          720.0
+        ],
+        "confidence": 0.799,
+        "track_id": 1,
+        "latitude": 29.760233142664987,
+        "longitude": -95.36959362020946,
+        "timestamp": "2026-12-01T09:00:00.900Z",
+        "frame_index": 9,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 1.93,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3692911904909,
+          29.760467772522823
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          578.0,
+          378.0,
+          618.0,
+          422.0
+        ],
+        "confidence": 0.872,
+        "track_id": 2,
+        "latitude": 29.760467772522823,
+        "longitude": -95.3692911904909,
+        "timestamp": "2026-12-01T09:00:01.000Z",
+        "frame_index": 10,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.42,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36851218024213,
+          29.76028695087661
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          1052.0,
+          0.0,
+          1082.0,
+          32.0
+        ],
+        "confidence": 0.828,
+        "track_id": 4,
+        "latitude": 29.76028695087661,
+        "longitude": -95.36851218024213,
+        "timestamp": "2026-12-01T09:00:01.000Z",
+        "frame_index": 10,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 8.83,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36928927733837,
+          29.760467821006575
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          576.0,
+          426.0,
+          616.0,
+          472.0
+        ],
+        "confidence": 0.876,
+        "track_id": 2,
+        "latitude": 29.760467821006575,
+        "longitude": -95.36928927733837,
+        "timestamp": "2026-12-01T09:00:01.100Z",
+        "frame_index": 11,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.33,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36851110042629,
+          29.760286892650825
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          1056.0,
+          38.0,
+          1088.0,
+          72.0
+        ],
+        "confidence": 0.835,
+        "track_id": 4,
+        "latitude": 29.760286892650825,
+        "longitude": -95.36851110042629,
+        "timestamp": "2026-12-01T09:00:01.100Z",
+        "frame_index": 11,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 6.18,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36928717963697,
+          29.760467955501348
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          572.0,
+          474.0,
+          614.0,
+          522.0
+        ],
+        "confidence": 0.886,
+        "track_id": 2,
+        "latitude": 29.760467955501348,
+        "longitude": -95.36928717963697,
+        "timestamp": "2026-12-01T09:00:01.199Z",
+        "frame_index": 12,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.25,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36851085232364,
+          29.760286887283936
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          1060.0,
+          78.0,
+          1092.0,
+          114.0
+        ],
+        "confidence": 0.839,
+        "track_id": 4,
+        "latitude": 29.760286887283936,
+        "longitude": -95.36851085232364,
+        "timestamp": "2026-12-01T09:00:01.199Z",
+        "frame_index": 12,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 5.0,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3692848850883,
+          29.760467893985865
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          570.0,
+          526.0,
+          612.0,
+          574.0
+        ],
+        "confidence": 0.886,
+        "track_id": 2,
+        "latitude": 29.760467893985865,
+        "longitude": -95.3692848850883,
+        "timestamp": "2026-12-01T09:00:01.300Z",
+        "frame_index": 13,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.18,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36851050191908,
+          29.760287006409502
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          1064.0,
+          120.0,
+          1096.0,
+          156.0
+        ],
+        "confidence": 0.839,
+        "track_id": 4,
+        "latitude": 29.760287006409502,
+        "longitude": -95.36851050191908,
+        "timestamp": "2026-12-01T09:00:01.300Z",
+        "frame_index": 13,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 4.3,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36928239778722,
+          29.76046795648066
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          566.0,
+          576.0,
+          608.0,
+          626.0
+        ],
+        "confidence": 0.89,
+        "track_id": 2,
+        "latitude": 29.76046795648066,
+        "longitude": -95.36928239778722,
+        "timestamp": "2026-12-01T09:00:01.399Z",
+        "frame_index": 14,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.11,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36851057624764,
+          29.760287212389798
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          1066.0,
+          162.0,
+          1100.0,
+          200.0
+        ],
+        "confidence": 0.846,
+        "track_id": 4,
+        "latitude": 29.760287212389798,
+        "longitude": -95.36851057624764,
+        "timestamp": "2026-12-01T09:00:01.399Z",
+        "frame_index": 14,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.82,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36927991426573,
+          29.760468118353955
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          560.0,
+          628.0,
+          604.0,
+          680.0
+        ],
+        "confidence": 0.901,
+        "track_id": 2,
+        "latitude": 29.760468118353955,
+        "longitude": -95.36927991426573,
+        "timestamp": "2026-12-01T09:00:01.500Z",
+        "frame_index": 15,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.05,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36851048890227,
+          29.760287369209603
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          1070.0,
+          206.0,
+          1104.0,
+          244.0
+        ],
+        "confidence": 0.846,
+        "track_id": 4,
+        "latitude": 29.760287369209603,
+        "longitude": -95.36851048890227,
+        "timestamp": "2026-12-01T09:00:01.500Z",
+        "frame_index": 15,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.48,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3692752255647,
+          29.760469490863855
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          556.0,
+          682.0,
+          600.0,
+          720.0
+        ],
+        "confidence": 0.865,
+        "track_id": 2,
+        "latitude": 29.760469490863855,
+        "longitude": -95.3692752255647,
+        "timestamp": "2026-12-01T09:00:01.600Z",
+        "frame_index": 16,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.0,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36851049471129,
+          29.76028738401319
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          1074.0,
+          250.0,
+          1108.0,
+          290.0
+        ],
+        "confidence": 0.85,
+        "track_id": 4,
+        "latitude": 29.76028738401319,
+        "longitude": -95.36851049471129,
+        "timestamp": "2026-12-01T09:00:01.600Z",
+        "frame_index": 16,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.22,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36851044989727,
+          29.76028749913832
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          1076.0,
+          296.0,
+          1112.0,
+          336.0
+        ],
+        "confidence": 0.854,
+        "track_id": 4,
+        "latitude": 29.76028749913832,
+        "longitude": -95.36851044989727,
+        "timestamp": "2026-12-01T09:00:01.700Z",
+        "frame_index": 17,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.03,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36851039214045,
+          29.760287463538692
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          1080.0,
+          342.0,
+          1116.0,
+          384.0
+        ],
+        "confidence": 0.858,
+        "track_id": 4,
+        "latitude": 29.760287463538692,
+        "longitude": -95.36851039214045,
+        "timestamp": "2026-12-01T09:00:01.800Z",
+        "frame_index": 18,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.88,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36851030096246,
+          29.760287601945173
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          1082.0,
+          390.0,
+          1118.0,
+          432.0
+        ],
+        "confidence": 0.858,
+        "track_id": 4,
+        "latitude": 29.760287601945173,
+        "longitude": -95.36851030096246,
+        "timestamp": "2026-12-01T09:00:01.899Z",
+        "frame_index": 19,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.76,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36851017301736,
+          29.760287678270018
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          1084.0,
+          438.0,
+          1122.0,
+          482.0
+        ],
+        "confidence": 0.867,
+        "track_id": 4,
+        "latitude": 29.760287678270018,
+        "longitude": -95.36851017301736,
+        "timestamp": "2026-12-01T09:00:02.000Z",
+        "frame_index": 20,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.67,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36851016749428,
+          29.760287730266825
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          1086.0,
+          488.0,
+          1124.0,
+          534.0
+        ],
+        "confidence": 0.871,
+        "track_id": 4,
+        "latitude": 29.760287730266825,
+        "longitude": -95.36851016749428,
+        "timestamp": "2026-12-01T09:00:02.100Z",
+        "frame_index": 21,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.6,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36851003829736,
+          29.7602878012528
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          1088.0,
+          540.0,
+          1126.0,
+          586.0
+        ],
+        "confidence": 0.871,
+        "track_id": 4,
+        "latitude": 29.7602878012528,
+        "longitude": -95.36851003829736,
+        "timestamp": "2026-12-01T09:00:02.200Z",
+        "frame_index": 22,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.54,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36850992165641,
+          29.760287914671018
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          1088.0,
+          592.0,
+          1128.0,
+          640.0
+        ],
+        "confidence": 0.881,
+        "track_id": 4,
+        "latitude": 29.760287914671018,
+        "longitude": -95.36850992165641,
+        "timestamp": "2026-12-01T09:00:02.299Z",
+        "frame_index": 23,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.5,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36850983282724,
+          29.760287982500405
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          1090.0,
+          646.0,
+          1128.0,
+          696.0
+        ],
+        "confidence": 0.88,
+        "track_id": 4,
+        "latitude": 29.760287982500405,
+        "longitude": -95.36850983282724,
+        "timestamp": "2026-12-01T09:00:02.399Z",
+        "frame_index": 24,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.46,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36850576436215,
+          29.76028984445217
+        ]
+      },
+      "properties": {
+        "object_class": "car",
+        "bbox": [
+          1090.0,
+          702.0,
+          1130.0,
+          720.0
+        ],
+        "confidence": 0.814,
+        "track_id": 4,
+        "latitude": 29.76028984445217,
+        "longitude": -95.36850576436215,
+        "timestamp": "2026-12-01T09:00:02.500Z",
+        "frame_index": 25,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.44,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36758904201551,
+          29.76081568887879
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1030.0,
+          0.0,
+          1066.0,
+          34.0
+        ],
+        "confidence": 0.794,
+        "track_id": 5,
+        "latitude": 29.76081568887879,
+        "longitude": -95.36758904201551,
+        "timestamp": "2026-12-01T09:00:02.799Z",
+        "frame_index": 28,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 9.11,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36788750096464,
+          29.761133722170086
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          702.0,
+          14.0,
+          710.0,
+          36.0
+        ],
+        "confidence": 0.676,
+        "track_id": 6,
+        "latitude": 29.761133722170086,
+        "longitude": -95.36788750096464,
+        "timestamp": "2026-12-01T09:00:02.799Z",
+        "frame_index": 28,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 8.53,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36758851373331,
+          29.76081514278911
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1034.0,
+          32.0,
+          1070.0,
+          68.0
+        ],
+        "confidence": 0.798,
+        "track_id": 5,
+        "latitude": 29.76081514278911,
+        "longitude": -95.36758851373331,
+        "timestamp": "2026-12-01T09:00:02.899Z",
+        "frame_index": 29,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 6.38,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36814367962278,
+          29.761479595184507
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          244.0,
+          6.0,
+          474.0,
+          40.0
+        ],
+        "confidence": 0.738,
+        "track_id": 7,
+        "latitude": 29.761479595184507,
+        "longitude": -95.36814367962278,
+        "timestamp": "2026-12-01T09:00:02.899Z",
+        "frame_index": 29,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 8.78,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36788690495966,
+          29.761133770889664
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          700.0,
+          46.0,
+          708.0,
+          68.0
+        ],
+        "confidence": 0.676,
+        "track_id": 6,
+        "latitude": 29.761133770889664,
+        "longitude": -95.36788690495966,
+        "timestamp": "2026-12-01T09:00:02.899Z",
+        "frame_index": 29,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 5.96,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36781866570772,
+          29.761172981355273
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          704.0,
+          0.0,
+          712.0,
+          20.0
+        ],
+        "confidence": 0.671,
+        "track_id": 8,
+        "latitude": 29.761172981355273,
+        "longitude": -95.36781866570772,
+        "timestamp": "2026-12-01T09:00:02.899Z",
+        "frame_index": 29,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 8.64,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36758815211408,
+          29.760815313169452
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1034.0,
+          64.0,
+          1074.0,
+          102.0
+        ],
+        "confidence": 0.802,
+        "track_id": 5,
+        "latitude": 29.760815313169452,
+        "longitude": -95.36758815211408,
+        "timestamp": "2026-12-01T09:00:03.000Z",
+        "frame_index": 30,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 5.16,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36814348840615,
+          29.761480043757803
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          234.0,
+          6.0,
+          468.0,
+          70.0
+        ],
+        "confidence": 0.756,
+        "track_id": 7,
+        "latitude": 29.761480043757803,
+        "longitude": -95.36814348840615,
+        "timestamp": "2026-12-01T09:00:03.000Z",
+        "frame_index": 30,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 6.15,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36788737653212,
+          29.761133875021343
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          696.0,
+          78.0,
+          704.0,
+          102.0
+        ],
+        "confidence": 0.678,
+        "track_id": 6,
+        "latitude": 29.761133875021343,
+        "longitude": -95.36788737653212,
+        "timestamp": "2026-12-01T09:00:03.000Z",
+        "frame_index": 30,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 4.81,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36781864294917,
+          29.761172628682125
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          702.0,
+          30.0,
+          710.0,
+          52.0
+        ],
+        "confidence": 0.676,
+        "track_id": 8,
+        "latitude": 29.761172628682125,
+        "longitude": -95.36781864294917,
+        "timestamp": "2026-12-01T09:00:03.000Z",
+        "frame_index": 30,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 6.03,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36758822021825,
+          29.760815336569603
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1036.0,
+          98.0,
+          1076.0,
+          138.0
+        ],
+        "confidence": 0.804,
+        "track_id": 5,
+        "latitude": 29.760815336569603,
+        "longitude": -95.36758822021825,
+        "timestamp": "2026-12-01T09:00:03.100Z",
+        "frame_index": 31,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 4.43,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36814317928719,
+          29.7614807740202
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          224.0,
+          6.0,
+          460.0,
+          100.0
+        ],
+        "confidence": 0.774,
+        "track_id": 7,
+        "latitude": 29.7614807740202,
+        "longitude": -95.36814317928719,
+        "timestamp": "2026-12-01T09:00:03.100Z",
+        "frame_index": 31,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 4.98,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36788776077918,
+          29.761134014272898
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          692.0,
+          112.0,
+          700.0,
+          136.0
+        ],
+        "confidence": 0.678,
+        "track_id": 6,
+        "latitude": 29.761134014272898,
+        "longitude": -95.36788776077918,
+        "timestamp": "2026-12-01T09:00:03.100Z",
+        "frame_index": 31,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 4.12,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3678187783574,
+          29.76117292830049
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          698.0,
+          62.0,
+          706.0,
+          84.0
+        ],
+        "confidence": 0.677,
+        "track_id": 8,
+        "latitude": 29.76117292830049,
+        "longitude": -95.3678187783574,
+        "timestamp": "2026-12-01T09:00:03.100Z",
+        "frame_index": 31,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 4.87,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36758737861844,
+          29.760815463466596
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1040.0,
+          130.0,
+          1078.0,
+          172.0
+        ],
+        "confidence": 0.806,
+        "track_id": 5,
+        "latitude": 29.760815463466596,
+        "longitude": -95.36758737861844,
+        "timestamp": "2026-12-01T09:00:03.200Z",
+        "frame_index": 32,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.94,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36814287321799,
+          29.761480799710235
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          214.0,
+          6.0,
+          454.0,
+          132.0
+        ],
+        "confidence": 0.794,
+        "track_id": 7,
+        "latitude": 29.761480799710235,
+        "longitude": -95.36814287321799,
+        "timestamp": "2026-12-01T09:00:03.200Z",
+        "frame_index": 32,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 4.28,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36788780540437,
+          29.761134195971856
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          688.0,
+          148.0,
+          696.0,
+          170.0
+        ],
+        "confidence": 0.677,
+        "track_id": 6,
+        "latitude": 29.761134195971856,
+        "longitude": -95.36788780540437,
+        "timestamp": "2026-12-01T09:00:03.200Z",
+        "frame_index": 32,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 3.66,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3678188158687,
+          29.761172475445342
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          696.0,
+          94.0,
+          704.0,
+          118.0
+        ],
+        "confidence": 0.678,
+        "track_id": 8,
+        "latitude": 29.761172475445342,
+        "longitude": -95.3678188158687,
+        "timestamp": "2026-12-01T09:00:03.200Z",
+        "frame_index": 32,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 4.18,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36758662071391,
+          29.76081576180961
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1040.0,
+          166.0,
+          1080.0,
+          208.0
+        ],
+        "confidence": 0.808,
+        "track_id": 5,
+        "latitude": 29.76081576180961,
+        "longitude": -95.36758662071391,
+        "timestamp": "2026-12-01T09:00:03.299Z",
+        "frame_index": 33,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.59,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3681426526518,
+          29.761480924900493
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          202.0,
+          6.0,
+          446.0,
+          164.0
+        ],
+        "confidence": 0.814,
+        "track_id": 7,
+        "latitude": 29.761480924900493,
+        "longitude": -95.3681426526518,
+        "timestamp": "2026-12-01T09:00:03.299Z",
+        "frame_index": 33,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 3.81,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36788786196269,
+          29.761134110958288
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          684.0,
+          182.0,
+          692.0,
+          206.0
+        ],
+        "confidence": 0.678,
+        "track_id": 6,
+        "latitude": 29.761134110958288,
+        "longitude": -95.36788786196269,
+        "timestamp": "2026-12-01T09:00:03.299Z",
+        "frame_index": 33,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 3.32,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36781834837801,
+          29.76117251303963
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          692.0,
+          128.0,
+          700.0,
+          150.0
+        ],
+        "confidence": 0.677,
+        "track_id": 8,
+        "latitude": 29.76117251303963,
+        "longitude": -95.36781834837801,
+        "timestamp": "2026-12-01T09:00:03.299Z",
+        "frame_index": 33,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 3.71,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.367585517574,
+          29.76081605645162
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1042.0,
+          202.0,
+          1082.0,
+          244.0
+        ],
+        "confidence": 0.811,
+        "track_id": 5,
+        "latitude": 29.76081605645162,
+        "longitude": -95.367585517574,
+        "timestamp": "2026-12-01T09:00:03.399Z",
+        "frame_index": 34,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.32,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36814275904408,
+          29.761480902738978
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          188.0,
+          6.0,
+          438.0,
+          198.0
+        ],
+        "confidence": 0.838,
+        "track_id": 7,
+        "latitude": 29.761480902738978,
+        "longitude": -95.36814275904408,
+        "timestamp": "2026-12-01T09:00:03.399Z",
+        "frame_index": 34,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 3.47,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3678876623535,
+          29.7611338883221
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          680.0,
+          218.0,
+          688.0,
+          242.0
+        ],
+        "confidence": 0.678,
+        "track_id": 6,
+        "latitude": 29.7611338883221,
+        "longitude": -95.3678876623535,
+        "timestamp": "2026-12-01T09:00:03.399Z",
+        "frame_index": 34,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 3.07,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36781813334005,
+          29.76117283279597
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          686.0,
+          162.0,
+          694.0,
+          184.0
+        ],
+        "confidence": 0.677,
+        "track_id": 8,
+        "latitude": 29.76117283279597,
+        "longitude": -95.36781813334005,
+        "timestamp": "2026-12-01T09:00:03.399Z",
+        "frame_index": 34,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 3.37,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3675844482754,
+          29.76081631952612
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1042.0,
+          238.0,
+          1084.0,
+          282.0
+        ],
+        "confidence": 0.813,
+        "track_id": 5,
+        "latitude": 29.76081631952612,
+        "longitude": -95.3675844482754,
+        "timestamp": "2026-12-01T09:00:03.500Z",
+        "frame_index": 35,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.12,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36814282126515,
+          29.76148080422935
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          176.0,
+          10.0,
+          428.0,
+          232.0
+        ],
+        "confidence": 0.857,
+        "track_id": 7,
+        "latitude": 29.76148080422935,
+        "longitude": -95.36814282126515,
+        "timestamp": "2026-12-01T09:00:03.500Z",
+        "frame_index": 35,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 3.22,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36788758219055,
+          29.76113414163256
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          672.0,
+          256.0,
+          680.0,
+          278.0
+        ],
+        "confidence": 0.676,
+        "track_id": 6,
+        "latitude": 29.76113414163256,
+        "longitude": -95.36788758219055,
+        "timestamp": "2026-12-01T09:00:03.500Z",
+        "frame_index": 35,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.87,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36781821348876,
+          29.76117306732798
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          680.0,
+          196.0,
+          688.0,
+          220.0
+        ],
+        "confidence": 0.678,
+        "track_id": 8,
+        "latitude": 29.76117306732798,
+        "longitude": -95.36781821348876,
+        "timestamp": "2026-12-01T09:00:03.500Z",
+        "frame_index": 35,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 3.11,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36758349677963,
+          29.760816413806666
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1042.0,
+          274.0,
+          1086.0,
+          322.0
+        ],
+        "confidence": 0.817,
+        "track_id": 5,
+        "latitude": 29.760816413806666,
+        "longitude": -95.36758349677963,
+        "timestamp": "2026-12-01T09:00:03.600Z",
+        "frame_index": 36,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.96,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36814276207757,
+          29.76148079238697
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          162.0,
+          36.0,
+          418.0,
+          266.0
+        ],
+        "confidence": 0.865,
+        "track_id": 7,
+        "latitude": 29.76148079238697,
+        "longitude": -95.36814276207757,
+        "timestamp": "2026-12-01T09:00:03.600Z",
+        "frame_index": 36,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 3.03,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36788742639781,
+          29.76113427391984
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          666.0,
+          292.0,
+          674.0,
+          316.0
+        ],
+        "confidence": 0.678,
+        "track_id": 6,
+        "latitude": 29.76113427391984,
+        "longitude": -95.36788742639781,
+        "timestamp": "2026-12-01T09:00:03.600Z",
+        "frame_index": 36,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.72,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36781824471844,
+          29.761173275544728
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          674.0,
+          232.0,
+          682.0,
+          256.0
+        ],
+        "confidence": 0.678,
+        "track_id": 8,
+        "latitude": 29.761173275544728,
+        "longitude": -95.36781824471844,
+        "timestamp": "2026-12-01T09:00:03.600Z",
+        "frame_index": 36,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.91,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36758251190649,
+          29.76081653466833
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1042.0,
+          314.0,
+          1086.0,
+          362.0
+        ],
+        "confidence": 0.817,
+        "track_id": 5,
+        "latitude": 29.76081653466833,
+        "longitude": -95.36758251190649,
+        "timestamp": "2026-12-01T09:00:03.700Z",
+        "frame_index": 37,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.84,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36788697375006,
+          29.761134347002656
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          660.0,
+          332.0,
+          668.0,
+          354.0
+        ],
+        "confidence": 0.677,
+        "track_id": 6,
+        "latitude": 29.761134347002656,
+        "longitude": -95.36788697375006,
+        "timestamp": "2026-12-01T09:00:03.700Z",
+        "frame_index": 37,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.6,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36781800910354,
+          29.761173498960304
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          668.0,
+          270.0,
+          676.0,
+          292.0
+        ],
+        "confidence": 0.676,
+        "track_id": 8,
+        "latitude": 29.761173498960304,
+        "longitude": -95.36781800910354,
+        "timestamp": "2026-12-01T09:00:03.700Z",
+        "frame_index": 37,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.76,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36758137647156,
+          29.760816822148325
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1040.0,
+          354.0,
+          1086.0,
+          402.0
+        ],
+        "confidence": 0.819,
+        "track_id": 5,
+        "latitude": 29.760816822148325,
+        "longitude": -95.36758137647156,
+        "timestamp": "2026-12-01T09:00:03.799Z",
+        "frame_index": 38,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.74,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36788656399386,
+          29.761134419043334
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          652.0,
+          372.0,
+          660.0,
+          394.0
+        ],
+        "confidence": 0.677,
+        "track_id": 6,
+        "latitude": 29.761134419043334,
+        "longitude": -95.36788656399386,
+        "timestamp": "2026-12-01T09:00:03.799Z",
+        "frame_index": 38,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.5,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36781788108135,
+          29.76117377805602
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          660.0,
+          308.0,
+          668.0,
+          330.0
+        ],
+        "confidence": 0.677,
+        "track_id": 8,
+        "latitude": 29.76117377805602,
+        "longitude": -95.36781788108135,
+        "timestamp": "2026-12-01T09:00:03.799Z",
+        "frame_index": 38,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.63,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36758027832714,
+          29.760817232712935
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1038.0,
+          392.0,
+          1084.0,
+          444.0
+        ],
+        "confidence": 0.823,
+        "track_id": 5,
+        "latitude": 29.760817232712935,
+        "longitude": -95.36758027832714,
+        "timestamp": "2026-12-01T09:00:03.899Z",
+        "frame_index": 39,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.66,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36788646378795,
+          29.761134543977672
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          642.0,
+          412.0,
+          650.0,
+          436.0
+        ],
+        "confidence": 0.678,
+        "track_id": 6,
+        "latitude": 29.761134543977672,
+        "longitude": -95.36788646378795,
+        "timestamp": "2026-12-01T09:00:03.899Z",
+        "frame_index": 39,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.41,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36781789290647,
+          29.76117391753071
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          652.0,
+          346.0,
+          660.0,
+          370.0
+        ],
+        "confidence": 0.679,
+        "track_id": 8,
+        "latitude": 29.76117391753071,
+        "longitude": -95.36781789290647,
+        "timestamp": "2026-12-01T09:00:03.899Z",
+        "frame_index": 39,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.53,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36757888234717,
+          29.760817684898626
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1036.0,
+          434.0,
+          1084.0,
+          486.0
+        ],
+        "confidence": 0.827,
+        "track_id": 5,
+        "latitude": 29.760817684898626,
+        "longitude": -95.36757888234717,
+        "timestamp": "2026-12-01T09:00:04.000Z",
+        "frame_index": 40,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.59,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36788613928107,
+          29.76113452093532
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          634.0,
+          454.0,
+          642.0,
+          478.0
+        ],
+        "confidence": 0.678,
+        "track_id": 6,
+        "latitude": 29.76113452093532,
+        "longitude": -95.36788613928107,
+        "timestamp": "2026-12-01T09:00:04.000Z",
+        "frame_index": 40,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.34,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36781777795774,
+          29.761173977435764
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          644.0,
+          386.0,
+          652.0,
+          410.0
+        ],
+        "confidence": 0.678,
+        "track_id": 8,
+        "latitude": 29.761173977435764,
+        "longitude": -95.36781777795774,
+        "timestamp": "2026-12-01T09:00:04.000Z",
+        "frame_index": 40,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.45,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36757736713732,
+          29.76081815881023
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1034.0,
+          478.0,
+          1082.0,
+          530.0
+        ],
+        "confidence": 0.832,
+        "track_id": 5,
+        "latitude": 29.76081815881023,
+        "longitude": -95.36757736713732,
+        "timestamp": "2026-12-01T09:00:04.099Z",
+        "frame_index": 41,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.54,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36788611506472,
+          29.761134657818037
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          622.0,
+          498.0,
+          630.0,
+          522.0
+        ],
+        "confidence": 0.679,
+        "track_id": 6,
+        "latitude": 29.761134657818037,
+        "longitude": -95.36788611506472,
+        "timestamp": "2026-12-01T09:00:04.099Z",
+        "frame_index": 41,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.27,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36781754418276,
+          29.761174238420267
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          634.0,
+          428.0,
+          642.0,
+          450.0
+        ],
+        "confidence": 0.677,
+        "track_id": 8,
+        "latitude": 29.761174238420267,
+        "longitude": -95.36781754418276,
+        "timestamp": "2026-12-01T09:00:04.099Z",
+        "frame_index": 41,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.37,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3675759829692,
+          29.7608187409895
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1030.0,
+          522.0,
+          1078.0,
+          576.0
+        ],
+        "confidence": 0.835,
+        "track_id": 5,
+        "latitude": 29.7608187409895,
+        "longitude": -95.3675759829692,
+        "timestamp": "2026-12-01T09:00:04.200Z",
+        "frame_index": 42,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.49,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36788584687665,
+          29.761134752659697
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          612.0,
+          542.0,
+          620.0,
+          566.0
+        ],
+        "confidence": 0.678,
+        "track_id": 6,
+        "latitude": 29.761134752659697,
+        "longitude": -95.36788584687665,
+        "timestamp": "2026-12-01T09:00:04.200Z",
+        "frame_index": 42,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.2,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36781749758171,
+          29.761174286910286
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          624.0,
+          470.0,
+          632.0,
+          494.0
+        ],
+        "confidence": 0.678,
+        "track_id": 8,
+        "latitude": 29.761174286910286,
+        "longitude": -95.36781749758171,
+        "timestamp": "2026-12-01T09:00:04.200Z",
+        "frame_index": 42,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.3,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3675743879634,
+          29.760819357954094
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1026.0,
+          566.0,
+          1076.0,
+          622.0
+        ],
+        "confidence": 0.838,
+        "track_id": 5,
+        "latitude": 29.760819357954094,
+        "longitude": -95.3675743879634,
+        "timestamp": "2026-12-01T09:00:04.299Z",
+        "frame_index": 43,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.45,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36709520326019,
+          29.761377033228598
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          842.0,
+          0.0,
+          882.0,
+          26.0
+        ],
+        "confidence": 0.786,
+        "track_id": 9,
+        "latitude": 29.761377033228598,
+        "longitude": -95.36709520326019,
+        "timestamp": "2026-12-01T09:00:04.299Z",
+        "frame_index": 43,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 8.6,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36788560338212,
+          29.761134874599797
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          600.0,
+          588.0,
+          608.0,
+          612.0
+        ],
+        "confidence": 0.678,
+        "track_id": 6,
+        "latitude": 29.761134874599797,
+        "longitude": -95.36788560338212,
+        "timestamp": "2026-12-01T09:00:04.299Z",
+        "frame_index": 43,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.14,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36781759496586,
+          29.761174424671786
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          612.0,
+          514.0,
+          620.0,
+          538.0
+        ],
+        "confidence": 0.677,
+        "track_id": 8,
+        "latitude": 29.761174424671786,
+        "longitude": -95.36781759496586,
+        "timestamp": "2026-12-01T09:00:04.299Z",
+        "frame_index": 43,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.24,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36757262284354,
+          29.760819899824362
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1022.0,
+          612.0,
+          1074.0,
+          670.0
+        ],
+        "confidence": 0.842,
+        "track_id": 5,
+        "latitude": 29.760819899824362,
+        "longitude": -95.36757262284354,
+        "timestamp": "2026-12-01T09:00:04.400Z",
+        "frame_index": 44,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.42,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3670970946269,
+          29.761377811894107
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          836.0,
+          20.0,
+          876.0,
+          56.0
+        ],
+        "confidence": 0.8,
+        "track_id": 9,
+        "latitude": 29.761377811894107,
+        "longitude": -95.3670970946269,
+        "timestamp": "2026-12-01T09:00:04.400Z",
+        "frame_index": 44,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 6.01,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36788536409296,
+          29.761134857880627
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          588.0,
+          636.0,
+          596.0,
+          660.0
+        ],
+        "confidence": 0.677,
+        "track_id": 6,
+        "latitude": 29.761134857880627,
+        "longitude": -95.36788536409296,
+        "timestamp": "2026-12-01T09:00:04.400Z",
+        "frame_index": 44,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.07,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36781754998144,
+          29.76117469834188
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          600.0,
+          558.0,
+          608.0,
+          582.0
+        ],
+        "confidence": 0.678,
+        "track_id": 8,
+        "latitude": 29.76117469834188,
+        "longitude": -95.36781754998144,
+        "timestamp": "2026-12-01T09:00:04.400Z",
+        "frame_index": 44,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.17,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36757101980255,
+          29.76082055132954
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1016.0,
+          660.0,
+          1068.0,
+          720.0
+        ],
+        "confidence": 0.849,
+        "track_id": 5,
+        "latitude": 29.76082055132954,
+        "longitude": -95.36757101980255,
+        "timestamp": "2026-12-01T09:00:04.500Z",
+        "frame_index": 45,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.38,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36709813202495,
+          29.7613783877161
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          830.0,
+          50.0,
+          872.0,
+          86.0
+        ],
+        "confidence": 0.803,
+        "track_id": 9,
+        "latitude": 29.7613783877161,
+        "longitude": -95.36709813202495,
+        "timestamp": "2026-12-01T09:00:04.500Z",
+        "frame_index": 45,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 4.85,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36788510738585,
+          29.761135008588298
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          574.0,
+          684.0,
+          582.0,
+          708.0
+        ],
+        "confidence": 0.678,
+        "track_id": 6,
+        "latitude": 29.761135008588298,
+        "longitude": -95.36788510738585,
+        "timestamp": "2026-12-01T09:00:04.500Z",
+        "frame_index": 45,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.01,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36781736984494,
+          29.761174923796602
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          588.0,
+          604.0,
+          596.0,
+          628.0
+        ],
+        "confidence": 0.678,
+        "track_id": 8,
+        "latitude": 29.761174923796602,
+        "longitude": -95.36781736984494,
+        "timestamp": "2026-12-01T09:00:04.500Z",
+        "frame_index": 45,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.11,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36756390023952,
+          29.76082486469904
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          1010.0,
+          708.0,
+          1062.0,
+          720.0
+        ],
+        "confidence": 0.776,
+        "track_id": 5,
+        "latitude": 29.76082486469904,
+        "longitude": -95.36756390023952,
+        "timestamp": "2026-12-01T09:00:04.599Z",
+        "frame_index": 46,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.35,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36709829016083,
+          29.76137879033458
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          826.0,
+          78.0,
+          868.0,
+          116.0
+        ],
+        "confidence": 0.805,
+        "track_id": 9,
+        "latitude": 29.76137879033458,
+        "longitude": -95.36709829016083,
+        "timestamp": "2026-12-01T09:00:04.599Z",
+        "frame_index": 46,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 4.15,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36787383699581,
+          29.761141784027778
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          574.0,
+          652.0,
+          582.0,
+          676.0
+        ],
+        "confidence": 0.678,
+        "track_id": 6,
+        "latitude": 29.761141784027778,
+        "longitude": -95.36787383699581,
+        "timestamp": "2026-12-01T09:00:04.599Z",
+        "frame_index": 46,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 1.97,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3670986531593,
+          29.761379188992528
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          820.0,
+          108.0,
+          862.0,
+          148.0
+        ],
+        "confidence": 0.806,
+        "track_id": 9,
+        "latitude": 29.761379188992528,
+        "longitude": -95.3670986531593,
+        "timestamp": "2026-12-01T09:00:04.700Z",
+        "frame_index": 47,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.69,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3678630937465,
+          29.761148197187758
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          562.0,
+          702.0,
+          568.0,
+          720.0
+        ],
+        "confidence": 0.67,
+        "track_id": 6,
+        "latitude": 29.761148197187758,
+        "longitude": -95.3678630937465,
+        "timestamp": "2026-12-01T09:00:04.700Z",
+        "frame_index": 47,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 1.93,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36709897189023,
+          29.7613798177
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          812.0,
+          140.0,
+          856.0,
+          180.0
+        ],
+        "confidence": 0.81,
+        "track_id": 9,
+        "latitude": 29.7613798177,
+        "longitude": -95.36709897189023,
+        "timestamp": "2026-12-01T09:00:04.799Z",
+        "frame_index": 48,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.35,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36709950526745,
+          29.761380522129766
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          804.0,
+          172.0,
+          848.0,
+          214.0
+        ],
+        "confidence": 0.811,
+        "track_id": 9,
+        "latitude": 29.761380522129766,
+        "longitude": -95.36709950526745,
+        "timestamp": "2026-12-01T09:00:04.900Z",
+        "frame_index": 49,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.09,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36804990203247,
+          29.761510512850535
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          6.0,
+          470.0,
+          212.0,
+          718.0
+        ],
+        "confidence": 0.845,
+        "track_id": 10,
+        "latitude": 29.761510512850535,
+        "longitude": -95.36804990203247,
+        "timestamp": "2026-12-01T09:00:04.900Z",
+        "frame_index": 49,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 6.85,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36701067753609,
+          29.76163923523143
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          696.0,
+          6.0,
+          704.0,
+          28.0
+        ],
+        "confidence": 0.677,
+        "track_id": 11,
+        "latitude": 29.76163923523143,
+        "longitude": -95.36701067753609,
+        "timestamp": "2026-12-01T09:00:04.900Z",
+        "frame_index": 49,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 8.24,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36709963966585,
+          29.76138110895868
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          798.0,
+          206.0,
+          842.0,
+          248.0
+        ],
+        "confidence": 0.814,
+        "track_id": 9,
+        "latitude": 29.76138110895868,
+        "longitude": -95.36709963966585,
+        "timestamp": "2026-12-01T09:00:05.000Z",
+        "frame_index": 50,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.89,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36803193425162,
+          29.761523354889583
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          6.0,
+          512.0,
+          190.0,
+          718.0
+        ],
+        "confidence": 0.813,
+        "track_id": 10,
+        "latitude": 29.761523354889583,
+        "longitude": -95.36803193425162,
+        "timestamp": "2026-12-01T09:00:05.000Z",
+        "frame_index": 50,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 4.86,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36695312815907,
+          29.76166246603111
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          576.0,
+          6.0,
+          840.0,
+          18.0
+        ],
+        "confidence": 0.726,
+        "track_id": 12,
+        "latitude": 29.76166246603111,
+        "longitude": -95.36695312815907,
+        "timestamp": "2026-12-01T09:00:05.000Z",
+        "frame_index": 50,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 8.28,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36701162982793,
+          29.761638714830017
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          688.0,
+          34.0,
+          696.0,
+          58.0
+        ],
+        "confidence": 0.678,
+        "track_id": 11,
+        "latitude": 29.761638714830017,
+        "longitude": -95.36701162982793,
+        "timestamp": "2026-12-01T09:00:05.000Z",
+        "frame_index": 50,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 5.75,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36710023055882,
+          29.761381575218742
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          788.0,
+          242.0,
+          834.0,
+          286.0
+        ],
+        "confidence": 0.817,
+        "track_id": 9,
+        "latitude": 29.761381575218742,
+        "longitude": -95.36710023055882,
+        "timestamp": "2026-12-01T09:00:05.099Z",
+        "frame_index": 51,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.74,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36801394433236,
+          29.761536183398395
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          6.0,
+          554.0,
+          168.0,
+          718.0
+        ],
+        "confidence": 0.785,
+        "track_id": 10,
+        "latitude": 29.761536183398395,
+        "longitude": -95.36801394433236,
+        "timestamp": "2026-12-01T09:00:05.099Z",
+        "frame_index": 51,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 3.99,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36695372097229,
+          29.761661438523564
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          566.0,
+          6.0,
+          836.0,
+          48.0
+        ],
+        "confidence": 0.746,
+        "track_id": 12,
+        "latitude": 29.761661438523564,
+        "longitude": -95.36695372097229,
+        "timestamp": "2026-12-01T09:00:05.099Z",
+        "frame_index": 51,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 5.77,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3670112330113,
+          29.761638989773783
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          680.0,
+          64.0,
+          688.0,
+          86.0
+        ],
+        "confidence": 0.677,
+        "track_id": 11,
+        "latitude": 29.761638989773783,
+        "longitude": -95.3670112330113,
+        "timestamp": "2026-12-01T09:00:05.099Z",
+        "frame_index": 51,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 4.64,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36710062172828,
+          29.761382250085436
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          778.0,
+          276.0,
+          826.0,
+          322.0
+        ],
+        "confidence": 0.821,
+        "track_id": 9,
+        "latitude": 29.761382250085436,
+        "longitude": -95.36710062172828,
+        "timestamp": "2026-12-01T09:00:05.200Z",
+        "frame_index": 52,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.61,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36799600437024,
+          29.7615492309708
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          6.0,
+          596.0,
+          144.0,
+          718.0
+        ],
+        "confidence": 0.761,
+        "track_id": 10,
+        "latitude": 29.7615492309708,
+        "longitude": -95.36799600437024,
+        "timestamp": "2026-12-01T09:00:05.200Z",
+        "frame_index": 52,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 3.48,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36695358823272,
+          29.761661743646798
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          554.0,
+          6.0,
+          830.0,
+          76.0
+        ],
+        "confidence": 0.766,
+        "track_id": 12,
+        "latitude": 29.761661743646798,
+        "longitude": -95.36695358823272,
+        "timestamp": "2026-12-01T09:00:05.200Z",
+        "frame_index": 52,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 4.66,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3670111876203,
+          29.761638630576563
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          672.0,
+          94.0,
+          680.0,
+          118.0
+        ],
+        "confidence": 0.677,
+        "track_id": 11,
+        "latitude": 29.761638630576563,
+        "longitude": -95.3670111876203,
+        "timestamp": "2026-12-01T09:00:05.200Z",
+        "frame_index": 52,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.97,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36710100093661,
+          29.761383066192685
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          768.0,
+          314.0,
+          816.0,
+          360.0
+        ],
+        "confidence": 0.824,
+        "track_id": 9,
+        "latitude": 29.761383066192685,
+        "longitude": -95.36710100093661,
+        "timestamp": "2026-12-01T09:00:05.299Z",
+        "frame_index": 53,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.51,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36797781546166,
+          29.761562545884736
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          6.0,
+          640.0,
+          120.0,
+          718.0
+        ],
+        "confidence": 0.741,
+        "track_id": 10,
+        "latitude": 29.761562545884736,
+        "longitude": -95.36797781546166,
+        "timestamp": "2026-12-01T09:00:05.299Z",
+        "frame_index": 53,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 3.15,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36695372154179,
+          29.761661350510245
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          544.0,
+          6.0,
+          824.0,
+          108.0
+        ],
+        "confidence": 0.789,
+        "track_id": 12,
+        "latitude": 29.761661350510245,
+        "longitude": -95.36695372154179,
+        "timestamp": "2026-12-01T09:00:05.299Z",
+        "frame_index": 53,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.99,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36701083699421,
+          29.761638847254762
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          662.0,
+          124.0,
+          670.0,
+          148.0
+        ],
+        "confidence": 0.678,
+        "track_id": 11,
+        "latitude": 29.761638847254762,
+        "longitude": -95.36701083699421,
+        "timestamp": "2026-12-01T09:00:05.299Z",
+        "frame_index": 53,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.52,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36710177064117,
+          29.7613837644331
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          756.0,
+          354.0,
+          806.0,
+          402.0
+        ],
+        "confidence": 0.829,
+        "track_id": 9,
+        "latitude": 29.7613837644331,
+        "longitude": -95.36710177064117,
+        "timestamp": "2026-12-01T09:00:05.400Z",
+        "frame_index": 54,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.42,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36795911374067,
+          29.761576259752303
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          6.0,
+          686.0,
+          96.0,
+          718.0
+        ],
+        "confidence": 0.726,
+        "track_id": 10,
+        "latitude": 29.761576259752303,
+        "longitude": -95.36795911374067,
+        "timestamp": "2026-12-01T09:00:05.400Z",
+        "frame_index": 54,
+        "damage_level": "destroyed",
+        "position_uncertainty_m": 2.93,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3669535116006,
+          29.76166151401858
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          532.0,
+          6.0,
+          816.0,
+          138.0
+        ],
+        "confidence": 0.811,
+        "track_id": 12,
+        "latitude": 29.76166151401858,
+        "longitude": -95.3669535116006,
+        "timestamp": "2026-12-01T09:00:05.400Z",
+        "frame_index": 54,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.54,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36701076213863,
+          29.76163880225938
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          652.0,
+          158.0,
+          660.0,
+          182.0
+        ],
+        "confidence": 0.676,
+        "track_id": 11,
+        "latitude": 29.76163880225938,
+        "longitude": -95.36701076213863,
+        "timestamp": "2026-12-01T09:00:05.400Z",
+        "frame_index": 54,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.2,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36710246172537,
+          29.76138476420593
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          744.0,
+          394.0,
+          794.0,
+          442.0
+        ],
+        "confidence": 0.832,
+        "track_id": 9,
+        "latitude": 29.76138476420593,
+        "longitude": -95.36710246172537,
+        "timestamp": "2026-12-01T09:00:05.500Z",
+        "frame_index": 55,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.34,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36695372209252,
+          29.761661557045638
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          518.0,
+          6.0,
+          808.0,
+          172.0
+        ],
+        "confidence": 0.838,
+        "track_id": 12,
+        "latitude": 29.761661557045638,
+        "longitude": -95.36695372209252,
+        "timestamp": "2026-12-01T09:00:05.500Z",
+        "frame_index": 55,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 3.21,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36701083950126,
+          29.761638959881648
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          640.0,
+          192.0,
+          648.0,
+          216.0
+        ],
+        "confidence": 0.678,
+        "track_id": 11,
+        "latitude": 29.761638959881648,
+        "longitude": -95.36701083950126,
+        "timestamp": "2026-12-01T09:00:05.500Z",
+        "frame_index": 55,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.95,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3671032095488,
+          29.761385571154513
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          732.0,
+          434.0,
+          784.0,
+          486.0
+        ],
+        "confidence": 0.835,
+        "track_id": 9,
+        "latitude": 29.761385571154513,
+        "longitude": -95.3671032095488,
+        "timestamp": "2026-12-01T09:00:05.599Z",
+        "frame_index": 56,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.27,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36695387793615,
+          29.76166162153124
+        ]
+      },
+      "properties": {
+        "object_class": "building",
+        "bbox": [
+          504.0,
+          6.0,
+          800.0,
+          206.0
+        ],
+        "confidence": 0.865,
+        "track_id": 12,
+        "latitude": 29.76166162153124,
+        "longitude": -95.36695387793615,
+        "timestamp": "2026-12-01T09:00:05.599Z",
+        "frame_index": 56,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.96,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3670107386558,
+          29.76163934046899
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          628.0,
+          228.0,
+          636.0,
+          250.0
+        ],
+        "confidence": 0.677,
+        "track_id": 11,
+        "latitude": 29.76163934046899,
+        "longitude": -95.3670107386558,
+        "timestamp": "2026-12-01T09:00:05.599Z",
+        "frame_index": 56,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.77,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36710409285625,
+          29.761386614253908
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          718.0,
+          478.0,
+          770.0,
+          530.0
+        ],
+        "confidence": 0.838,
+        "track_id": 9,
+        "latitude": 29.761386614253908,
+        "longitude": -95.36710409285625,
+        "timestamp": "2026-12-01T09:00:05.700Z",
+        "frame_index": 57,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.2,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36701079036227,
+          29.761639482295774
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          616.0,
+          264.0,
+          624.0,
+          288.0
+        ],
+        "confidence": 0.678,
+        "track_id": 11,
+        "latitude": 29.761639482295774,
+        "longitude": -95.36701079036227,
+        "timestamp": "2026-12-01T09:00:05.700Z",
+        "frame_index": 57,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.62,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36710492911702,
+          29.761387616613774
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          704.0,
+          522.0,
+          758.0,
+          576.0
+        ],
+        "confidence": 0.844,
+        "track_id": 9,
+        "latitude": 29.761387616613774,
+        "longitude": -95.36710492911702,
+        "timestamp": "2026-12-01T09:00:05.799Z",
+        "frame_index": 58,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.13,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36701068664686,
+          29.761639530704446
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          604.0,
+          302.0,
+          612.0,
+          326.0
+        ],
+        "confidence": 0.677,
+        "track_id": 11,
+        "latitude": 29.761639530704446,
+        "longitude": -95.36701068664686,
+        "timestamp": "2026-12-01T09:00:05.799Z",
+        "frame_index": 58,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.5,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36710593140143,
+          29.761388657879777
+        ]
+      },
+      "properties": {
+        "object_class": "boat",
+        "bbox": [
+          688.0,
+          568.0,
+          744.0,
+          624.0
+        ],
+        "confidence": 0.849,
+        "track_id": 9,
+        "latitude": 29.761388657879777,
+        "longitude": -95.36710593140143,
+        "timestamp": "2026-12-01T09:00:05.900Z",
+        "frame_index": 59,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.06,
+        "source": "aerial_heuristic_fallback"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36701068803534,
+          29.76163956875106
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "bbox": [
+          590.0,
+          342.0,
+          598.0,
+          366.0
+        ],
+        "confidence": 0.679,
+        "track_id": 11,
+        "latitude": 29.76163956875106,
+        "longitude": -95.36701068803534,
+        "timestamp": "2026-12-01T09:00:05.900Z",
+        "frame_index": 59,
+        "damage_level": "n/a",
+        "position_uncertainty_m": 2.4,
+        "source": "aerial_heuristic_fallback"
+      }
+    }
+  ]
+}

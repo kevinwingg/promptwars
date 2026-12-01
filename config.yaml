@@ -1,0 +1,120 @@
+project:
+  name: DisasterIQ
+  version: "0.1.0"
+  seed: 42
+  crs: "EPSG:4326"
+  outputs_dir: "outputs"
+  data_dir: "data"
+
+data:
+  uav_video: "data/uav_sample.mp4"
+  uav_telemetry: "data/uav_telemetry.csv"
+  uav_telemetry_srt: "data/uav_telemetry.srt"
+  pre_sat: "data/sat_pre.tif"
+  post_sat_t1: "data/sat_post_t1.tif"
+  post_sat_t2: "data/sat_post_t2.tif"
+  sar_vv: "data/sar_vv.tif"
+  population_raster: "data/population.tif"
+  roads_geojson: "data/roads.geojson"
+  facilities_geojson: "data/facilities.geojson"
+  dem_path: null
+
+camera:
+  width: 1280
+  height: 720
+  fx: 1050.0
+  fy: 1050.0
+  cx: 640.0
+  cy: 360.0
+  focal_length_mm: 24.0
+  sensor_width_mm: 29.257
+  sensor_height_mm: 16.457
+  dist_coeffs: [-0.04, 0.01, 0.0005, -0.0005, 0.0]
+
+georeferencing:
+  default_ground_elev_m: 0.0
+  kalman_process_noise: 0.25
+  kalman_measurement_noise: 3.5
+  dedup_distance_m: 4.0
+  low_confidence_threshold: 0.45
+
+vision:
+  model_path: "yolov8n.pt"
+  conf_threshold: 0.30
+  iou_threshold: 0.45
+  frame_skip: 1
+  classes:
+    - person
+    - car
+    - truck
+    - bus
+    - building
+    - boat
+
+damage:
+  weights_path: "outputs/damage_siamese_unet.pt"
+  use_heuristic_fallback: true
+  classes:
+    - no-damage
+    - minor-damage
+    - major-damage
+    - destroyed
+
+flood:
+  otsu_bias_db: 0.0
+  min_flood_area_px: 64
+  road_buffer_m: 12.0
+
+priority:
+  grid_size_m: 250.0
+  weights:
+    w1_damage: 0.40
+    w2_population: 0.25
+    w3_facilities: 0.20
+    w4_accessibility: 0.15
+
+planner:
+  max_route_time_min: 180
+  speed_kmh_default: 35.0
+  boat_speed_kmh: 22.0
+  fleet:
+    - unit_id: "RESCUE-1"
+      unit_type: "rescue_team"
+      capacity: 12
+      speed_kmh: 35.0
+      water_capable: false
+    - unit_id: "RESCUE-2"
+      unit_type: "rescue_team"
+      capacity: 12
+      speed_kmh: 35.0
+      water_capable: false
+    - unit_id: "BOAT-1"
+      unit_type: "boat"
+      capacity: 10
+      speed_kmh: 22.0
+      water_capable: true
+    - unit_id: "MED-1"
+      unit_type: "medical_unit"
+      capacity: 8
+      speed_kmh: 42.0
+      water_capable: false
+    - unit_id: "SUPPLY-1"
+      unit_type: "supply_truck"
+      capacity: 16
+      speed_kmh: 30.0
+      water_capable: false
+
+agent:
+  llm_provider: "auto" # auto | openai | gemini | ollama | rule_based
+  openai_model: "gpt-4o-mini"
+  gemini_model: "gemini-2.5-flash"
+  ollama_model: "llama3.1"
+  temperature: 0.1
+
+edge:
+  onnx_path: "outputs/yolov8n_disasteriq.onnx"
+  trt_path: "outputs/yolov8n_disasteriq_fp16.engine"
+  input_size: 640
+  frame_skip: 3
+  fp16: true
+  int8: false

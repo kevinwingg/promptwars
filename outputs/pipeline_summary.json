@@ -1,0 +1,6090 @@
+{
+  "executive_summary": "DisasterIQ assessed 48 buildings, 12 unique georeferenced UAV objects, and 19.7% SAR flood extent. OR-Tools dispatched 3 emergency units covering 33/57 priority demand across top zones.",
+  "llm_mode_used": "rule_based",
+  "damage_model_mode": "heuristic_fallback",
+  "detector_sources": [
+    "aerial_heuristic_fallback"
+  ],
+  "sar_otsu_threshold_db": -17.086,
+  "flooded_fraction": 0.1972,
+  "building_damage_counts": {
+    "destroyed": 23,
+    "no-damage": 25
+  },
+  "temporal_escalations": 10,
+  "road_status_counts": {
+    "clear": 23,
+    "blocked": 15,
+    "flooded": 2
+  },
+  "buildings_assessed": [
+    {
+      "building_id": "BLD-000",
+      "center_lat": 29.756599943423044,
+      "center_lon": -95.37408574402758,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.835,
+      "damage_t1": "no-damage",
+      "temporal_escalated": true,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.835
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37429116119364,
+              29.75644764227046
+            ],
+            [
+              -95.37388031390053,
+              29.756447655579038
+            ],
+            [
+              -95.3738803262402,
+              29.7567522442533
+            ],
+            [
+              -95.37429117477578,
+              29.75675223094456
+            ],
+            [
+              -95.37429116119364,
+              29.75644764227046
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-001",
+      "center_lat": 29.756658111898382,
+      "center_lon": -95.37326861806045,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37346803847784,
+              29.7565417602208
+            ],
+            [
+              -95.37306918962928,
+              29.756541770677398
+            ],
+            [
+              -95.37306919718228,
+              29.75677446327341
+            ],
+            [
+              -95.37346804695231,
+              29.7567744528167
+            ],
+            [
+              -95.37346803847784,
+              29.7565417602208
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-002",
+      "center_lat": 29.75736456845147,
+      "center_lon": -95.3741691424595,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37435679956091,
+              29.757204349278453
+            ],
+            [
+              -95.37398147145775,
+              29.75720436167324
+            ],
+            [
+              -95.37398148476095,
+              29.75752478735454
+            ],
+            [
+              -95.3743568140582,
+              29.757524774959595
+            ],
+            [
+              -95.37435679956091,
+              29.757204349278453
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-003",
+      "center_lat": 29.7591467892548,
+      "center_lon": -95.37419890580544,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37433858796904,
+              29.758986264227357
+            ],
+            [
+              -95.37405920961977,
+              29.7589862735167
+            ],
+            [
+              -95.37405922319654,
+              29.759307314130915
+            ],
+            [
+              -95.37433860243635,
+              29.75930730484145
+            ],
+            [
+              -95.37433858796904,
+              29.758986264227357
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-004",
+      "center_lat": 29.759110719792147,
+      "center_lon": -95.37331368558941,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.3735283808549,
+              29.758946057960163
+            ],
+            [
+              -95.37309897883496,
+              29.758946069364608
+            ],
+            [
+              -95.3730989896218,
+              29.7592753812717
+            ],
+            [
+              -95.37352839304579,
+              29.7592753698671
+            ],
+            [
+              -95.3735283808549,
+              29.758946057960163
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-005",
+      "center_lat": 29.759807535823544,
+      "center_lon": -95.37420567593043,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37434370550719,
+              29.759689531923385
+            ],
+            [
+              -95.37406763603003,
+              29.759689541116977
+            ],
+            [
+              -95.37406764603018,
+              29.759925539577605
+            ],
+            [
+              -95.37434371615423,
+              29.75992553038393
+            ],
+            [
+              -95.37434370550719,
+              29.759689531923385
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-006",
+      "center_lat": 29.76147662764407,
+      "center_lon": -95.37409198857446,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37425334770931,
+              29.761344972112763
+            ],
+            [
+              -95.3739306182187,
+              29.761344982583225
+            ],
+            [
+              -95.3739306290177,
+              29.76160828297597
+            ],
+            [
+              -95.37425335935207,
+              29.7616082725054
+            ],
+            [
+              -95.37425334770931,
+              29.761344972112763
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-007",
+      "center_lat": 29.76132552427421,
+      "center_lon": -95.37343134721941,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37360510475936,
+              29.761202934293344
+            ],
+            [
+              -95.37325758083942,
+              29.761202943832732
+            ],
+            [
+              -95.3732575892564,
+              29.761448114024596
+            ],
+            [
+              -95.37360511402235,
+              29.76144810448514
+            ],
+            [
+              -95.37360510475936,
+              29.761202934293344
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-008",
+      "center_lat": 29.76212889789632,
+      "center_lon": -95.37415562769651,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37434796037007,
+              29.762000909774756
+            ],
+            [
+              -95.37396328395285,
+              29.762000922440215
+            ],
+            [
+              -95.37396329453402,
+              29.7622568857358
+            ],
+            [
+              -95.37434797192893,
+              29.762256873070207
+            ],
+            [
+              -95.37434796037007,
+              29.762000909774756
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-009",
+      "center_lat": 29.763537093235534,
+      "center_lon": -95.37407966823912,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.719,
+      "damage_t1": "no-damage",
+      "temporal_escalated": true,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.719
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37423792813145,
+              29.76338573303058
+            ],
+            [
+              -95.37392139548317,
+              29.763385743270934
+            ],
+            [
+              -95.37392140787105,
+              29.76368845324769
+            ],
+            [
+              -95.37423794147075,
+              29.763688443007208
+            ],
+            [
+              -95.37423792813145,
+              29.76338573303058
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-010",
+      "center_lat": 29.76346852966224,
+      "center_lon": -95.37342926620639,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37362876977834,
+              29.763318283293128
+            ],
+            [
+              -95.37322975180602,
+              29.76331829424018
+            ],
+            [
+              -95.37322976203912,
+              29.763618775727064
+            ],
+            [
+              -95.37362878120194,
+              29.763618764779874
+            ],
+            [
+              -95.37362876977834,
+              29.763318283293128
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-011",
+      "center_lat": 29.764226581576516,
+      "center_lon": -95.37408466795486,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.811,
+      "damage_t1": "no-damage",
+      "temporal_escalated": true,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.811
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.3742661257606,
+              29.76410949161286
+            ],
+            [
+              -95.37390320018643,
+              29.764109503368008
+            ],
+            [
+              -95.37390320972712,
+              29.76434367128918
+            ],
+            [
+              -95.37426613614515,
+              29.764343659533925
+            ],
+            [
+              -95.3742661257606,
+              29.76410949161286
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-012",
+      "center_lat": 29.75660581587107,
+      "center_lon": -95.37141942251509,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37160057907067,
+              29.756449248348446
+            ],
+            [
+              -95.3712382609247,
+              29.756449252783252
+            ],
+            [
+              -95.37123826539626,
+              29.756762383141997
+            ],
+            [
+              -95.37160058466868,
+              29.756762378707133
+            ],
+            [
+              -95.37160057907067,
+              29.756449248348446
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-013",
+      "center_lat": 29.756621720503443,
+      "center_lon": -95.37066773860327,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37082728530568,
+              29.75651151722634
+            ],
+            [
+              -95.37050819000194,
+              29.756511519319176
+            ],
+            [
+              -95.3705081915517,
+              29.756731923586344
+            ],
+            [
+              -95.37082728755372,
+              29.75673192149349
+            ],
+            [
+              -95.37082728530568,
+              29.75651151722634
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-014",
+      "center_lat": 29.757271125848327,
+      "center_lon": -95.371513274661,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.95,
+      "damage_t1": "destroyed",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.95
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37171826796443,
+              29.757148093914353
+            ],
+            [
+              -95.37130827717188,
+              29.7571480992236
+            ],
+            [
+              -95.37130828085671,
+              29.757394157462432
+            ],
+            [
+              -95.37171827265091,
+              29.75739415215315
+            ],
+            [
+              -95.37171826796443,
+              29.757148093914353
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-015",
+      "center_lat": 29.759166217003468,
+      "center_lon": -95.37149696893553,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37167745137002,
+              29.759008455963006
+            ],
+            [
+              -95.37131648118479,
+              29.759008460593137
+            ],
+            [
+              -95.37131648593561,
+              29.759323977793983
+            ],
+            [
+              -95.37167745725168,
+              29.75932397316381
+            ],
+            [
+              -95.37167745137002,
+              29.759008455963006
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-016",
+      "center_lat": 29.759193668423592,
+      "center_lon": -95.3706981981097,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.925,
+      "damage_t1": "no-damage",
+      "temporal_escalated": true,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.925
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.3708464188892,
+              29.759083977115466
+            ],
+            [
+              -95.37054997537369,
+              29.759083979128096
+            ],
+            [
+              -95.37054997700731,
+              29.75930335956383
+            ],
+            [
+              -95.37084642116855,
+              29.759303357551193
+            ],
+            [
+              -95.3708464188892,
+              29.759083977115466
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-017",
+      "center_lat": 29.75980672546036,
+      "center_lon": -95.37140831649347,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.3715560653064,
+              29.759666826993506
+            ],
+            [
+              -95.37126056321249,
+              29.759666830585918
+            ],
+            [
+              -95.37126056727007,
+              29.759946623759262
+            ],
+            [
+              -95.37155607018492,
+              29.75994662016681
+            ],
+            [
+              -95.3715560653064,
+              29.759666826993506
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-018",
+      "center_lat": 29.7613826214204,
+      "center_lon": -95.37141372627052,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37157965441833,
+              29.76125532308573
+            ],
+            [
+              -95.37124779404331,
+              29.761255327133853
+            ],
+            [
+              -95.37124779770322,
+              29.7615099195445
+            ],
+            [
+              -95.37157965891714,
+              29.761509915496344
+            ],
+            [
+              -95.37157965441833,
+              29.76125532308573
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-019",
+      "center_lat": 29.761317944085086,
+      "center_lon": -95.37070743457751,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37085160749675,
+              29.76114894392646
+            ],
+            [
+              -95.37056325861286,
+              29.761148945904345
+            ],
+            [
+              -95.37056326117441,
+              29.761486944082257
+            ],
+            [
+              -95.37085161102601,
+              29.761486942104344
+            ],
+            [
+              -95.37085160749675,
+              29.76114894392646
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-020",
+      "center_lat": 29.762026692523268,
+      "center_lon": -95.37141303623682,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37162761509215,
+              29.761869256247476
+            ],
+            [
+              -95.37119845233842,
+              29.76186926148034
+            ],
+            [
+              -95.37119845671057,
+              29.762184128447263
+            ],
+            [
+              -95.37162762080604,
+              29.76218412321433
+            ],
+            [
+              -95.37162761509215,
+              29.761869256247476
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-021",
+      "center_lat": 29.763516360212392,
+      "center_lon": -95.371464830274,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37160721719657,
+              29.763351103762467
+            ],
+            [
+              -95.37132243788781,
+              29.763351107346438
+            ],
+            [
+              -95.37132244288414,
+              29.763681616504904
+            ],
+            [
+              -95.37160722312747,
+              29.763681612920884
+            ],
+            [
+              -95.37160721719657,
+              29.763351103762467
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-022",
+      "center_lat": 29.763522450436078,
+      "center_lon": -95.37074042771964,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.3709227548678,
+              29.76340303004574
+            ],
+            [
+              -95.3705580983412,
+              29.763403032638102
+            ],
+            [
+              -95.37055810013906,
+              29.76364187057295
+            ],
+            [
+              -95.37092275753045,
+              29.763641867980557
+            ],
+            [
+              -95.3709227548678,
+              29.76340303004574
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-023",
+      "center_lat": 29.764273650888022,
+      "center_lon": -95.37140091003586,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37157106718216,
+              29.764125778743225
+            ],
+            [
+              -95.37123074818838,
+              29.764125782861793
+            ],
+            [
+              -95.37123075238985,
+              29.764421522810604
+            ],
+            [
+              -95.371571072383,
+              29.76442151869199
+            ],
+            [
+              -95.37157106718216,
+              29.764125778743225
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-024",
+      "center_lat": 29.75653605918025,
+      "center_lon": -95.36873511224852,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36890391288858,
+              29.756425176513602
+            ],
+            [
+              -95.3685663139532,
+              29.75642517379635
+            ],
+            [
+              -95.36856631123678,
+              29.756646941629672
+            ],
+            [
+              -95.36890391091552,
+              29.75664694434695
+            ],
+            [
+              -95.36890391288858,
+              29.756425176513602
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-025",
+      "center_lat": 29.756546891581618,
+      "center_lon": -95.36802585199078,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36816881435837,
+              29.75640152804491
+            ],
+            [
+              -95.36788289474447,
+              29.756401524210855
+            ],
+            [
+              -95.36788288921053,
+              29.75669225496068
+            ],
+            [
+              -95.36816880964979,
+              29.75669225879478
+            ],
+            [
+              -95.36816881435837,
+              29.75640152804491
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-026",
+      "center_lat": 29.757302261647745,
+      "center_lon": -95.36867818252446,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.95,
+      "damage_t1": "destroyed",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.95
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36884128282463,
+              29.75715669101362
+            ],
+            [
+              -95.36851508546714,
+              29.757156688247736
+            ],
+            [
+              -95.36851508175282,
+              29.757447832077627
+            ],
+            [
+              -95.36884128005325,
+              29.757447834843546
+            ],
+            [
+              -95.36884128282463,
+              29.75715669101362
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-027",
+      "center_lat": 29.759188022786095,
+      "center_lon": -95.36876972977672,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.95,
+      "damage_t1": "destroyed",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.95
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.3689109848144,
+              29.759049035703576
+            ],
+            [
+              -95.36862847758262,
+              29.759049033503555
+            ],
+            [
+              -95.36862847434918,
+              29.75932700971487
+            ],
+            [
+              -95.3689109823607,
+              29.759327011914923
+            ],
+            [
+              -95.3689109848144,
+              29.759049035703576
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-028",
+      "center_lat": 29.75913221804461,
+      "center_lon": -95.3679757918184,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36813228744565,
+              29.75900302578688
+            ],
+            [
+              -95.36781930087123,
+              29.75900302147121
+            ],
+            [
+              -95.36781929578964,
+              29.759261410114686
+            ],
+            [
+              -95.36813228316704,
+              29.7592614144304
+            ],
+            [
+              -95.36813228744565,
+              29.75900302578688
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-029",
+      "center_lat": 29.759727295752608,
+      "center_lon": -95.3687786971582,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.95,
+      "damage_t1": "destroyed",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.95
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.3689814566505,
+              29.759562449270113
+            ],
+            [
+              -95.36857594100924,
+              29.759562446139608
+            ],
+            [
+              -95.36857593700218,
+              29.759892141920222
+            ],
+            [
+              -95.36898145397093,
+              29.75989214505078
+            ],
+            [
+              -95.3689814566505,
+              29.759562449270113
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-030",
+      "center_lat": 29.761423419353225,
+      "center_lon": -95.3688469902515,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.95,
+      "damage_t1": "no-damage",
+      "temporal_escalated": true,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.95
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36900466786118,
+              29.761273522391235
+            ],
+            [
+              -95.36868931547872,
+              29.76127352011948
+            ],
+            [
+              -95.36868931217248,
+              29.76157331612385
+            ],
+            [
+              -95.36900466549368,
+              29.761573318395627
+            ],
+            [
+              -95.36900466786118,
+              29.761273522391235
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-031",
+      "center_lat": 29.76146739439217,
+      "center_lon": -95.36807169769556,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.95,
+      "damage_t1": "destroyed",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.95
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36822515575444,
+              29.761356777801847
+            ],
+            [
+              -95.36791824343327,
+              29.761356773792222
+            ],
+            [
+              -95.36791823929957,
+              29.761578010802605
+            ],
+            [
+              -95.36822515229495,
+              29.76157801481226
+            ],
+            [
+              -95.36822515575444,
+              29.761356777801847
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-032",
+      "center_lat": 29.762124557780687,
+      "center_lon": -95.36869784236403,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.95,
+      "damage_t1": "destroyed",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.95
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.3688584914173,
+              29.76195612818548
+            ],
+            [
+              -95.36853719699727,
+              29.761956125508657
+            ],
+            [
+              -95.36853719277343,
+              29.76229298717647
+            ],
+            [
+              -95.36885848826813,
+              29.76229298985334
+            ],
+            [
+              -95.3688584914173,
+              29.76195612818548
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-033",
+      "center_lat": 29.76363613449875,
+      "center_lon": -95.3688164899238,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.95,
+      "damage_t1": "no-damage",
+      "temporal_escalated": true,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.95
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36896452366626,
+              29.76352504354972
+            ],
+            [
+              -95.36866845835112,
+              29.763525041348547
+            ],
+            [
+              -95.36866845585475,
+              29.763747225280227
+            ],
+            [
+              -95.36896452182306,
+              29.76374722748142
+            ],
+            [
+              -95.36896452366626,
+              29.76352504354972
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-034",
+      "center_lat": 29.763602306308577,
+      "center_lon": -95.36790954695586,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.878,
+      "damage_t1": "no-damage",
+      "temporal_escalated": true,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.878
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.3681176510182,
+              29.763437632719068
+            ],
+            [
+              -95.36770144907591,
+              29.76343762677126
+            ],
+            [
+              -95.36770144221302,
+              29.763766979566523
+            ],
+            [
+              -95.36811764551642,
+              29.763766985514415
+            ],
+            [
+              -95.3681176510182,
+              29.763437632719068
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-035",
+      "center_lat": 29.76426322712714,
+      "center_lon": -95.36870976709538,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.807,
+      "damage_t1": "no-damage",
+      "temporal_escalated": true,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.807
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36887509419007,
+              29.76414900700218
+            ],
+            [
+              -95.36854444247372,
+              29.764149004277083
+            ],
+            [
+              -95.3685444396257,
+              29.764377447043458
+            ],
+            [
+              -95.36887509209208,
+              29.764377449768585
+            ],
+            [
+              -95.36887509419007,
+              29.76414900700218
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-036",
+      "center_lat": 29.756564255847923,
+      "center_lon": -95.3661944064028,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36633897285601,
+              29.756403519482884
+            ],
+            [
+              -95.36604985145833,
+              29.756403511603697
+            ],
+            [
+              -95.3660498394882,
+              29.756724992051108
+            ],
+            [
+              -95.36633896180872,
+              29.756724999930398
+            ],
+            [
+              -95.36633897285601,
+              29.756403519482884
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-037",
+      "center_lat": 29.756628904663895,
+      "center_lon": -95.36557562220634,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36578237146448,
+              29.756508250376097
+            ],
+            [
+              -95.36536888307002,
+              29.756508237173737
+            ],
+            [
+              -95.36536887245293,
+              29.756749558626392
+            ],
+            [
+              -95.36578236183811,
+              29.756749571828887
+            ],
+            [
+              -95.36578237146448,
+              29.756508250376097
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-038",
+      "center_lat": 29.757372722641627,
+      "center_lon": -95.36622734026123,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.827,
+      "damage_t1": "no-damage",
+      "temporal_escalated": true,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.827
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36640317039188,
+              29.757255384245347
+            ],
+            [
+              -95.36605151845554,
+              29.757255374749427
+            ],
+            [
+              -95.36605150972095,
+              29.757490060802134
+            ],
+            [
+              -95.3664031624767,
+              29.757490070298147
+            ],
+            [
+              -95.36640317039188,
+              29.757255384245347
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-039",
+      "center_lat": 29.759070539538076,
+      "center_lon": -95.366340546646,
+      "damage_level": "no-damage",
+      "severity_score": 0.0,
+      "confidence": 0.92,
+      "damage_t1": "no-damage",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.92,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.05
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36653101314796,
+              29.758954594773343
+            ],
+            [
+              -95.36615008810959,
+              29.75895458481254
+            ],
+            [
+              -95.36615007970555,
+              29.759186484026532
+            ],
+            [
+              -95.366531005621,
+              29.759186493987432
+            ],
+            [
+              -95.36653101314796,
+              29.758954594773343
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-040",
+      "center_lat": 29.759151578542763,
+      "center_lon": -95.36546902289747,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.95,
+      "damage_t1": "no-damage",
+      "temporal_escalated": true,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.95
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36561996461089,
+              29.75899254751743
+            ],
+            [
+              -95.36531809486192,
+              29.758992537635248
+            ],
+            [
+              -95.3653180807074,
+              29.759310609392024
+            ],
+            [
+              -95.36561995140973,
+              29.75931061927434
+            ],
+            [
+              -95.36561996461089,
+              29.75899254751743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-041",
+      "center_lat": 29.759745684077824,
+      "center_lon": -95.36636091230434,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.95,
+      "damage_t1": "destroyed",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.95
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36657205135012,
+              29.7596123266518
+            ],
+            [
+              -95.36614978236653,
+              29.75961231567475
+            ],
+            [
+              -95.36614977269949,
+              29.759879041164144
+            ],
+            [
+              -95.36657204280141,
+              29.75987905214132
+            ],
+            [
+              -95.36657205135012,
+              29.7596123266518
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-042",
+      "center_lat": 29.76147450502393,
+      "center_lon": -95.36625088068203,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.95,
+      "damage_t1": "destroyed",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.95
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36640899395256,
+              29.761307852243355
+            ],
+            [
+              -95.36609277915757,
+              29.76130784375994
+            ],
+            [
+              -95.36609276688827,
+              29.76164115761127
+            ],
+            [
+              -95.3664089827298,
+              29.7616411660948
+            ],
+            [
+              -95.36640899395256,
+              29.761307852243355
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-043",
+      "center_lat": 29.7613211690383,
+      "center_lon": -95.36548139643189,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.95,
+      "damage_t1": "destroyed",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.95
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36562742405798,
+              29.76118645101927
+            ],
+            [
+              -95.3653353803598,
+              29.761186441485634
+            ],
+            [
+              -95.36533536841519,
+              29.76145588689335
+            ],
+            [
+              -95.36562741289471,
+              29.761455896427087
+            ],
+            [
+              -95.36562742405798,
+              29.76118645101927
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-044",
+      "center_lat": 29.76214702726628,
+      "center_lon": -95.3662646751667,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.95,
+      "damage_t1": "destroyed",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.95
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36646562868864,
+              29.762009261750933
+            ],
+            [
+              -95.3660637313173,
+              29.76200925101057
+            ],
+            [
+              -95.36606372109506,
+              29.76228479247342
+            ],
+            [
+              -95.36646561956599,
+              29.762284803213905
+            ],
+            [
+              -95.36646562868864,
+              29.762009261750933
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-045",
+      "center_lat": 29.76348689946643,
+      "center_lon": -95.36638419805008,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.95,
+      "damage_t1": "destroyed",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.95
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36658722829034,
+              29.763328330236572
+            ],
+            [
+              -95.36618117856665,
+              29.763328319751828
+            ],
+            [
+              -95.36618116717054,
+              29.763645468380783
+            ],
+            [
+              -95.36658721817295,
+              29.763645478865666
+            ],
+            [
+              -95.36658722829034,
+              29.763328330236572
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-046",
+      "center_lat": 29.763623743885184,
+      "center_lon": -95.3654870795366,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.95,
+      "damage_t1": "destroyed",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.95
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36567138963849,
+              29.763489440277638
+            ],
+            [
+              -95.36530278093839,
+              29.76348942825984
+            ],
+            [
+              -95.36530276894318,
+              29.763758047233114
+            ],
+            [
+              -95.36567137862647,
+              29.76375805925103
+            ],
+            [
+              -95.36567138963849,
+              29.763489440277638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "building_id": "BLD-047",
+      "center_lat": 29.76430032113334,
+      "center_lon": -95.36625304204108,
+      "damage_level": "destroyed",
+      "severity_score": 1.0,
+      "confidence": 0.95,
+      "damage_t1": "destroyed",
+      "temporal_escalated": false,
+      "model_mode": "heuristic_fallback",
+      "probabilities": {
+        "no-damage": 0.05,
+        "minor-damage": 0.05,
+        "major-damage": 0.05,
+        "destroyed": 0.95
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36642500956745,
+              29.764176418863446
+            ],
+            [
+              -95.36608108324268,
+              29.764176409641664
+            ],
+            [
+              -95.36608107409161,
+              29.76442422317727
+            ],
+            [
+              -95.36642500126268,
+              29.764424232399154
+            ],
+            [
+              -95.36642500956745,
+              29.764176418863446
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "road_statuses": [
+    {
+      "properties": {
+        "segment_id": "R-000",
+        "name": "Ave -480m (0)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37476270852842,
+            29.756069667661897
+          ],
+          [
+            -95.37228135426886,
+            29.75606973746763
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-001",
+        "name": "Ave -480m (1)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37228135426886,
+            29.75606973746763
+          ],
+          [
+            -95.3698,
+            29.756069760736217
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-002",
+        "name": "Ave -480m (2)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.756069760736217
+          ],
+          [
+            -95.36731864573112,
+            29.75606973746763
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-003",
+        "name": "Ave -480m (3)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36731864573112,
+            29.75606973746763
+          ],
+          [
+            -95.36483729147156,
+            29.756069667661897
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-004",
+        "name": "Ave -240m (4)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "blocked",
+        "damage_level": "major-damage",
+        "flood_overlap_ratio": 0.441,
+        "passable_land": false,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37476281521343,
+            29.758234787637157
+          ],
+          [
+            -95.37228140761135,
+            29.75823485744899
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-005",
+        "name": "Ave -240m (5)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "blocked",
+        "damage_level": "major-damage",
+        "flood_overlap_ratio": 1.0,
+        "passable_land": false,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37228140761135,
+            29.75823485744899
+          ],
+          [
+            -95.3698,
+            29.7582348807196
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-006",
+        "name": "Ave -240m (6)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "blocked",
+        "damage_level": "major-damage",
+        "flood_overlap_ratio": 0.572,
+        "passable_land": false,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.7582348807196
+          ],
+          [
+            -95.36731859238863,
+            29.75823485744899
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-007",
+        "name": "Ave -240m (7)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36731859238863,
+            29.75823485744899
+          ],
+          [
+            -95.36483718478658,
+            29.75823478763716
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-008",
+        "name": "Ave +0m (8)",
+        "road_type": "primary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 50.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37476292190301,
+            29.760399906909438
+          ],
+          [
+            -95.37228146095616,
+            29.760399976727356
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-009",
+        "name": "Ave +0m (9)",
+        "road_type": "primary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 50.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37228146095616,
+            29.760399976727356
+          ],
+          [
+            -95.3698,
+            29.760400000000004
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-010",
+        "name": "Ave +0m (10)",
+        "road_type": "primary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 50.0,
+        "synthetic": true,
+        "status": "blocked",
+        "damage_level": "major-damage",
+        "flood_overlap_ratio": 0.716,
+        "passable_land": false,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.760400000000004
+          ],
+          [
+            -95.36731853904384,
+            29.760399976727356
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-011",
+        "name": "Ave +0m (11)",
+        "road_type": "primary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 50.0,
+        "synthetic": true,
+        "status": "blocked",
+        "damage_level": "major-damage",
+        "flood_overlap_ratio": 1.0,
+        "passable_land": false,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36731853904384,
+            29.760399976727356
+          ],
+          [
+            -95.36483707809698,
+            29.760399906909438
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-012",
+        "name": "Ave +240m (12)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37476302859717,
+            29.762565025472504
+          ],
+          [
+            -95.37228151430324,
+            29.762565095296527
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-013",
+        "name": "Ave +240m (13)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37228151430324,
+            29.762565095296527
+          ],
+          [
+            -95.3698,
+            29.762565118571196
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-014",
+        "name": "Ave +240m (14)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "blocked",
+        "damage_level": "major-damage",
+        "flood_overlap_ratio": 0.641,
+        "passable_land": false,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.762565118571196
+          ],
+          [
+            -95.36731848569676,
+            29.76256509529652
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-015",
+        "name": "Ave +240m (15)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "blocked",
+        "damage_level": "major-damage",
+        "flood_overlap_ratio": 1.0,
+        "passable_land": false,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36731848569676,
+            29.76256509529652
+          ],
+          [
+            -95.36483697140282,
+            29.762565025472504
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-016",
+        "name": "Ave +480m (16)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37476313529592,
+            29.764730143320158
+          ],
+          [
+            -95.37228156765262,
+            29.764730213150266
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-017",
+        "name": "Ave +480m (17)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37228156765262,
+            29.764730213150266
+          ],
+          [
+            -95.3698,
+            29.76473023642696
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-018",
+        "name": "Ave +480m (18)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.76473023642696
+          ],
+          [
+            -95.36731843234736,
+            29.764730213150266
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-019",
+        "name": "Ave +480m (19)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36731843234736,
+            29.764730213150266
+          ],
+          [
+            -95.36483686470405,
+            29.764730143320158
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-020",
+        "name": "St -480m (20)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37476270852842,
+            29.756069667661897
+          ],
+          [
+            -95.37476281521343,
+            29.758234787637157
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-021",
+        "name": "St -480m (21)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37476281521343,
+            29.758234787637157
+          ],
+          [
+            -95.37476292190301,
+            29.760399906909438
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-022",
+        "name": "St -480m (22)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37476292190301,
+            29.760399906909438
+          ],
+          [
+            -95.37476302859717,
+            29.762565025472504
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-023",
+        "name": "St -480m (23)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37476302859717,
+            29.762565025472504
+          ],
+          [
+            -95.37476313529592,
+            29.764730143320158
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-024",
+        "name": "St -240m (24)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "blocked",
+        "damage_level": "major-damage",
+        "flood_overlap_ratio": 0.442,
+        "passable_land": false,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37228135426886,
+            29.75606973746763
+          ],
+          [
+            -95.37228140761135,
+            29.75823485744899
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-025",
+        "name": "St -240m (25)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "flooded",
+        "damage_level": "minor-damage",
+        "flood_overlap_ratio": 0.15,
+        "passable_land": false,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37228140761135,
+            29.75823485744899
+          ],
+          [
+            -95.37228146095616,
+            29.760399976727356
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-026",
+        "name": "St -240m (26)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37228146095616,
+            29.760399976727356
+          ],
+          [
+            -95.37228151430324,
+            29.762565095296527
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-027",
+        "name": "St -240m (27)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.37228151430324,
+            29.762565095296527
+          ],
+          [
+            -95.37228156765262,
+            29.764730213150266
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-028",
+        "name": "St +0m (28)",
+        "road_type": "primary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 50.0,
+        "synthetic": true,
+        "status": "blocked",
+        "damage_level": "major-damage",
+        "flood_overlap_ratio": 0.481,
+        "passable_land": false,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.756069760736217
+          ],
+          [
+            -95.3698,
+            29.7582348807196
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-029",
+        "name": "St +0m (29)",
+        "road_type": "primary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 50.0,
+        "synthetic": true,
+        "status": "flooded",
+        "damage_level": "minor-damage",
+        "flood_overlap_ratio": 0.111,
+        "passable_land": false,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.7582348807196
+          ],
+          [
+            -95.3698,
+            29.760400000000004
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-030",
+        "name": "St +0m (30)",
+        "road_type": "primary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 50.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.760400000000004
+          ],
+          [
+            -95.3698,
+            29.762565118571196
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-031",
+        "name": "St +0m (31)",
+        "road_type": "primary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 50.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.3698,
+            29.762565118571196
+          ],
+          [
+            -95.3698,
+            29.76473023642696
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-032",
+        "name": "St +240m (32)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36731864573112,
+            29.75606973746763
+          ],
+          [
+            -95.36731859238863,
+            29.75823485744899
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-033",
+        "name": "St +240m (33)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "blocked",
+        "damage_level": "major-damage",
+        "flood_overlap_ratio": 0.519,
+        "passable_land": false,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36731859238863,
+            29.75823485744899
+          ],
+          [
+            -95.36731853904384,
+            29.760399976727356
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-034",
+        "name": "St +240m (34)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "blocked",
+        "damage_level": "major-damage",
+        "flood_overlap_ratio": 1.0,
+        "passable_land": false,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36731853904384,
+            29.760399976727356
+          ],
+          [
+            -95.36731848569676,
+            29.76256509529652
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-035",
+        "name": "St +240m (35)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "blocked",
+        "damage_level": "major-damage",
+        "flood_overlap_ratio": 0.437,
+        "passable_land": false,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36731848569676,
+            29.76256509529652
+          ],
+          [
+            -95.36731843234736,
+            29.764730213150266
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-036",
+        "name": "St +480m (36)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "clear",
+        "damage_level": "no-damage",
+        "flood_overlap_ratio": 0.0,
+        "passable_land": true,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36483729147156,
+            29.756069667661897
+          ],
+          [
+            -95.36483718478658,
+            29.75823478763716
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-037",
+        "name": "St +480m (37)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "blocked",
+        "damage_level": "major-damage",
+        "flood_overlap_ratio": 0.578,
+        "passable_land": false,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36483718478658,
+            29.75823478763716
+          ],
+          [
+            -95.36483707809698,
+            29.760399906909438
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-038",
+        "name": "St +480m (38)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "blocked",
+        "damage_level": "major-damage",
+        "flood_overlap_ratio": 1.0,
+        "passable_land": false,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36483707809698,
+            29.760399906909438
+          ],
+          [
+            -95.36483697140282,
+            29.762565025472504
+          ]
+        ]
+      }
+    },
+    {
+      "properties": {
+        "segment_id": "R-039",
+        "name": "St +480m (39)",
+        "road_type": "secondary",
+        "length_m": 240.0,
+        "speed_limit_kmh": 35.0,
+        "synthetic": true,
+        "status": "blocked",
+        "damage_level": "major-damage",
+        "flood_overlap_ratio": 0.311,
+        "passable_land": false,
+        "passable_boat": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.36483697140282,
+            29.762565025472504
+          ],
+          [
+            -95.36483686470405,
+            29.764730143320158
+          ]
+        ]
+      }
+    }
+  ],
+  "flood_polygons_geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "hazard": "flood_water",
+          "threshold_db": -17.09
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -95.36618086936157,
+                29.763782850622956
+              ],
+              [
+                -95.36618086936157,
+                29.763737743979046
+              ],
+              [
+                -95.36638765777451,
+                29.763737743979046
+              ],
+              [
+                -95.36638765777451,
+                29.763692637335136
+              ],
+              [
+                -95.36659444618743,
+                29.763692637335136
+              ],
+              [
+                -95.36659444618743,
+                29.763647530691227
+              ],
+              [
+                -95.36680123460037,
+                29.763647530691227
+              ],
+              [
+                -95.36680123460037,
+                29.763602424047317
+              ],
+              [
+                -95.3670080230133,
+                29.763602424047317
+              ],
+              [
+                -95.3670080230133,
+                29.763557317403407
+              ],
+              [
+                -95.36721481142624,
+                29.763557317403407
+              ],
+              [
+                -95.36721481142624,
+                29.763512210759497
+              ],
+              [
+                -95.36736990273593,
+                29.763512210759497
+              ],
+              [
+                -95.36736990273593,
+                29.763467104115588
+              ],
+              [
+                -95.36757669114887,
+                29.763467104115588
+              ],
+              [
+                -95.36757669114887,
+                29.763421997471678
+              ],
+              [
+                -95.3677834795618,
+                29.763421997471678
+              ],
+              [
+                -95.3677834795618,
+                29.763376890827768
+              ],
+              [
+                -95.36799026797473,
+                29.763376890827768
+              ],
+              [
+                -95.36799026797473,
+                29.76333178418386
+              ],
+              [
+                -95.36819705638766,
+                29.76333178418386
+              ],
+              [
+                -95.36819705638766,
+                29.76328667753995
+              ],
+              [
+                -95.3684038448006,
+                29.76328667753995
+              ],
+              [
+                -95.3684038448006,
+                29.76324157089604
+              ],
+              [
+                -95.36861063321352,
+                29.76324157089604
+              ],
+              [
+                -95.36861063321352,
+                29.76319646425213
+              ],
+              [
+                -95.36866233031675,
+                29.76319646425213
+              ],
+              [
+                -95.36866233031675,
+                29.76315135760822
+              ],
+              [
+                -95.36871402741998,
+                29.76315135760822
+              ],
+              [
+                -95.36871402741998,
+                29.76310625096431
+              ],
+              [
+                -95.36876572452323,
+                29.76310625096431
+              ],
+              [
+                -95.36876572452323,
+                29.76297093103258
+              ],
+              [
+                -95.36881742162646,
+                29.76297093103258
+              ],
+              [
+                -95.36881742162646,
+                29.76279050445694
+              ],
+              [
+                -95.36886911872969,
+                29.76279050445694
+              ],
+              [
+                -95.36886911872969,
+                29.76265518452521
+              ],
+              [
+                -95.36892081583292,
+                29.76265518452521
+              ],
+              [
+                -95.36892081583292,
+                29.762519864593482
+              ],
+              [
+                -95.36897251293615,
+                29.762519864593482
+              ],
+              [
+                -95.36897251293615,
+                29.762339438017843
+              ],
+              [
+                -95.36902421003938,
+                29.762339438017843
+              ],
+              [
+                -95.36902421003938,
+                29.762204118086114
+              ],
+              [
+                -95.36907590714262,
+                29.762204118086114
+              ],
+              [
+                -95.36907590714262,
+                29.762068798154385
+              ],
+              [
+                -95.36912760424585,
+                29.762068798154385
+              ],
+              [
+                -95.36912760424585,
+                29.761888371578745
+              ],
+              [
+                -95.36917930134908,
+                29.761888371578745
+              ],
+              [
+                -95.36917930134908,
+                29.761753051647016
+              ],
+              [
+                -95.36923099845232,
+                29.761753051647016
+              ],
+              [
+                -95.36923099845232,
+                29.761617731715287
+              ],
+              [
+                -95.36928269555555,
+                29.761617731715287
+              ],
+              [
+                -95.36928269555555,
+                29.761437305139648
+              ],
+              [
+                -95.36933439265879,
+                29.761437305139648
+              ],
+              [
+                -95.36933439265879,
+                29.76125687856401
+              ],
+              [
+                -95.36928269555555,
+                29.76125687856401
+              ],
+              [
+                -95.36928269555555,
+                29.76098623870055
+              ],
+              [
+                -95.36923099845232,
+                29.76098623870055
+              ],
+              [
+                -95.36923099845232,
+                29.76071559883709
+              ],
+              [
+                -95.36917930134908,
+                29.76071559883709
+              ],
+              [
+                -95.36917930134908,
+                29.760490065617542
+              ],
+              [
+                -95.36912760424585,
+                29.760490065617542
+              ],
+              [
+                -95.36912760424585,
+                29.760219425754087
+              ],
+              [
+                -95.36907590714262,
+                29.760219425754087
+              ],
+              [
+                -95.36907590714262,
+                29.75999389253454
+              ],
+              [
+                -95.36902421003938,
+                29.75999389253454
+              ],
+              [
+                -95.36902421003938,
+                29.75972325267108
+              ],
+              [
+                -95.36897251293615,
+                29.75972325267108
+              ],
+              [
+                -95.36897251293615,
+                29.75945261280762
+              ],
+              [
+                -95.36892081583292,
+                29.75945261280762
+              ],
+              [
+                -95.36892081583292,
+                29.7593623995198
+              ],
+              [
+                -95.36886911872969,
+                29.7593623995198
+              ],
+              [
+                -95.36886911872969,
+                29.759317292875892
+              ],
+              [
+                -95.36835214769735,
+                29.759317292875892
+              ],
+              [
+                -95.36835214769735,
+                29.759272186231982
+              ],
+              [
+                -95.36721481142624,
+                29.759272186231982
+              ],
+              [
+                -95.36721481142624,
+                29.759227079588072
+              ],
+              [
+                -95.36612917225834,
+                29.759227079588072
+              ],
+              [
+                -95.36612917225834,
+                29.759181972944162
+              ],
+              [
+                -95.36499183598721,
+                29.759181972944162
+              ],
+              [
+                -95.36499183598721,
+                29.759136866300253
+              ],
+              [
+                -95.36447486495489,
+                29.759136866300253
+              ],
+              [
+                -95.36447486495489,
+                29.759181972944162
+              ],
+              [
+                -95.36442316785165,
+                29.759181972944162
+              ],
+              [
+                -95.36442316785165,
+                29.75940750616371
+              ],
+              [
+                -95.36437147074842,
+                29.75940750616371
+              ],
+              [
+                -95.36437147074842,
+                29.7598134659589
+              ],
+              [
+                -95.36431977364519,
+                29.7598134659589
+              ],
+              [
+                -95.36431977364519,
+                29.760264532397997
+              ],
+              [
+                -95.36426807654196,
+                29.760264532397997
+              ],
+              [
+                -95.36426807654196,
+                29.76071559883709
+              ],
+              [
+                -95.36421637943872,
+                29.76071559883709
+              ],
+              [
+                -95.36421637943872,
+                29.76116666527619
+              ],
+              [
+                -95.36416468233548,
+                29.76116666527619
+              ],
+              [
+                -95.36416468233548,
+                29.761617731715287
+              ],
+              [
+                -95.36411298523225,
+                29.761617731715287
+              ],
+              [
+                -95.36411298523225,
+                29.762068798154385
+              ],
+              [
+                -95.36406128812902,
+                29.762068798154385
+              ],
+              [
+                -95.36406128812902,
+                29.762519864593482
+              ],
+              [
+                -95.36400959102579,
+                29.762519864593482
+              ],
+              [
+                -95.36400959102579,
+                29.76274539781303
+              ],
+              [
+                -95.36406128812902,
+                29.76274539781303
+              ],
+              [
+                -95.36406128812902,
+                29.76279050445694
+              ],
+              [
+                -95.36416468233548,
+                29.76279050445694
+              ],
+              [
+                -95.36416468233548,
+                29.76283561110085
+              ],
+              [
+                -95.36421637943872,
+                29.76283561110085
+              ],
+              [
+                -95.36421637943872,
+                29.76288071774476
+              ],
+              [
+                -95.36431977364519,
+                29.76288071774476
+              ],
+              [
+                -95.36431977364519,
+                29.76292582438867
+              ],
+              [
+                -95.36437147074842,
+                29.76292582438867
+              ],
+              [
+                -95.36437147074842,
+                29.76297093103258
+              ],
+              [
+                -95.36447486495489,
+                29.76297093103258
+              ],
+              [
+                -95.36447486495489,
+                29.76301603767649
+              ],
+              [
+                -95.36452656205812,
+                29.76301603767649
+              ],
+              [
+                -95.36452656205812,
+                29.7630611443204
+              ],
+              [
+                -95.3646299562646,
+                29.7630611443204
+              ],
+              [
+                -95.3646299562646,
+                29.76310625096431
+              ],
+              [
+                -95.36468165336782,
+                29.76310625096431
+              ],
+              [
+                -95.36468165336782,
+                29.76315135760822
+              ],
+              [
+                -95.36478504757429,
+                29.76315135760822
+              ],
+              [
+                -95.36478504757429,
+                29.76319646425213
+              ],
+              [
+                -95.36483674467752,
+                29.76319646425213
+              ],
+              [
+                -95.36483674467752,
+                29.76324157089604
+              ],
+              [
+                -95.36494013888398,
+                29.76324157089604
+              ],
+              [
+                -95.36494013888398,
+                29.76328667753995
+              ],
+              [
+                -95.36499183598721,
+                29.76328667753995
+              ],
+              [
+                -95.36499183598721,
+                29.76333178418386
+              ],
+              [
+                -95.36509523019369,
+                29.76333178418386
+              ],
+              [
+                -95.36509523019369,
+                29.763376890827768
+              ],
+              [
+                -95.36514692729692,
+                29.763376890827768
+              ],
+              [
+                -95.36514692729692,
+                29.763421997471678
+              ],
+              [
+                -95.36525032150338,
+                29.763421997471678
+              ],
+              [
+                -95.36525032150338,
+                29.763467104115588
+              ],
+              [
+                -95.36530201860661,
+                29.763467104115588
+              ],
+              [
+                -95.36530201860661,
+                29.763512210759497
+              ],
+              [
+                -95.36540541281308,
+                29.763512210759497
+              ],
+              [
+                -95.36540541281308,
+                29.763557317403407
+              ],
+              [
+                -95.36545710991632,
+                29.763557317403407
+              ],
+              [
+                -95.36545710991632,
+                29.763602424047317
+              ],
+              [
+                -95.36556050412278,
+                29.763602424047317
+              ],
+              [
+                -95.36556050412278,
+                29.763647530691227
+              ],
+              [
+                -95.36561220122601,
+                29.763647530691227
+              ],
+              [
+                -95.36561220122601,
+                29.763692637335136
+              ],
+              [
+                -95.36571559543248,
+                29.763692637335136
+              ],
+              [
+                -95.36571559543248,
+                29.763737743979046
+              ],
+              [
+                -95.36576729253571,
+                29.763737743979046
+              ],
+              [
+                -95.36576729253571,
+                29.763782850622956
+              ],
+              [
+                -95.36618086936157,
+                29.763782850622956
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "hazard": "flood_water",
+          "threshold_db": -17.09
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -95.37326337250448,
+                29.758550479929426
+              ],
+              [
+                -95.37326337250448,
+                29.758505373285516
+              ],
+              [
+                -95.37331506960771,
+                29.758505373285516
+              ],
+              [
+                -95.37331506960771,
+                29.758370053353786
+              ],
+              [
+                -95.37336676671096,
+                29.758370053353786
+              ],
+              [
+                -95.37336676671096,
+                29.758099413490328
+              ],
+              [
+                -95.37341846381419,
+                29.758099413490328
+              ],
+              [
+                -95.37341846381419,
+                29.75778366698296
+              ],
+              [
+                -95.37347016091742,
+                29.75778366698296
+              ],
+              [
+                -95.37347016091742,
+                29.7575130271195
+              ],
+              [
+                -95.37352185802065,
+                29.7575130271195
+              ],
+              [
+                -95.37352185802065,
+                29.75737770718777
+              ],
+              [
+                -95.37347016091742,
+                29.75737770718777
+              ],
+              [
+                -95.37347016091742,
+                29.75733260054386
+              ],
+              [
+                -95.37290149278186,
+                29.75733260054386
+              ],
+              [
+                -95.37290149278186,
+                29.757287493899952
+              ],
+              [
+                -95.37166076230426,
+                29.757287493899952
+              ],
+              [
+                -95.37166076230426,
+                29.757242387256042
+              ],
+              [
+                -95.37042003182668,
+                29.757242387256042
+              ],
+              [
+                -95.37042003182668,
+                29.757197280612132
+              ],
+              [
+                -95.36917930134908,
+                29.757197280612132
+              ],
+              [
+                -95.36917930134908,
+                29.757152173968223
+              ],
+              [
+                -95.36861063321352,
+                29.757152173968223
+              ],
+              [
+                -95.36861063321352,
+                29.757197280612132
+              ],
+              [
+                -95.36855893611029,
+                29.757197280612132
+              ],
+              [
+                -95.36855893611029,
+                29.75733260054386
+              ],
+              [
+                -95.36850723900706,
+                29.75733260054386
+              ],
+              [
+                -95.36850723900706,
+                29.75760324040732
+              ],
+              [
+                -95.36845554190383,
+                29.75760324040732
+              ],
+              [
+                -95.36845554190383,
+                29.75791898691469
+              ],
+              [
+                -95.3684038448006,
+                29.75791898691469
+              ],
+              [
+                -95.3684038448006,
+                29.758189626778147
+              ],
+              [
+                -95.36835214769735,
+                29.758189626778147
+              ],
+              [
+                -95.36835214769735,
+                29.758324946709877
+              ],
+              [
+                -95.3684038448006,
+                29.758324946709877
+              ],
+              [
+                -95.3684038448006,
+                29.758370053353786
+              ],
+              [
+                -95.36897251293615,
+                29.758370053353786
+              ],
+              [
+                -95.36897251293615,
+                29.758415159997696
+              ],
+              [
+                -95.37021324341374,
+                29.758415159997696
+              ],
+              [
+                -95.37021324341374,
+                29.758460266641606
+              ],
+              [
+                -95.37145397389133,
+                29.758460266641606
+              ],
+              [
+                -95.37145397389133,
+                29.758505373285516
+              ],
+              [
+                -95.37269470436893,
+                29.758505373285516
+              ],
+              [
+                -95.37269470436893,
+                29.758550479929426
+              ],
+              [
+                -95.37326337250448,
+                29.758550479929426
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "deduplicated_objects": [
+    {
+      "object_class": "person",
+      "bbox": [
+        562.0,
+        702.0,
+        568.0,
+        720.0
+      ],
+      "confidence": 0.679,
+      "track_id": 6,
+      "frame_index": 47,
+      "timestamp": "2026-12-01T09:00:04.700Z",
+      "source": "aerial_heuristic_fallback",
+      "latitude": 29.761148197187758,
+      "longitude": -95.3678630937465,
+      "raw_latitude": 29.76117841514221,
+      "raw_longitude": -95.367812634826,
+      "east_m": 207.32983033474383,
+      "north_m": 122.9380512143156,
+      "position_uncertainty_m": 1.93,
+      "off_nadir_deg": 3.87,
+      "damage_level": "destroyed",
+      "observation_count": 20
+    },
+    {
+      "object_class": "boat",
+      "bbox": [
+        1010.0,
+        708.0,
+        1062.0,
+        720.0
+      ],
+      "confidence": 0.849,
+      "track_id": 5,
+      "frame_index": 46,
+      "timestamp": "2026-12-01T09:00:04.599Z",
+      "source": "aerial_heuristic_fallback",
+      "latitude": 29.76082486469904,
+      "longitude": -95.36756390023952,
+      "raw_latitude": 29.760850270853513,
+      "raw_longitude": -95.36752369975652,
+      "east_m": 236.2675375298953,
+      "north_m": 87.09772921012349,
+      "position_uncertainty_m": 2.35,
+      "off_nadir_deg": 20.13,
+      "damage_level": "n/a",
+      "observation_count": 19
+    },
+    {
+      "object_class": "boat",
+      "bbox": [
+        688.0,
+        568.0,
+        744.0,
+        624.0
+      ],
+      "confidence": 0.849,
+      "track_id": 9,
+      "frame_index": 59,
+      "timestamp": "2026-12-01T09:00:05.900Z",
+      "source": "aerial_heuristic_fallback",
+      "latitude": 29.761388657879777,
+      "longitude": -95.36710593140143,
+      "raw_latitude": 29.761391799642315,
+      "raw_longitude": -95.3671092111264,
+      "east_m": 280.55925220793154,
+      "north_m": 149.59434148454656,
+      "position_uncertainty_m": 2.06,
+      "off_nadir_deg": 5.57,
+      "damage_level": "n/a",
+      "observation_count": 17
+    },
+    {
+      "object_class": "person",
+      "bbox": [
+        588.0,
+        604.0,
+        596.0,
+        628.0
+      ],
+      "confidence": 0.679,
+      "track_id": 8,
+      "frame_index": 45,
+      "timestamp": "2026-12-01T09:00:04.500Z",
+      "source": "aerial_heuristic_fallback",
+      "latitude": 29.761174923796602,
+      "longitude": -95.36781736984494,
+      "raw_latitude": 29.761175652073856,
+      "raw_longitude": -95.36781665016152,
+      "east_m": 211.7520298423859,
+      "north_m": 125.90073677869677,
+      "position_uncertainty_m": 2.11,
+      "off_nadir_deg": 6.75,
+      "damage_level": "destroyed",
+      "observation_count": 17
+    },
+    {
+      "object_class": "car",
+      "bbox": [
+        556.0,
+        682.0,
+        600.0,
+        720.0
+      ],
+      "confidence": 0.901,
+      "track_id": 2,
+      "frame_index": 16,
+      "timestamp": "2026-12-01T09:00:01.600Z",
+      "source": "aerial_heuristic_fallback",
+      "latitude": 29.760469490863855,
+      "longitude": -95.3692752255647,
+      "raw_latitude": 29.76047587374906,
+      "raw_longitude": -95.36925692495495,
+      "east_m": 70.75386087043854,
+      "north_m": 47.70282556906932,
+      "position_uncertainty_m": 2.0,
+      "off_nadir_deg": 4.03,
+      "damage_level": "n/a",
+      "observation_count": 16
+    },
+    {
+      "object_class": "car",
+      "bbox": [
+        1090.0,
+        702.0,
+        1130.0,
+        720.0
+      ],
+      "confidence": 0.881,
+      "track_id": 4,
+      "frame_index": 25,
+      "timestamp": "2026-12-01T09:00:02.500Z",
+      "source": "aerial_heuristic_fallback",
+      "latitude": 29.76028984445217,
+      "longitude": -95.36850576436215,
+      "raw_latitude": 29.760301749110287,
+      "raw_longitude": -95.36847955816808,
+      "east_m": 145.17421526926316,
+      "north_m": 27.790025445519166,
+      "position_uncertainty_m": 2.44,
+      "off_nadir_deg": 23.2,
+      "damage_level": "n/a",
+      "observation_count": 16
+    },
+    {
+      "object_class": "person",
+      "bbox": [
+        590.0,
+        342.0,
+        598.0,
+        366.0
+      ],
+      "confidence": 0.679,
+      "track_id": 11,
+      "frame_index": 59,
+      "timestamp": "2026-12-01T09:00:05.900Z",
+      "source": "aerial_heuristic_fallback",
+      "latitude": 29.76163956875106,
+      "longitude": -95.36701068803534,
+      "raw_latitude": 29.76163965474205,
+      "raw_longitude": -95.36701074348996,
+      "east_m": 289.77011333190325,
+      "north_m": 177.40765381633565,
+      "position_uncertainty_m": 2.4,
+      "off_nadir_deg": 17.84,
+      "damage_level": "n/a",
+      "observation_count": 11
+    },
+    {
+      "object_class": "truck",
+      "bbox": [
+        628.0,
+        678.0,
+        674.0,
+        720.0
+      ],
+      "confidence": 0.851,
+      "track_id": 1,
+      "frame_index": 9,
+      "timestamp": "2026-12-01T09:00:00.900Z",
+      "source": "aerial_heuristic_fallback",
+      "latitude": 29.760233142664987,
+      "longitude": -95.36959362020946,
+      "raw_latitude": 29.760248548128367,
+      "raw_longitude": -95.36956338500214,
+      "east_m": 39.959731667397385,
+      "north_m": 21.503849974707624,
+      "position_uncertainty_m": 1.93,
+      "off_nadir_deg": 0.92,
+      "damage_level": "n/a",
+      "observation_count": 10
+    },
+    {
+      "object_class": "building",
+      "bbox": [
+        162.0,
+        36.0,
+        418.0,
+        266.0
+      ],
+      "confidence": 0.865,
+      "track_id": 7,
+      "frame_index": 36,
+      "timestamp": "2026-12-01T09:00:03.600Z",
+      "source": "aerial_heuristic_fallback",
+      "latitude": 29.76148079238697,
+      "longitude": -95.36814276207757,
+      "raw_latitude": 29.761480720367697,
+      "raw_longitude": -95.36814245696632,
+      "east_m": 180.28069297168943,
+      "north_m": 159.80523725539544,
+      "position_uncertainty_m": 3.03,
+      "off_nadir_deg": 32.11,
+      "damage_level": "destroyed",
+      "observation_count": 8
+    },
+    {
+      "object_class": "building",
+      "bbox": [
+        504.0,
+        6.0,
+        800.0,
+        206.0
+      ],
+      "confidence": 0.865,
+      "track_id": 12,
+      "frame_index": 56,
+      "timestamp": "2026-12-01T09:00:05.599Z",
+      "source": "aerial_heuristic_fallback",
+      "latitude": 29.76166162153124,
+      "longitude": -95.36695387793615,
+      "raw_latitude": 29.761661910999187,
+      "raw_longitude": -95.36695456498822,
+      "east_m": 295.2644958242039,
+      "north_m": 179.85231398263795,
+      "position_uncertainty_m": 2.96,
+      "off_nadir_deg": 27.0,
+      "damage_level": "n/a",
+      "observation_count": 7
+    },
+    {
+      "object_class": "building",
+      "bbox": [
+        6.0,
+        686.0,
+        96.0,
+        718.0
+      ],
+      "confidence": 0.845,
+      "track_id": 10,
+      "frame_index": 54,
+      "timestamp": "2026-12-01T09:00:05.400Z",
+      "source": "aerial_heuristic_fallback",
+      "latitude": 29.761576259752303,
+      "longitude": -95.36795911374067,
+      "raw_latitude": 29.761640640461543,
+      "raw_longitude": -95.36787134192288,
+      "east_m": 198.0422709082026,
+      "north_m": 170.3879461564934,
+      "position_uncertainty_m": 2.93,
+      "off_nadir_deg": 28.14,
+      "damage_level": "destroyed",
+      "observation_count": 6
+    },
+    {
+      "object_class": "bus",
+      "bbox": [
+        4.0,
+        656.0,
+        54.0,
+        720.0
+      ],
+      "confidence": 0.889,
+      "track_id": 3,
+      "frame_index": 7,
+      "timestamp": "2026-12-01T09:00:00.700Z",
+      "source": "aerial_heuristic_fallback",
+      "latitude": 29.76065887885877,
+      "longitude": -95.37001314071568,
+      "raw_latitude": 29.76065887885881,
+      "raw_longitude": -95.37001314071568,
+      "east_m": -0.6151891428432776,
+      "north_m": 68.69596083902789,
+      "position_uncertainty_m": 7.23,
+      "off_nadir_deg": 29.35,
+      "damage_level": "n/a",
+      "observation_count": 1
+    }
+  ],
+  "spatial_queries": {
+    "blocked_road_segments": [
+      "R-004",
+      "R-005",
+      "R-006",
+      "R-010",
+      "R-011",
+      "R-014",
+      "R-015",
+      "R-024",
+      "R-028",
+      "R-033",
+      "R-034",
+      "R-035",
+      "R-037",
+      "R-038",
+      "R-039"
+    ],
+    "flooded_road_segments": [
+      "R-025",
+      "R-029"
+    ],
+    "person_hospital_queries": [
+      {
+        "track_id": 6,
+        "lat": 29.761148197187758,
+        "lon": -95.3678630937465,
+        "nearest_hospital": "Eastside Urgent Care",
+        "land_reachable": false,
+        "euclidean_m": 400.5,
+        "road_distance_m": null
+      },
+      {
+        "track_id": 8,
+        "lat": 29.761174923796602,
+        "lon": -95.36781736984494,
+        "nearest_hospital": "Eastside Urgent Care",
+        "land_reachable": false,
+        "euclidean_m": 397.0,
+        "road_distance_m": null
+      },
+      {
+        "track_id": 11,
+        "lat": 29.76163956875106,
+        "lon": -95.36701068803534,
+        "nearest_hospital": "Eastside Urgent Care",
+        "land_reachable": false,
+        "euclidean_m": 343.9,
+        "road_distance_m": null
+      }
+    ],
+    "unique_objects_count": 12
+  },
+  "ranked_zones": [
+    {
+      "zone_id": "Z-15",
+      "grid_row": 2,
+      "grid_col": 3,
+      "centroid_lat": 29.7606255,
+      "centroid_lon": -95.3669567,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36824910079385,
+              29.75949785796179
+            ],
+            [
+              -95.36566426878979,
+              29.75949780240846
+            ],
+            [
+              -95.36566417617489,
+              29.761753134540754
+            ],
+            [
+              -95.36824906606327,
+              29.76175319009913
+            ],
+            [
+              -95.36824910079385,
+              29.75949785796179
+            ]
+          ]
+        ]
+      },
+      "raw_damage": 1.0,
+      "raw_population_sum": 13069.1,
+      "raw_population_exposed": 13069.1,
+      "raw_vulnerable_score": 1.35,
+      "accessibility_norm": 0.05,
+      "flood_fraction": 1.0,
+      "land_reachable": false,
+      "water_required": true,
+      "demand_people": 8,
+      "buildings_count": 3,
+      "persons_detected": 3,
+      "vehicles_detected": 0,
+      "boats_detected": 2,
+      "facilities_nearby": [],
+      "nearest_hospital": {
+        "facility_id": "HOSP-2",
+        "name": "Eastside Urgent Care",
+        "facility_type": "hospital",
+        "reachable": true,
+        "road_distance_m": 523.1,
+        "travel_time_min": 1.41,
+        "euclidean_m": 456.3
+      },
+      "factors_normalized": {
+        "damage": 1.0,
+        "population_exposed": 1.0,
+        "vulnerable_facilities": 1.0,
+        "accessibility": 0.05
+      },
+      "factor_contributions": {
+        "w1_damage": 0.4,
+        "w2_population_exposed": 0.25,
+        "w3_vulnerable_facilities": 0.2,
+        "minus_w4_accessibility": -0.0075
+      },
+      "weights": {
+        "w1_damage": 0.4,
+        "w2_population": 0.25,
+        "w3_facilities": 0.2,
+        "w4_accessibility": 0.15
+      },
+      "priority_score": 0.8425,
+      "rank": 1
+    },
+    {
+      "zone_id": "Z-16",
+      "grid_row": 3,
+      "grid_col": 3,
+      "centroid_lat": 29.7628808,
+      "centroid_lon": -95.3669566,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36824906606327,
+              29.76175319009913
+            ],
+            [
+              -95.36566417617489,
+              29.761753134540754
+            ],
+            [
+              -95.36566408355586,
+              29.76400846589929
+            ],
+            [
+              -95.36824903133113,
+              29.764008521462717
+            ],
+            [
+              -95.36824906606327,
+              29.76175319009913
+            ]
+          ]
+        ]
+      },
+      "raw_damage": 0.9617,
+      "raw_population_sum": 10659.5,
+      "raw_population_exposed": 10353.7,
+      "raw_vulnerable_score": 0.0,
+      "accessibility_norm": 0.05,
+      "flood_fraction": 0.8087,
+      "land_reachable": false,
+      "water_required": true,
+      "demand_people": 8,
+      "buildings_count": 4,
+      "persons_detected": 0,
+      "vehicles_detected": 0,
+      "boats_detected": 0,
+      "facilities_nearby": [],
+      "nearest_hospital": {
+        "facility_id": "HOSP-2",
+        "name": "Eastside Urgent Care",
+        "facility_type": "hospital",
+        "reachable": true,
+        "road_distance_m": 289.5,
+        "travel_time_min": 0.77,
+        "euclidean_m": 208.0
+      },
+      "factors_normalized": {
+        "damage": 0.9617,
+        "population_exposed": 0.7922,
+        "vulnerable_facilities": 0.0,
+        "accessibility": 0.05
+      },
+      "factor_contributions": {
+        "w1_damage": 0.3847,
+        "w2_population_exposed": 0.1981,
+        "w3_vulnerable_facilities": 0.0,
+        "minus_w4_accessibility": -0.0075
+      },
+      "weights": {
+        "w1_damage": 0.4,
+        "w2_population": 0.25,
+        "w3_facilities": 0.2,
+        "w4_accessibility": 0.15
+      },
+      "priority_score": 0.5753,
+      "rank": 2
+    },
+    {
+      "zone_id": "Z-10",
+      "grid_row": 1,
+      "grid_col": 2,
+      "centroid_lat": 29.7583702,
+      "centroid_lon": -95.3695415,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37083390965155,
+              29.75724253010756
+            ],
+            [
+              -95.36824913552289,
+              29.75724252505772
+            ],
+            [
+              -95.36824910079385,
+              29.75949785796179
+            ],
+            [
+              -95.37083393280423,
+              29.75949786301209
+            ],
+            [
+              -95.37083390965155,
+              29.75724253010756
+            ]
+          ]
+        ]
+      },
+      "raw_damage": 0.8692,
+      "raw_population_sum": 7208.8,
+      "raw_population_exposed": 6501.4,
+      "raw_vulnerable_score": 0.0,
+      "accessibility_norm": 0.0896,
+      "flood_fraction": 0.502,
+      "land_reachable": false,
+      "water_required": true,
+      "demand_people": 8,
+      "buildings_count": 3,
+      "persons_detected": 0,
+      "vehicles_detected": 0,
+      "boats_detected": 0,
+      "facilities_nearby": [],
+      "nearest_hospital": {
+        "facility_id": "HOSP-1",
+        "name": "West Metro Trauma Hospital",
+        "facility_type": "hospital",
+        "reachable": true,
+        "road_distance_m": 509.2,
+        "travel_time_min": 1.38,
+        "euclidean_m": 505.2
+      },
+      "factors_normalized": {
+        "damage": 0.8692,
+        "population_exposed": 0.4975,
+        "vulnerable_facilities": 0.0,
+        "accessibility": 0.0896
+      },
+      "factor_contributions": {
+        "w1_damage": 0.3477,
+        "w2_population_exposed": 0.1244,
+        "w3_vulnerable_facilities": 0.0,
+        "minus_w4_accessibility": -0.0134
+      },
+      "weights": {
+        "w1_damage": 0.4,
+        "w2_population": 0.25,
+        "w3_facilities": 0.2,
+        "w4_accessibility": 0.15
+      },
+      "priority_score": 0.4587,
+      "rank": 3
+    },
+    {
+      "zone_id": "Z-11",
+      "grid_row": 2,
+      "grid_col": 2,
+      "centroid_lat": 29.7606255,
+      "centroid_lon": -95.3695415,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37083393280423,
+              29.75949786301209
+            ],
+            [
+              -95.36824910079385,
+              29.75949785796179
+            ],
+            [
+              -95.36824906606327,
+              29.76175319009913
+            ],
+            [
+              -95.37083395595795,
+              29.76175319514989
+            ],
+            [
+              -95.37083393280423,
+              29.75949786301209
+            ]
+          ]
+        ]
+      },
+      "raw_damage": 0.5314,
+      "raw_population_sum": 10061.0,
+      "raw_population_exposed": 6524.7,
+      "raw_vulnerable_score": 0.8,
+      "accessibility_norm": 0.8026,
+      "flood_fraction": 0.3547,
+      "land_reachable": true,
+      "water_required": true,
+      "demand_people": 8,
+      "buildings_count": 3,
+      "persons_detected": 0,
+      "vehicles_detected": 4,
+      "boats_detected": 0,
+      "facilities_nearby": [],
+      "nearest_hospital": {
+        "facility_id": "HOSP-1",
+        "name": "West Metro Trauma Hospital",
+        "facility_type": "hospital",
+        "reachable": true,
+        "road_distance_m": 755.4,
+        "travel_time_min": 1.07,
+        "euclidean_m": 570.3
+      },
+      "factors_normalized": {
+        "damage": 0.5314,
+        "population_exposed": 0.4992,
+        "vulnerable_facilities": 0.5926,
+        "accessibility": 0.8026
+      },
+      "factor_contributions": {
+        "w1_damage": 0.2126,
+        "w2_population_exposed": 0.1248,
+        "w3_vulnerable_facilities": 0.1185,
+        "minus_w4_accessibility": -0.1204
+      },
+      "weights": {
+        "w1_damage": 0.4,
+        "w2_population": 0.25,
+        "w3_facilities": 0.2,
+        "w4_accessibility": 0.15
+      },
+      "priority_score": 0.3355,
+      "rank": 4
+    },
+    {
+      "zone_id": "Z-06",
+      "grid_row": 1,
+      "grid_col": 1,
+      "centroid_lat": 29.7583702,
+      "centroid_lon": -95.3721263,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.373418683776,
+              29.75724248465897
+            ],
+            [
+              -95.37083390965155,
+              29.75724253010756
+            ],
+            [
+              -95.37083393280423,
+              29.75949786301209
+            ],
+            [
+              -95.3734187648104,
+              29.75949781755937
+            ],
+            [
+              -95.373418683776,
+              29.75724248465897
+            ]
+          ]
+        ]
+      },
+      "raw_damage": 0.6012,
+      "raw_population_sum": 6935.8,
+      "raw_population_exposed": 4861.2,
+      "raw_vulnerable_score": 0.0,
+      "accessibility_norm": 0.0833,
+      "flood_fraction": 0.5371,
+      "land_reachable": false,
+      "water_required": true,
+      "demand_people": 8,
+      "buildings_count": 4,
+      "persons_detected": 0,
+      "vehicles_detected": 0,
+      "boats_detected": 0,
+      "facilities_nearby": [],
+      "nearest_hospital": {
+        "facility_id": "HOSP-1",
+        "name": "West Metro Trauma Hospital",
+        "facility_type": "hospital",
+        "reachable": true,
+        "road_distance_m": 261.2,
+        "travel_time_min": 0.71,
+        "euclidean_m": 255.4
+      },
+      "factors_normalized": {
+        "damage": 0.6012,
+        "population_exposed": 0.372,
+        "vulnerable_facilities": 0.0,
+        "accessibility": 0.0833
+      },
+      "factor_contributions": {
+        "w1_damage": 0.2405,
+        "w2_population_exposed": 0.093,
+        "w3_vulnerable_facilities": 0.0,
+        "minus_w4_accessibility": -0.0125
+      },
+      "weights": {
+        "w1_damage": 0.4,
+        "w2_population": 0.25,
+        "w3_facilities": 0.2,
+        "w4_accessibility": 0.15
+      },
+      "priority_score": 0.321,
+      "rank": 5
+    },
+    {
+      "zone_id": "Z-12",
+      "grid_row": 3,
+      "grid_col": 2,
+      "centroid_lat": 29.7628809,
+      "centroid_lon": -95.3695415,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37083395595795,
+              29.76175319514989
+            ],
+            [
+              -95.36824906606327,
+              29.76175319009913
+            ],
+            [
+              -95.36824903133113,
+              29.764008521462717
+            ],
+            [
+              -95.37083397911272,
+              29.764008526513948
+            ],
+            [
+              -95.37083395595795,
+              29.76175319514989
+            ]
+          ]
+        ]
+      },
+      "raw_damage": 0.4649,
+      "raw_population_sum": 10015.4,
+      "raw_population_exposed": 5996.0,
+      "raw_vulnerable_score": 0.0,
+      "accessibility_norm": 0.8703,
+      "flood_fraction": 0.1787,
+      "land_reachable": true,
+      "water_required": false,
+      "demand_people": 8,
+      "buildings_count": 3,
+      "persons_detected": 0,
+      "vehicles_detected": 0,
+      "boats_detected": 0,
+      "facilities_nearby": [],
+      "nearest_hospital": {
+        "facility_id": "HOSP-2",
+        "name": "Eastside Urgent Care",
+        "facility_type": "hospital",
+        "reachable": true,
+        "road_distance_m": 523.1,
+        "travel_time_min": 0.8,
+        "euclidean_m": 297.1
+      },
+      "factors_normalized": {
+        "damage": 0.4649,
+        "population_exposed": 0.4588,
+        "vulnerable_facilities": 0.0,
+        "accessibility": 0.8703
+      },
+      "factor_contributions": {
+        "w1_damage": 0.186,
+        "w2_population_exposed": 0.1147,
+        "w3_vulnerable_facilities": 0.0,
+        "minus_w4_accessibility": -0.1305
+      },
+      "weights": {
+        "w1_damage": 0.4,
+        "w2_population": 0.25,
+        "w3_facilities": 0.2,
+        "w4_accessibility": 0.15
+      },
+      "priority_score": 0.1702,
+      "rank": 6
+    },
+    {
+      "zone_id": "Z-14",
+      "grid_row": 1,
+      "grid_col": 3,
+      "centroid_lat": 29.7583702,
+      "centroid_lon": -95.3669567,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36824913552289,
+              29.75724252505772
+            ],
+            [
+              -95.36566436140053,
+              29.75724246950944
+            ],
+            [
+              -95.36566426878979,
+              29.75949780240846
+            ],
+            [
+              -95.36824910079385,
+              29.75949785796179
+            ],
+            [
+              -95.36824913552289,
+              29.75724252505772
+            ]
+          ]
+        ]
+      },
+      "raw_damage": 0.3315,
+      "raw_population_sum": 8972.2,
+      "raw_population_exposed": 4473.5,
+      "raw_vulnerable_score": 0.0,
+      "accessibility_norm": 0.8164,
+      "flood_fraction": 0.1156,
+      "land_reachable": true,
+      "water_required": false,
+      "demand_people": 8,
+      "buildings_count": 3,
+      "persons_detected": 0,
+      "vehicles_detected": 0,
+      "boats_detected": 0,
+      "facilities_nearby": [],
+      "nearest_hospital": {
+        "facility_id": "HOSP-1",
+        "name": "West Metro Trauma Hospital",
+        "facility_type": "hospital",
+        "reachable": true,
+        "road_distance_m": 1238.1,
+        "travel_time_min": 2.15,
+        "euclidean_m": 755.1
+      },
+      "factors_normalized": {
+        "damage": 0.3315,
+        "population_exposed": 0.3423,
+        "vulnerable_facilities": 0.0,
+        "accessibility": 0.8164
+      },
+      "factor_contributions": {
+        "w1_damage": 0.1326,
+        "w2_population_exposed": 0.0856,
+        "w3_vulnerable_facilities": 0.0,
+        "minus_w4_accessibility": -0.1225
+      },
+      "weights": {
+        "w1_damage": 0.4,
+        "w2_population": 0.25,
+        "w3_facilities": 0.2,
+        "w4_accessibility": 0.15
+      },
+      "priority_score": 0.0957,
+      "rank": 7
+    },
+    {
+      "zone_id": "Z-02",
+      "grid_row": 1,
+      "grid_col": 0,
+      "centroid_lat": 29.7583701,
+      "centroid_lon": -95.3747111,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37600345788572,
+              29.75724238871194
+            ],
+            [
+              -95.373418683776,
+              29.75724248465897
+            ],
+            [
+              -95.3734187648104,
+              29.75949781755937
+            ],
+            [
+              -95.37600359680184,
+              29.759497721603612
+            ],
+            [
+              -95.37600345788572,
+              29.75724238871194
+            ]
+          ]
+        ]
+      },
+      "raw_damage": 0.0844,
+      "raw_population_sum": 1693.9,
+      "raw_population_exposed": 530.7,
+      "raw_vulnerable_score": 1.0,
+      "accessibility_norm": 0.9948,
+      "flood_fraction": 0.0052,
+      "land_reachable": true,
+      "water_required": false,
+      "demand_people": 1,
+      "buildings_count": 3,
+      "persons_detected": 0,
+      "vehicles_detected": 0,
+      "boats_detected": 0,
+      "facilities_nearby": [
+        "West Metro Trauma Hospital"
+      ],
+      "nearest_hospital": {
+        "facility_id": "HOSP-1",
+        "name": "West Metro Trauma Hospital",
+        "facility_type": "hospital",
+        "reachable": true,
+        "road_distance_m": 15.8,
+        "travel_time_min": 0.04,
+        "euclidean_m": 15.8
+      },
+      "factors_normalized": {
+        "damage": 0.0844,
+        "population_exposed": 0.0406,
+        "vulnerable_facilities": 0.7407,
+        "accessibility": 0.9948
+      },
+      "factor_contributions": {
+        "w1_damage": 0.0338,
+        "w2_population_exposed": 0.0101,
+        "w3_vulnerable_facilities": 0.1481,
+        "minus_w4_accessibility": -0.1492
+      },
+      "weights": {
+        "w1_damage": 0.4,
+        "w2_population": 0.25,
+        "w3_facilities": 0.2,
+        "w4_accessibility": 0.15
+      },
+      "priority_score": 0.0428,
+      "rank": 8
+    },
+    {
+      "zone_id": "Z-07",
+      "grid_row": 2,
+      "grid_col": 1,
+      "centroid_lat": 29.7606255,
+      "centroid_lon": -95.3721264,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.3734187648104,
+              29.75949781755937
+            ],
+            [
+              -95.37083393280423,
+              29.75949786301209
+            ],
+            [
+              -95.37083395595795,
+              29.76175319514989
+            ],
+            [
+              -95.37341884584843,
+              29.76175314969304
+            ],
+            [
+              -95.3734187648104,
+              29.75949781755937
+            ]
+          ]
+        ]
+      },
+      "raw_damage": 0.0312,
+      "raw_population_sum": 8042.7,
+      "raw_population_exposed": 2199.2,
+      "raw_vulnerable_score": 0.7,
+      "accessibility_norm": 0.9953,
+      "flood_fraction": 0.0,
+      "land_reachable": true,
+      "water_required": false,
+      "demand_people": 4,
+      "buildings_count": 4,
+      "persons_detected": 0,
+      "vehicles_detected": 0,
+      "boats_detected": 0,
+      "facilities_nearby": [
+        "Central Fire & Rescue Depot"
+      ],
+      "nearest_hospital": {
+        "facility_id": "HOSP-1",
+        "name": "West Metro Trauma Hospital",
+        "facility_type": "hospital",
+        "reachable": true,
+        "road_distance_m": 509.2,
+        "travel_time_min": 0.77,
+        "euclidean_m": 367.8
+      },
+      "factors_normalized": {
+        "damage": 0.0312,
+        "population_exposed": 0.1683,
+        "vulnerable_facilities": 0.5185,
+        "accessibility": 0.9953
+      },
+      "factor_contributions": {
+        "w1_damage": 0.0125,
+        "w2_population_exposed": 0.0421,
+        "w3_vulnerable_facilities": 0.1037,
+        "minus_w4_accessibility": -0.1493
+      },
+      "weights": {
+        "w1_damage": 0.4,
+        "w2_population": 0.25,
+        "w3_facilities": 0.2,
+        "w4_accessibility": 0.15
+      },
+      "priority_score": 0.009,
+      "rank": 9
+    },
+    {
+      "zone_id": "Z-08",
+      "grid_row": 3,
+      "grid_col": 1,
+      "centroid_lat": 29.7628808,
+      "centroid_lon": -95.3721264,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37341884584843,
+              29.76175314969304
+            ],
+            [
+              -95.37083395595795,
+              29.76175319514989
+            ],
+            [
+              -95.37083397911272,
+              29.764008526513948
+            ],
+            [
+              -95.3734189268901,
+              29.764008481052958
+            ],
+            [
+              -95.37341884584843,
+              29.76175314969304
+            ]
+          ]
+        ]
+      },
+      "raw_damage": 0.0,
+      "raw_population_sum": 10298.6,
+      "raw_population_exposed": 2574.7,
+      "raw_vulnerable_score": 0.7,
+      "accessibility_norm": 0.9672,
+      "flood_fraction": 0.0,
+      "land_reachable": true,
+      "water_required": false,
+      "demand_people": 5,
+      "buildings_count": 4,
+      "persons_detected": 0,
+      "vehicles_detected": 0,
+      "boats_detected": 0,
+      "facilities_nearby": [
+        "Central High School Shelter"
+      ],
+      "nearest_hospital": {
+        "facility_id": "HOSP-1",
+        "name": "West Metro Trauma Hospital",
+        "facility_type": "hospital",
+        "reachable": true,
+        "road_distance_m": 758.1,
+        "travel_time_min": 1.2,
+        "euclidean_m": 574.7
+      },
+      "factors_normalized": {
+        "damage": 0.0,
+        "population_exposed": 0.197,
+        "vulnerable_facilities": 0.5185,
+        "accessibility": 0.9672
+      },
+      "factor_contributions": {
+        "w1_damage": 0.0,
+        "w2_population_exposed": 0.0493,
+        "w3_vulnerable_facilities": 0.1037,
+        "minus_w4_accessibility": -0.1451
+      },
+      "weights": {
+        "w1_damage": 0.4,
+        "w2_population": 0.25,
+        "w3_facilities": 0.2,
+        "w4_accessibility": 0.15
+      },
+      "priority_score": 0.0079,
+      "rank": 10
+    },
+    {
+      "zone_id": "Z-09",
+      "grid_row": 0,
+      "grid_col": 2,
+      "centroid_lat": 29.7561149,
+      "centroid_lon": -95.3695415,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.3708338864999,
+              29.754987196443327
+            ],
+            [
+              -95.36824917025035,
+              29.754987191393937
+            ],
+            [
+              -95.36824913552289,
+              29.75724252505772
+            ],
+            [
+              -95.37083390965155,
+              29.75724253010756
+            ],
+            [
+              -95.3708338864999,
+              29.754987196443327
+            ]
+          ]
+        ]
+      },
+      "raw_damage": 0.2704,
+      "raw_population_sum": 3422.9,
+      "raw_population_exposed": 1550.0,
+      "raw_vulnerable_score": 0.0,
+      "accessibility_norm": 0.9083,
+      "flood_fraction": 0.0189,
+      "land_reachable": true,
+      "water_required": false,
+      "demand_people": 3,
+      "buildings_count": 3,
+      "persons_detected": 0,
+      "vehicles_detected": 0,
+      "boats_detected": 0,
+      "facilities_nearby": [],
+      "nearest_hospital": {
+        "facility_id": "HOSP-1",
+        "name": "West Metro Trauma Hospital",
+        "facility_type": "hospital",
+        "reachable": true,
+        "road_distance_m": 745.5,
+        "travel_time_min": 1.3,
+        "euclidean_m": 557.0
+      },
+      "factors_normalized": {
+        "damage": 0.2704,
+        "population_exposed": 0.1186,
+        "vulnerable_facilities": 0.0,
+        "accessibility": 0.9083
+      },
+      "factor_contributions": {
+        "w1_damage": 0.1082,
+        "w2_population_exposed": 0.0296,
+        "w3_vulnerable_facilities": 0.0,
+        "minus_w4_accessibility": -0.1362
+      },
+      "weights": {
+        "w1_damage": 0.4,
+        "w2_population": 0.25,
+        "w3_facilities": 0.2,
+        "w4_accessibility": 0.15
+      },
+      "priority_score": 0.0016,
+      "rank": 11
+    },
+    {
+      "zone_id": "Z-05",
+      "grid_row": 0,
+      "grid_col": 1,
+      "centroid_lat": 29.7561148,
+      "centroid_lon": -95.3721263,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37341860274523,
+              29.75498715099886
+            ],
+            [
+              -95.3708338864999,
+              29.754987196443327
+            ],
+            [
+              -95.37083390965155,
+              29.75724253010756
+            ],
+            [
+              -95.373418683776,
+              29.75724248465897
+            ],
+            [
+              -95.37341860274523,
+              29.75498715099886
+            ]
+          ]
+        ]
+      },
+      "raw_damage": 0.2667,
+      "raw_population_sum": 3614.3,
+      "raw_population_exposed": 1626.5,
+      "raw_vulnerable_score": 0.0,
+      "accessibility_norm": 0.9443,
+      "flood_fraction": 0.0,
+      "land_reachable": true,
+      "water_required": false,
+      "demand_people": 3,
+      "buildings_count": 3,
+      "persons_detected": 0,
+      "vehicles_detected": 0,
+      "boats_detected": 0,
+      "facilities_nearby": [],
+      "nearest_hospital": {
+        "facility_id": "HOSP-1",
+        "name": "West Metro Trauma Hospital",
+        "facility_type": "hospital",
+        "reachable": true,
+        "road_distance_m": 495.8,
+        "travel_time_min": 0.86,
+        "euclidean_m": 346.8
+      },
+      "factors_normalized": {
+        "damage": 0.2667,
+        "population_exposed": 0.1245,
+        "vulnerable_facilities": 0.0,
+        "accessibility": 0.9443
+      },
+      "factor_contributions": {
+        "w1_damage": 0.1067,
+        "w2_population_exposed": 0.0311,
+        "w3_vulnerable_facilities": 0.0,
+        "minus_w4_accessibility": -0.1416
+      },
+      "weights": {
+        "w1_damage": 0.4,
+        "w2_population": 0.25,
+        "w3_facilities": 0.2,
+        "w4_accessibility": 0.15
+      },
+      "priority_score": -0.0038,
+      "rank": 12
+    },
+    {
+      "zone_id": "Z-04",
+      "grid_row": 3,
+      "grid_col": 0,
+      "centroid_lat": 29.7628808,
+      "centroid_lon": -95.3747113,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37600373572417,
+              29.76175305372856
+            ],
+            [
+              -95.37341884584843,
+              29.76175314969304
+            ],
+            [
+              -95.3734189268901,
+              29.764008481052958
+            ],
+            [
+              -95.37600387465274,
+              29.76400838507976
+            ],
+            [
+              -95.37600373572417,
+              29.76175305372856
+            ]
+          ]
+        ]
+      },
+      "raw_damage": 0.1833,
+      "raw_population_sum": 4566.2,
+      "raw_population_exposed": 1769.4,
+      "raw_vulnerable_score": 0.0,
+      "accessibility_norm": 0.9493,
+      "flood_fraction": 0.0,
+      "land_reachable": true,
+      "water_required": false,
+      "demand_people": 4,
+      "buildings_count": 3,
+      "persons_detected": 0,
+      "vehicles_detected": 0,
+      "boats_detected": 0,
+      "facilities_nearby": [],
+      "nearest_hospital": {
+        "facility_id": "HOSP-1",
+        "name": "West Metro Trauma Hospital",
+        "facility_type": "hospital",
+        "reachable": true,
+        "road_distance_m": 515.4,
+        "travel_time_min": 0.91,
+        "euclidean_m": 515.0
+      },
+      "factors_normalized": {
+        "damage": 0.1833,
+        "population_exposed": 0.1354,
+        "vulnerable_facilities": 0.0,
+        "accessibility": 0.9493
+      },
+      "factor_contributions": {
+        "w1_damage": 0.0733,
+        "w2_population_exposed": 0.0338,
+        "w3_vulnerable_facilities": 0.0,
+        "minus_w4_accessibility": -0.1424
+      },
+      "weights": {
+        "w1_damage": 0.4,
+        "w2_population": 0.25,
+        "w3_facilities": 0.2,
+        "w4_accessibility": 0.15
+      },
+      "priority_score": -0.0353,
+      "rank": 13
+    },
+    {
+      "zone_id": "Z-01",
+      "grid_row": 0,
+      "grid_col": 0,
+      "centroid_lat": 29.7561148,
+      "centroid_lon": -95.374711,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37600331897583,
+              29.754987055060553
+            ],
+            [
+              -95.37341860274523,
+              29.75498715099886
+            ],
+            [
+              -95.373418683776,
+              29.75724248465897
+            ],
+            [
+              -95.37600345788572,
+              29.75724238871194
+            ],
+            [
+              -95.37600331897583,
+              29.754987055060553
+            ]
+          ]
+        ]
+      },
+      "raw_damage": 0.1833,
+      "raw_population_sum": 1101.4,
+      "raw_population_exposed": 426.8,
+      "raw_vulnerable_score": 0.0,
+      "accessibility_norm": 0.9717,
+      "flood_fraction": 0.0,
+      "land_reachable": true,
+      "water_required": false,
+      "demand_people": 1,
+      "buildings_count": 3,
+      "persons_detected": 0,
+      "vehicles_detected": 0,
+      "boats_detected": 0,
+      "facilities_nearby": [],
+      "nearest_hospital": {
+        "facility_id": "HOSP-1",
+        "name": "West Metro Trauma Hospital",
+        "facility_type": "hospital",
+        "reachable": true,
+        "road_distance_m": 247.1,
+        "travel_time_min": 0.43,
+        "euclidean_m": 235.1
+      },
+      "factors_normalized": {
+        "damage": 0.1833,
+        "population_exposed": 0.0327,
+        "vulnerable_facilities": 0.0,
+        "accessibility": 0.9717
+      },
+      "factor_contributions": {
+        "w1_damage": 0.0733,
+        "w2_population_exposed": 0.0082,
+        "w3_vulnerable_facilities": 0.0,
+        "minus_w4_accessibility": -0.1458
+      },
+      "weights": {
+        "w1_damage": 0.4,
+        "w2_population": 0.25,
+        "w3_facilities": 0.2,
+        "w4_accessibility": 0.15
+      },
+      "priority_score": -0.0643,
+      "rank": 14
+    },
+    {
+      "zone_id": "Z-13",
+      "grid_row": 0,
+      "grid_col": 3,
+      "centroid_lat": 29.7561148,
+      "centroid_lon": -95.3669568,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.36824917025035,
+              29.754987191393937
+            ],
+            [
+              -95.36566445400712,
+              29.754987135850715
+            ],
+            [
+              -95.36566436140053,
+              29.75724246950944
+            ],
+            [
+              -95.36824913552289,
+              29.75724252505772
+            ],
+            [
+              -95.36824917025035,
+              29.754987191393937
+            ]
+          ]
+        ]
+      },
+      "raw_damage": 0.0,
+      "raw_population_sum": 3042.1,
+      "raw_population_exposed": 760.5,
+      "raw_vulnerable_score": 0.0,
+      "accessibility_norm": 0.8911,
+      "flood_fraction": 0.0,
+      "land_reachable": true,
+      "water_required": false,
+      "demand_people": 2,
+      "buildings_count": 3,
+      "persons_detected": 0,
+      "vehicles_detected": 0,
+      "boats_detected": 0,
+      "facilities_nearby": [],
+      "nearest_hospital": {
+        "facility_id": "HOSP-1",
+        "name": "West Metro Trauma Hospital",
+        "facility_type": "hospital",
+        "reachable": true,
+        "road_distance_m": 995.4,
+        "travel_time_min": 1.73,
+        "euclidean_m": 790.7
+      },
+      "factors_normalized": {
+        "damage": 0.0,
+        "population_exposed": 0.0582,
+        "vulnerable_facilities": 0.0,
+        "accessibility": 0.8911
+      },
+      "factor_contributions": {
+        "w1_damage": 0.0,
+        "w2_population_exposed": 0.0146,
+        "w3_vulnerable_facilities": 0.0,
+        "minus_w4_accessibility": -0.1337
+      },
+      "weights": {
+        "w1_damage": 0.4,
+        "w2_population": 0.25,
+        "w3_facilities": 0.2,
+        "w4_accessibility": 0.15
+      },
+      "priority_score": -0.1191,
+      "rank": 15
+    },
+    {
+      "zone_id": "Z-03",
+      "grid_row": 2,
+      "grid_col": 0,
+      "centroid_lat": 29.7606254,
+      "centroid_lon": -95.3747112,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -95.37600359680184,
+              29.759497721603612
+            ],
+            [
+              -95.3734187648104,
+              29.75949781755937
+            ],
+            [
+              -95.37341884584843,
+              29.76175314969304
+            ],
+            [
+              -95.37600373572417,
+              29.76175305372856
+            ],
+            [
+              -95.37600359680184,
+              29.759497721603612
+            ]
+          ]
+        ]
+      },
+      "raw_damage": 0.0,
+      "raw_population_sum": 3304.1,
+      "raw_population_exposed": 826.0,
+      "raw_vulnerable_score": 0.0,
+      "accessibility_norm": 0.9769,
+      "flood_fraction": 0.0,
+      "land_reachable": true,
+      "water_required": false,
+      "demand_people": 2,
+      "buildings_count": 3,
+      "persons_detected": 0,
+      "vehicles_detected": 0,
+      "boats_detected": 0,
+      "facilities_nearby": [],
+      "nearest_hospital": {
+        "facility_id": "HOSP-1",
+        "name": "West Metro Trauma Hospital",
+        "facility_type": "hospital",
+        "reachable": true,
+        "road_distance_m": 265.5,
+        "travel_time_min": 0.47,
+        "euclidean_m": 265.0
+      },
+      "factors_normalized": {
+        "damage": 0.0,
+        "population_exposed": 0.0632,
+        "vulnerable_facilities": 0.0,
+        "accessibility": 0.9769
+      },
+      "factor_contributions": {
+        "w1_damage": 0.0,
+        "w2_population_exposed": 0.0158,
+        "w3_vulnerable_facilities": 0.0,
+        "minus_w4_accessibility": -0.1465
+      },
+      "weights": {
+        "w1_damage": 0.4,
+        "w2_population": 0.25,
+        "w3_facilities": 0.2,
+        "w4_accessibility": 0.15
+      },
+      "priority_score": -0.1307,
+      "rank": 16
+    }
+  ],
+  "solver_status": "optimal_or_feasible",
+  "assignments": [
+    {
+      "unit_id": "RESCUE-1",
+      "unit_type": "rescue_team",
+      "capacity": 12,
+      "load_assigned": 9,
+      "water_capable": false,
+      "stops": [
+        {
+          "zone_id": "Z-14",
+          "rank": 7,
+          "priority_score": 0.0957,
+          "demand_served": 8,
+          "centroid_lat": 29.7583702,
+          "centroid_lon": -95.3669567,
+          "land_reachable": true
+        },
+        {
+          "zone_id": "Z-02",
+          "rank": 8,
+          "priority_score": 0.0428,
+          "demand_served": 1,
+          "centroid_lat": 29.7583701,
+          "centroid_lon": -95.3747111,
+          "land_reachable": true
+        }
+      ],
+      "total_distance_m": 3467.9,
+      "total_time_min": 25.78,
+      "max_route_time_min": 180,
+      "segment_ids": [
+        "R-008",
+        "R-021",
+        "R-020",
+        "R-000",
+        "R-001",
+        "R-002",
+        "R-032",
+        "R-032",
+        "R-002",
+        "R-001",
+        "R-000",
+        "R-020",
+        "R-021",
+        "R-008"
+      ],
+      "uses_flooded_segment": false,
+      "polyline_latlon": [
+        [
+          29.760399976727356,
+          -95.37228146095616
+        ],
+        [
+          29.7604,
+          -95.372281
+        ],
+        [
+          29.7604,
+          -95.374763
+        ],
+        [
+          29.758235,
+          -95.374763
+        ],
+        [
+          29.75607,
+          -95.374763
+        ],
+        [
+          29.75607,
+          -95.372281
+        ],
+        [
+          29.75607,
+          -95.3698
+        ],
+        [
+          29.75607,
+          -95.367319
+        ],
+        [
+          29.758235,
+          -95.367319
+        ],
+        [
+          29.7583702,
+          -95.3669567
+        ],
+        [
+          29.7583702,
+          -95.3669567
+        ],
+        [
+          29.758235,
+          -95.367319
+        ],
+        [
+          29.75607,
+          -95.367319
+        ],
+        [
+          29.75607,
+          -95.3698
+        ],
+        [
+          29.75607,
+          -95.372281
+        ],
+        [
+          29.75607,
+          -95.374763
+        ],
+        [
+          29.758235,
+          -95.374763
+        ],
+        [
+          29.7583701,
+          -95.3747111
+        ],
+        [
+          29.7583701,
+          -95.3747111
+        ],
+        [
+          29.758235,
+          -95.374763
+        ],
+        [
+          29.7604,
+          -95.374763
+        ],
+        [
+          29.7604,
+          -95.372281
+        ],
+        [
+          29.760399976727356,
+          -95.37228146095616
+        ]
+      ]
+    },
+    {
+      "unit_id": "BOAT-1",
+      "unit_type": "boat",
+      "capacity": 10,
+      "load_assigned": 8,
+      "water_capable": true,
+      "stops": [
+        {
+          "zone_id": "Z-15",
+          "rank": 1,
+          "priority_score": 0.8425,
+          "demand_served": 8,
+          "centroid_lat": 29.7606255,
+          "centroid_lon": -95.3669567,
+          "land_reachable": false
+        }
+      ],
+      "total_distance_m": 1046.2,
+      "total_time_min": 13.16,
+      "max_route_time_min": 180,
+      "segment_ids": [
+        "R-009",
+        "R-010",
+        "R-010",
+        "R-009"
+      ],
+      "uses_flooded_segment": true,
+      "polyline_latlon": [
+        [
+          29.760399976727356,
+          -95.37228146095616
+        ],
+        [
+          29.7604,
+          -95.372281
+        ],
+        [
+          29.7604,
+          -95.3698
+        ],
+        [
+          29.7604,
+          -95.367319
+        ],
+        [
+          29.7606255,
+          -95.3669567
+        ],
+        [
+          29.7606255,
+          -95.3669567
+        ],
+        [
+          29.7604,
+          -95.367319
+        ],
+        [
+          29.7604,
+          -95.3698
+        ],
+        [
+          29.7604,
+          -95.372281
+        ],
+        [
+          29.760399976727356,
+          -95.37228146095616
+        ]
+      ]
+    },
+    {
+      "unit_id": "SUPPLY-1",
+      "unit_type": "supply_truck",
+      "capacity": 16,
+      "load_assigned": 16,
+      "water_capable": false,
+      "stops": [
+        {
+          "zone_id": "Z-11",
+          "rank": 4,
+          "priority_score": 0.3355,
+          "demand_served": 8,
+          "centroid_lat": 29.7606255,
+          "centroid_lon": -95.3695415,
+          "land_reachable": true
+        },
+        {
+          "zone_id": "Z-12",
+          "rank": 6,
+          "priority_score": 0.1702,
+          "demand_served": 8,
+          "centroid_lat": 29.7628809,
+          "centroid_lon": -95.3695415,
+          "land_reachable": true
+        }
+      ],
+      "total_distance_m": 1116.9,
+      "total_time_min": 21.53,
+      "max_route_time_min": 180,
+      "segment_ids": [
+        "R-009",
+        "R-030",
+        "R-030",
+        "R-009"
+      ],
+      "uses_flooded_segment": false,
+      "polyline_latlon": [
+        [
+          29.760399976727356,
+          -95.37228146095616
+        ],
+        [
+          29.7604,
+          -95.372281
+        ],
+        [
+          29.7604,
+          -95.3698
+        ],
+        [
+          29.7606255,
+          -95.3695415
+        ],
+        [
+          29.7606255,
+          -95.3695415
+        ],
+        [
+          29.7604,
+          -95.3698
+        ],
+        [
+          29.762565,
+          -95.3698
+        ],
+        [
+          29.7628809,
+          -95.3695415
+        ],
+        [
+          29.7628809,
+          -95.3695415
+        ],
+        [
+          29.762565,
+          -95.3698
+        ],
+        [
+          29.7604,
+          -95.3698
+        ],
+        [
+          29.7604,
+          -95.372281
+        ],
+        [
+          29.760399976727356,
+          -95.37228146095616
+        ]
+      ]
+    }
+  ],
+  "unassigned_zones": [
+    "Z-16",
+    "Z-10",
+    "Z-06"
+  ],
+  "total_demand": 57,
+  "total_served": 33,
+  "explanations": [
+    {
+      "zone_id": "Z-15",
+      "rank": 1,
+      "priority_score": 0.8425,
+      "assigned_units": [
+        "BOAT-1"
+      ],
+      "explanation": "Zone Z-15 ranks #1 (Priority=0.843). Primary driver: structural & road damage. Exact score breakdown: +0.400 from damage (norm=1.00), +0.250 from exposed population (norm=1.00, est. 13069 exposed), +0.200 from vulnerable facilities/detections (norm=1.00), and -0.007 accessibility adjustment (norm=0.05, land_reachable=False). Deployment: BOAT-1 (boat, capacity 8/10) dispatched via flood-capable corridor (1046 m, 13.2 min) because land access is blocked.",
+      "uncertainty_flags": [
+        "Building damage assessed via heuristic fallback (no xBD weights loaded).",
+        "UAV detections include aerial heuristic fallback for synthetic scenes.",
+        "Zone isolated from standard road network by SAR-detected flooding; boat/air access required."
+      ]
+    },
+    {
+      "zone_id": "Z-16",
+      "rank": 2,
+      "priority_score": 0.5753,
+      "assigned_units": [],
+      "explanation": "Zone Z-16 ranks #2 (Priority=0.575). Primary driver: structural & road damage. Exact score breakdown: +0.385 from damage (norm=0.96), +0.198 from exposed population (norm=0.79, est. 10354 exposed), +0.000 from vulnerable facilities/detections (norm=0.00), and -0.007 accessibility adjustment (norm=0.05, land_reachable=False). Deployment: No unit assigned in current dispatch wave due to fleet capacity/time limits; flagged for immediate secondary wave.",
+      "uncertainty_flags": [
+        "Building damage assessed via heuristic fallback (no xBD weights loaded).",
+        "UAV detections include aerial heuristic fallback for synthetic scenes.",
+        "Zone isolated from standard road network by SAR-detected flooding; boat/air access required."
+      ]
+    },
+    {
+      "zone_id": "Z-10",
+      "rank": 3,
+      "priority_score": 0.4587,
+      "assigned_units": [],
+      "explanation": "Zone Z-10 ranks #3 (Priority=0.459). Primary driver: structural & road damage. Exact score breakdown: +0.348 from damage (norm=0.87), +0.124 from exposed population (norm=0.50, est. 6501 exposed), +0.000 from vulnerable facilities/detections (norm=0.00), and -0.013 accessibility adjustment (norm=0.09, land_reachable=False). Deployment: No unit assigned in current dispatch wave due to fleet capacity/time limits; flagged for immediate secondary wave.",
+      "uncertainty_flags": [
+        "Building damage assessed via heuristic fallback (no xBD weights loaded).",
+        "UAV detections include aerial heuristic fallback for synthetic scenes.",
+        "Zone isolated from standard road network by SAR-detected flooding; boat/air access required."
+      ]
+    },
+    {
+      "zone_id": "Z-11",
+      "rank": 4,
+      "priority_score": 0.3355,
+      "assigned_units": [
+        "SUPPLY-1"
+      ],
+      "explanation": "Zone Z-11 ranks #4 (Priority=0.336). Primary driver: structural & road damage. Exact score breakdown: +0.213 from damage (norm=0.53), +0.125 from exposed population (norm=0.50, est. 6525 exposed), +0.118 from vulnerable facilities/detections (norm=0.59), and -0.120 accessibility adjustment (norm=0.80, land_reachable=True). Deployment: SUPPLY-1 (supply_truck, capacity 16/16) routed exclusively over clear road segments (1117 m, 21.5 min) avoiding 15 blocked roads.",
+      "uncertainty_flags": [
+        "Building damage assessed via heuristic fallback (no xBD weights loaded).",
+        "UAV detections include aerial heuristic fallback for synthetic scenes."
+      ]
+    },
+    {
+      "zone_id": "Z-06",
+      "rank": 5,
+      "priority_score": 0.321,
+      "assigned_units": [],
+      "explanation": "Zone Z-06 ranks #5 (Priority=0.321). Primary driver: structural & road damage. Exact score breakdown: +0.240 from damage (norm=0.60), +0.093 from exposed population (norm=0.37, est. 4861 exposed), +0.000 from vulnerable facilities/detections (norm=0.00), and -0.013 accessibility adjustment (norm=0.08, land_reachable=False). Deployment: No unit assigned in current dispatch wave due to fleet capacity/time limits; flagged for immediate secondary wave.",
+      "uncertainty_flags": [
+        "Building damage assessed via heuristic fallback (no xBD weights loaded).",
+        "UAV detections include aerial heuristic fallback for synthetic scenes.",
+        "Zone isolated from standard road network by SAR-detected flooding; boat/air access required."
+      ]
+    },
+    {
+      "zone_id": "Z-12",
+      "rank": 6,
+      "priority_score": 0.1702,
+      "assigned_units": [
+        "SUPPLY-1"
+      ],
+      "explanation": "Zone Z-12 ranks #6 (Priority=0.170). Primary driver: structural & road damage. Exact score breakdown: +0.186 from damage (norm=0.46), +0.115 from exposed population (norm=0.46, est. 5996 exposed), +0.000 from vulnerable facilities/detections (norm=0.00), and -0.131 accessibility adjustment (norm=0.87, land_reachable=True). Deployment: SUPPLY-1 (supply_truck, capacity 16/16) routed exclusively over clear road segments (1117 m, 21.5 min) avoiding 15 blocked roads.",
+      "uncertainty_flags": [
+        "Building damage assessed via heuristic fallback (no xBD weights loaded).",
+        "UAV detections include aerial heuristic fallback for synthetic scenes."
+      ]
+    }
+  ],
+  "reasoning_log": [
+    {
+      "agent": "vision_agent",
+      "step": "detect_and_track_uav",
+      "detail": "Processed 60/60 frames (skip=1); produced 148 tracked detections across 6 classes: {'truck': 10, 'car': 32, 'bus': 1, 'boat': 36, 'person': 48, 'building': 21}.",
+      "confidence": 0.779,
+      "warnings": [
+        "YOLOv8 COCO weights yielded 0 overhead matches on synthetic aerial frames; aerial pixel heuristic fallback was activated and paired with ByteTrack."
+      ]
+    },
+    {
+      "agent": "damage_agent",
+      "step": "assess_satellite_and_sar",
+      "detail": "Assessed 48 buildings via heuristic_fallback: {'destroyed': 23, 'no-damage': 25} (10 escalated from t1->t2). SAR Otsu threshold=-17.086 dB flagged 19.7% inundated; road statuses: {'clear': 23, 'blocked': 15, 'flooded': 2}.",
+      "confidence": 0.917,
+      "warnings": [
+        "Damage classification used the clearly-labelled spectral/structural heuristic fallback (no pretrained xBD SiameseUNet checkpoint loaded)."
+      ]
+    },
+    {
+      "agent": "geo_agent",
+      "step": "georeference_and_spatial_queries",
+      "detail": "Georeferenced 148 frame detections -> merged via per-track Kalman & spatial deduplication (4.0 m) into 12 unique physical objects. Identified 15 blocked roads, 2 flooded roads, and computed hospital accessibility for 3 detected persons.",
+      "confidence": 0.88,
+      "warnings": []
+    },
+    {
+      "agent": "priority_agent",
+      "step": "score_and_rank_zones",
+      "detail": "Ranked 16 grid cells using Priority = w1*damage + w2*pop + w3*vuln - w4*access. Top zone Z-15 scored 0.843 (contributions={'w1_damage': 0.4, 'w2_population_exposed': 0.25, 'w3_vulnerable_facilities': 0.2, 'minus_w4_accessibility': -0.0075}, land_reachable=False).",
+      "confidence": 0.9,
+      "warnings": [
+        "4 of the top-5 priority zones are unreachable by standard land vehicles."
+      ]
+    },
+    {
+      "agent": "planner_agent",
+      "step": "ortools_cvrp_dispatch",
+      "detail": "OR-Tools solver status=optimal_or_feasible; dispatched 3 units serving 33/57 priority demand across top zones while avoiding all blocked road segments for land units.",
+      "confidence": 0.78,
+      "warnings": [
+        "Unassigned zones due to capacity/time/reachability constraints: ['Z-16', 'Z-10', 'Z-06']"
+      ]
+    },
+    {
+      "agent": "coordinator_agent",
+      "step": "synthesize_explainable_plan",
+      "detail": "Merged outputs from 5 specialists in mode=rule_based; generated plain-language explanations & uncertainty flags for top 6 zones.",
+      "confidence": 0.9,
+      "warnings": []
+    }
+  ],
+  "artifacts": {
+    "annotated_video": "C:\\Users\\kevin\\.gemini\\antigravity\\scratch\\disasteriq\\outputs\\annotated_uav.mp4",
+    "detections_geojson": "C:\\Users\\kevin\\.gemini\\antigravity\\scratch\\disasteriq\\outputs\\detections.geojson",
+    "detections_csv": "C:\\Users\\kevin\\.gemini\\antigravity\\scratch\\disasteriq\\outputs\\detections.csv",
+    "interactive_map": "C:\\Users\\kevin\\.gemini\\antigravity\\scratch\\disasteriq\\outputs\\map.html",
+    "report_md": "C:\\Users\\kevin\\.gemini\\antigravity\\scratch\\disasteriq\\outputs\\report.md",
+    "report_pdf": "C:\\Users\\kevin\\.gemini\\antigravity\\scratch\\disasteriq\\outputs\\report.pdf"
+  }
+}

@@ -1,0 +1,2773 @@
+{
+  "synthetic": true,
+  "ref_lat": 29.7604,
+  "ref_lon": -95.3698,
+  "frames": [
+    {
+      "frame_index": 0,
+      "timestamp": "2026-12-01T09:00:00.000Z",
+      "objects": [
+        {
+          "track_id": 7,
+          "object_class": "truck",
+          "bbox": [
+            626.4,
+            211.4,
+            681.0,
+            274.0
+          ],
+          "gt_east_m": 18.0,
+          "gt_north_m": -18.0,
+          "gt_lat": 29.76023762,
+          "gt_lon": -95.36961389
+        },
+        {
+          "track_id": 8,
+          "object_class": "bus",
+          "bbox": [
+            29.0,
+            294.6,
+            108.2,
+            381.1
+          ],
+          "gt_east_m": -25.0,
+          "gt_north_m": 28.0,
+          "gt_lat": 29.7606526,
+          "gt_lon": -95.37005849
+        }
+      ]
+    },
+    {
+      "frame_index": 1,
+      "timestamp": "2026-12-01T09:00:00.100Z",
+      "objects": [
+        {
+          "track_id": 6,
+          "object_class": "car",
+          "bbox": [
+            584.6,
+            -19.8,
+            618.7,
+            13.9
+          ],
+          "gt_east_m": 48.22,
+          "gt_north_m": 8.0,
+          "gt_lat": 29.76047217,
+          "gt_lon": -95.36930143
+        },
+        {
+          "track_id": 7,
+          "object_class": "truck",
+          "bbox": [
+            625.9,
+            259.0,
+            681.1,
+            323.2
+          ],
+          "gt_east_m": 18.18,
+          "gt_north_m": -17.98,
+          "gt_lat": 29.7602378,
+          "gt_lon": -95.36961203
+        },
+        {
+          "track_id": 8,
+          "object_class": "bus",
+          "bbox": [
+            21.7,
+            343.0,
+            101.9,
+            431.5
+          ],
+          "gt_east_m": -24.88,
+          "gt_north_m": 28.0,
+          "gt_lat": 29.7606526,
+          "gt_lon": -95.37005725
+        }
+      ]
+    },
+    {
+      "frame_index": 2,
+      "timestamp": "2026-12-01T09:00:00.200Z",
+      "objects": [
+        {
+          "track_id": 6,
+          "object_class": "car",
+          "bbox": [
+            584.7,
+            21.4,
+            619.3,
+            55.9
+          ],
+          "gt_east_m": 48.44,
+          "gt_north_m": 8.0,
+          "gt_lat": 29.76047217,
+          "gt_lon": -95.36929916
+        },
+        {
+          "track_id": 7,
+          "object_class": "truck",
+          "bbox": [
+            625.1,
+            307.4,
+            681.1,
+            373.3
+          ],
+          "gt_east_m": 18.36,
+          "gt_north_m": -17.96,
+          "gt_lat": 29.76023798,
+          "gt_lon": -95.36961017
+        },
+        {
+          "track_id": 8,
+          "object_class": "bus",
+          "bbox": [
+            13.8,
+            392.3,
+            95.1,
+            482.9
+          ],
+          "gt_east_m": -24.76,
+          "gt_north_m": 28.0,
+          "gt_lat": 29.7606526,
+          "gt_lon": -95.370056
+        }
+      ]
+    },
+    {
+      "frame_index": 3,
+      "timestamp": "2026-12-01T09:00:00.300Z",
+      "objects": [
+        {
+          "track_id": 6,
+          "object_class": "car",
+          "bbox": [
+            584.7,
+            63.1,
+            619.6,
+            98.5
+          ],
+          "gt_east_m": 48.66,
+          "gt_north_m": 8.0,
+          "gt_lat": 29.76047217,
+          "gt_lon": -95.36929688
+        },
+        {
+          "track_id": 7,
+          "object_class": "truck",
+          "bbox": [
+            624.0,
+            356.8,
+            680.8,
+            424.4
+          ],
+          "gt_east_m": 18.54,
+          "gt_north_m": -17.94,
+          "gt_lat": 29.76023816,
+          "gt_lon": -95.36960831
+        },
+        {
+          "track_id": 8,
+          "object_class": "bus",
+          "bbox": [
+            5.4,
+            442.5,
+            87.9,
+            535.3
+          ],
+          "gt_east_m": -24.64,
+          "gt_north_m": 28.0,
+          "gt_lat": 29.7606526,
+          "gt_lon": -95.37005476
+        }
+      ]
+    },
+    {
+      "frame_index": 4,
+      "timestamp": "2026-12-01T09:00:00.400Z",
+      "objects": [
+        {
+          "track_id": 6,
+          "object_class": "car",
+          "bbox": [
+            584.4,
+            105.6,
+            619.7,
+            141.8
+          ],
+          "gt_east_m": 48.88,
+          "gt_north_m": 8.0,
+          "gt_lat": 29.76047217,
+          "gt_lon": -95.36929461
+        },
+        {
+          "track_id": 7,
+          "object_class": "truck",
+          "bbox": [
+            622.6,
+            407.3,
+            680.2,
+            476.6
+          ],
+          "gt_east_m": 18.72,
+          "gt_north_m": -17.92,
+          "gt_lat": 29.76023834,
+          "gt_lon": -95.36960645
+        },
+        {
+          "track_id": 8,
+          "object_class": "bus",
+          "bbox": [
+            -3.6,
+            493.6,
+            80.1,
+            588.8
+          ],
+          "gt_east_m": -24.52,
+          "gt_north_m": 28.0,
+          "gt_lat": 29.7606526,
+          "gt_lon": -95.37005352
+        }
+      ]
+    },
+    {
+      "frame_index": 5,
+      "timestamp": "2026-12-01T09:00:00.500Z",
+      "objects": [
+        {
+          "track_id": 6,
+          "object_class": "car",
+          "bbox": [
+            583.8,
+            148.7,
+            619.6,
+            185.9
+          ],
+          "gt_east_m": 49.1,
+          "gt_north_m": 8.0,
+          "gt_lat": 29.76047217,
+          "gt_lon": -95.36929233
+        },
+        {
+          "track_id": 7,
+          "object_class": "truck",
+          "bbox": [
+            620.9,
+            458.7,
+            679.3,
+            530.0
+          ],
+          "gt_east_m": 18.9,
+          "gt_north_m": -17.9,
+          "gt_lat": 29.76023852,
+          "gt_lon": -95.36960459
+        },
+        {
+          "track_id": 8,
+          "object_class": "bus",
+          "bbox": [
+            -13.3,
+            545.8,
+            71.7,
+            643.3
+          ],
+          "gt_east_m": -24.4,
+          "gt_north_m": 28.0,
+          "gt_lat": 29.7606526,
+          "gt_lon": -95.37005228
+        }
+      ]
+    },
+    {
+      "frame_index": 6,
+      "timestamp": "2026-12-01T09:00:00.600Z",
+      "objects": [
+        {
+          "track_id": 6,
+          "object_class": "car",
+          "bbox": [
+            583.0,
+            192.6,
+            619.3,
+            230.7
+          ],
+          "gt_east_m": 49.32,
+          "gt_north_m": 8.0,
+          "gt_lat": 29.76047217,
+          "gt_lon": -95.36929006
+        },
+        {
+          "track_id": 7,
+          "object_class": "truck",
+          "bbox": [
+            618.8,
+            511.3,
+            678.2,
+            584.5
+          ],
+          "gt_east_m": 19.08,
+          "gt_north_m": -17.88,
+          "gt_lat": 29.7602387,
+          "gt_lon": -95.36960272
+        },
+        {
+          "track_id": 8,
+          "object_class": "bus",
+          "bbox": [
+            -23.6,
+            598.9,
+            62.7,
+            699.0
+          ],
+          "gt_east_m": -24.28,
+          "gt_north_m": 28.0,
+          "gt_lat": 29.7606526,
+          "gt_lon": -95.37005104
+        }
+      ]
+    },
+    {
+      "frame_index": 7,
+      "timestamp": "2026-12-01T09:00:00.700Z",
+      "objects": [
+        {
+          "track_id": 6,
+          "object_class": "car",
+          "bbox": [
+            581.9,
+            237.2,
+            618.7,
+            276.4
+          ],
+          "gt_east_m": 49.54,
+          "gt_north_m": 8.0,
+          "gt_lat": 29.76047217,
+          "gt_lon": -95.36928778
+        },
+        {
+          "track_id": 7,
+          "object_class": "truck",
+          "bbox": [
+            616.4,
+            565.0,
+            676.7,
+            640.2
+          ],
+          "gt_east_m": 19.26,
+          "gt_north_m": -17.86,
+          "gt_lat": 29.76023888,
+          "gt_lon": -95.36960086
+        },
+        {
+          "track_id": 8,
+          "object_class": "bus",
+          "bbox": [
+            -34.6,
+            653.2,
+            53.1,
+            755.8
+          ],
+          "gt_east_m": -24.16,
+          "gt_north_m": 28.0,
+          "gt_lat": 29.7606526,
+          "gt_lon": -95.3700498
+        }
+      ]
+    },
+    {
+      "frame_index": 8,
+      "timestamp": "2026-12-01T09:00:00.800Z",
+      "objects": [
+        {
+          "track_id": 6,
+          "object_class": "car",
+          "bbox": [
+            580.5,
+            282.7,
+            617.8,
+            322.8
+          ],
+          "gt_east_m": 49.76,
+          "gt_north_m": 8.0,
+          "gt_lat": 29.76047217,
+          "gt_lon": -95.36928551
+        },
+        {
+          "track_id": 7,
+          "object_class": "truck",
+          "bbox": [
+            613.5,
+            620.0,
+            674.8,
+            697.2
+          ],
+          "gt_east_m": 19.44,
+          "gt_north_m": -17.84,
+          "gt_lat": 29.76023906,
+          "gt_lon": -95.369599
+        },
+        {
+          "track_id": 8,
+          "object_class": "bus",
+          "bbox": [
+            -46.5,
+            708.5,
+            42.7,
+            813.9
+          ],
+          "gt_east_m": -24.04,
+          "gt_north_m": 28.0,
+          "gt_lat": 29.7606526,
+          "gt_lon": -95.37004856
+        }
+      ]
+    },
+    {
+      "frame_index": 9,
+      "timestamp": "2026-12-01T09:00:00.900Z",
+      "objects": [
+        {
+          "track_id": 6,
+          "object_class": "car",
+          "bbox": [
+            578.8,
+            329.0,
+            616.6,
+            370.2
+          ],
+          "gt_east_m": 49.98,
+          "gt_north_m": 8.0,
+          "gt_lat": 29.76047217,
+          "gt_lon": -95.36928324
+        },
+        {
+          "track_id": 7,
+          "object_class": "truck",
+          "bbox": [
+            610.2,
+            676.2,
+            672.5,
+            755.6
+          ],
+          "gt_east_m": 19.62,
+          "gt_north_m": -17.82,
+          "gt_lat": 29.76023924,
+          "gt_lon": -95.36959714
+        }
+      ]
+    },
+    {
+      "frame_index": 10,
+      "timestamp": "2026-12-01T09:00:01.000Z",
+      "objects": [
+        {
+          "track_id": 5,
+          "object_class": "car",
+          "bbox": [
+            1050.0,
+            -3.7,
+            1079.4,
+            27.6
+          ],
+          "gt_east_m": 125.0,
+          "gt_north_m": -12.0,
+          "gt_lat": 29.76029174,
+          "gt_lon": -95.36850757
+        },
+        {
+          "track_id": 6,
+          "object_class": "car",
+          "bbox": [
+            576.7,
+            376.2,
+            615.1,
+            418.5
+          ],
+          "gt_east_m": 50.2,
+          "gt_north_m": 8.0,
+          "gt_lat": 29.76047217,
+          "gt_lon": -95.36928096
+        }
+      ]
+    },
+    {
+      "frame_index": 11,
+      "timestamp": "2026-12-01T09:00:01.100Z",
+      "objects": [
+        {
+          "track_id": 5,
+          "object_class": "car",
+          "bbox": [
+            1054.0,
+            36.5,
+            1083.7,
+            68.6
+          ],
+          "gt_east_m": 125.0,
+          "gt_north_m": -12.0,
+          "gt_lat": 29.76029174,
+          "gt_lon": -95.36850757
+        },
+        {
+          "track_id": 6,
+          "object_class": "car",
+          "bbox": [
+            574.2,
+            424.3,
+            613.1,
+            467.9
+          ],
+          "gt_east_m": 50.42,
+          "gt_north_m": 8.0,
+          "gt_lat": 29.76047217,
+          "gt_lon": -95.36927869
+        }
+      ]
+    },
+    {
+      "frame_index": 12,
+      "timestamp": "2026-12-01T09:00:01.199Z",
+      "objects": [
+        {
+          "track_id": 5,
+          "object_class": "car",
+          "bbox": [
+            1057.9,
+            77.3,
+            1088.1,
+            110.3
+          ],
+          "gt_east_m": 125.0,
+          "gt_north_m": -12.0,
+          "gt_lat": 29.76029174,
+          "gt_lon": -95.36850757
+        },
+        {
+          "track_id": 6,
+          "object_class": "car",
+          "bbox": [
+            571.2,
+            473.4,
+            610.8,
+            518.2
+          ],
+          "gt_east_m": 50.64,
+          "gt_north_m": 8.0,
+          "gt_lat": 29.76047217,
+          "gt_lon": -95.36927641
+        }
+      ]
+    },
+    {
+      "frame_index": 13,
+      "timestamp": "2026-12-01T09:00:01.300Z",
+      "objects": [
+        {
+          "track_id": 5,
+          "object_class": "car",
+          "bbox": [
+            1061.7,
+            118.9,
+            1092.3,
+            152.9
+          ],
+          "gt_east_m": 125.0,
+          "gt_north_m": -12.0,
+          "gt_lat": 29.76029174,
+          "gt_lon": -95.36850757
+        },
+        {
+          "track_id": 6,
+          "object_class": "car",
+          "bbox": [
+            567.8,
+            523.6,
+            608.0,
+            569.7
+          ],
+          "gt_east_m": 50.86,
+          "gt_north_m": 8.0,
+          "gt_lat": 29.76047217,
+          "gt_lon": -95.36927414
+        }
+      ]
+    },
+    {
+      "frame_index": 14,
+      "timestamp": "2026-12-01T09:00:01.399Z",
+      "objects": [
+        {
+          "track_id": 5,
+          "object_class": "car",
+          "bbox": [
+            1065.4,
+            161.4,
+            1096.5,
+            196.3
+          ],
+          "gt_east_m": 125.0,
+          "gt_north_m": -12.0,
+          "gt_lat": 29.76029174,
+          "gt_lon": -95.36850757
+        },
+        {
+          "track_id": 6,
+          "object_class": "car",
+          "bbox": [
+            563.9,
+            574.9,
+            604.8,
+            622.3
+          ],
+          "gt_east_m": 51.08,
+          "gt_north_m": 8.0,
+          "gt_lat": 29.76047217,
+          "gt_lon": -95.36927186
+        }
+      ]
+    },
+    {
+      "frame_index": 15,
+      "timestamp": "2026-12-01T09:00:01.500Z",
+      "objects": [
+        {
+          "track_id": 5,
+          "object_class": "car",
+          "bbox": [
+            1069.0,
+            204.7,
+            1100.6,
+            240.7
+          ],
+          "gt_east_m": 125.0,
+          "gt_north_m": -12.0,
+          "gt_lat": 29.76029174,
+          "gt_lon": -95.36850757
+        },
+        {
+          "track_id": 6,
+          "object_class": "car",
+          "bbox": [
+            559.3,
+            627.3,
+            601.0,
+            676.1
+          ],
+          "gt_east_m": 51.3,
+          "gt_north_m": 8.0,
+          "gt_lat": 29.76047217,
+          "gt_lon": -95.36926959
+        }
+      ]
+    },
+    {
+      "frame_index": 16,
+      "timestamp": "2026-12-01T09:00:01.600Z",
+      "objects": [
+        {
+          "track_id": 5,
+          "object_class": "car",
+          "bbox": [
+            1072.3,
+            248.9,
+            1104.5,
+            286.0
+          ],
+          "gt_east_m": 125.0,
+          "gt_north_m": -12.0,
+          "gt_lat": 29.76029174,
+          "gt_lon": -95.36850757
+        },
+        {
+          "track_id": 6,
+          "object_class": "car",
+          "bbox": [
+            554.2,
+            680.9,
+            596.5,
+            731.1
+          ],
+          "gt_east_m": 51.52,
+          "gt_north_m": 8.0,
+          "gt_lat": 29.76047217,
+          "gt_lon": -95.36926731
+        }
+      ]
+    },
+    {
+      "frame_index": 17,
+      "timestamp": "2026-12-01T09:00:01.700Z",
+      "objects": [
+        {
+          "track_id": 5,
+          "object_class": "car",
+          "bbox": [
+            1075.5,
+            294.2,
+            1108.2,
+            332.4
+          ],
+          "gt_east_m": 125.0,
+          "gt_north_m": -12.0,
+          "gt_lat": 29.76029174,
+          "gt_lon": -95.36850757
+        }
+      ]
+    },
+    {
+      "frame_index": 18,
+      "timestamp": "2026-12-01T09:00:01.800Z",
+      "objects": [
+        {
+          "track_id": 5,
+          "object_class": "car",
+          "bbox": [
+            1078.4,
+            340.5,
+            1111.6,
+            379.9
+          ],
+          "gt_east_m": 125.0,
+          "gt_north_m": -12.0,
+          "gt_lat": 29.76029174,
+          "gt_lon": -95.36850757
+        }
+      ]
+    },
+    {
+      "frame_index": 19,
+      "timestamp": "2026-12-01T09:00:01.899Z",
+      "objects": [
+        {
+          "track_id": 5,
+          "object_class": "car",
+          "bbox": [
+            1081.0,
+            388.0,
+            1114.8,
+            428.6
+          ],
+          "gt_east_m": 125.0,
+          "gt_north_m": -12.0,
+          "gt_lat": 29.76029174,
+          "gt_lon": -95.36850757
+        }
+      ]
+    },
+    {
+      "frame_index": 20,
+      "timestamp": "2026-12-01T09:00:02.000Z",
+      "objects": [
+        {
+          "track_id": 5,
+          "object_class": "car",
+          "bbox": [
+            1083.2,
+            436.6,
+            1117.7,
+            478.6
+          ],
+          "gt_east_m": 125.0,
+          "gt_north_m": -12.0,
+          "gt_lat": 29.76029174,
+          "gt_lon": -95.36850757
+        }
+      ]
+    },
+    {
+      "frame_index": 21,
+      "timestamp": "2026-12-01T09:00:02.100Z",
+      "objects": [
+        {
+          "track_id": 5,
+          "object_class": "car",
+          "bbox": [
+            1085.0,
+            486.5,
+            1120.2,
+            529.8
+          ],
+          "gt_east_m": 125.0,
+          "gt_north_m": -12.0,
+          "gt_lat": 29.76029174,
+          "gt_lon": -95.36850757
+        }
+      ]
+    },
+    {
+      "frame_index": 22,
+      "timestamp": "2026-12-01T09:00:02.200Z",
+      "objects": [
+        {
+          "track_id": 5,
+          "object_class": "car",
+          "bbox": [
+            1086.5,
+            537.7,
+            1122.4,
+            582.5
+          ],
+          "gt_east_m": 125.0,
+          "gt_north_m": -12.0,
+          "gt_lat": 29.76029174,
+          "gt_lon": -95.36850757
+        }
+      ]
+    },
+    {
+      "frame_index": 23,
+      "timestamp": "2026-12-01T09:00:02.299Z",
+      "objects": [
+        {
+          "track_id": 5,
+          "object_class": "car",
+          "bbox": [
+            1087.4,
+            590.3,
+            1124.1,
+            636.6
+          ],
+          "gt_east_m": 125.0,
+          "gt_north_m": -12.0,
+          "gt_lat": 29.76029174,
+          "gt_lon": -95.36850757
+        }
+      ]
+    },
+    {
+      "frame_index": 24,
+      "timestamp": "2026-12-01T09:00:02.399Z",
+      "objects": [
+        {
+          "track_id": 5,
+          "object_class": "car",
+          "bbox": [
+            1087.8,
+            644.4,
+            1125.3,
+            692.2
+          ],
+          "gt_east_m": 125.0,
+          "gt_north_m": -12.0,
+          "gt_lat": 29.76029174,
+          "gt_lon": -95.36850757
+        }
+      ]
+    },
+    {
+      "frame_index": 25,
+      "timestamp": "2026-12-01T09:00:02.500Z",
+      "objects": [
+        {
+          "track_id": 5,
+          "object_class": "car",
+          "bbox": [
+            1087.6,
+            700.0,
+            1125.9,
+            749.4
+          ],
+          "gt_east_m": 125.0,
+          "gt_north_m": -12.0,
+          "gt_lat": 29.76029174,
+          "gt_lon": -95.36850757
+        }
+      ]
+    },
+    {
+      "frame_index": 26,
+      "timestamp": "2026-12-01T09:00:02.600Z",
+      "objects": []
+    },
+    {
+      "frame_index": 27,
+      "timestamp": "2026-12-01T09:00:02.700Z",
+      "objects": []
+    },
+    {
+      "frame_index": 28,
+      "timestamp": "2026-12-01T09:00:02.799Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1028.1,
+            -2.5,
+            1064.3,
+            32.4
+          ],
+          "gt_east_m": 213.92,
+          "gt_north_m": 46.4,
+          "gt_lat": 29.76081857,
+          "gt_lon": -95.36758818
+        },
+        {
+          "track_id": 3,
+          "object_class": "person",
+          "bbox": [
+            696.0,
+            10.0,
+            710.8,
+            32.0
+          ],
+          "gt_east_m": 185.28,
+          "gt_north_m": 82.0,
+          "gt_lat": 29.76113974,
+          "gt_lon": -95.3678843
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            247.3,
+            -175.9,
+            479.3,
+            9.6
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 29,
+      "timestamp": "2026-12-01T09:00:02.899Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1030.8,
+            29.5,
+            1067.7,
+            65.5
+          ],
+          "gt_east_m": 214.06,
+          "gt_north_m": 46.45,
+          "gt_lat": 29.76081902,
+          "gt_lon": -95.36758673
+        },
+        {
+          "track_id": 3,
+          "object_class": "person",
+          "bbox": [
+            693.4,
+            42.4,
+            708.5,
+            64.4
+          ],
+          "gt_east_m": 185.29,
+          "gt_north_m": 82.0,
+          "gt_lat": 29.76113974,
+          "gt_lon": -95.36788419
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            698.7,
+            -6.0,
+            713.5,
+            16.0
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.29,
+          "gt_lat": 29.76117844,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            238.5,
+            -151.2,
+            473.9,
+            39.7
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 30,
+      "timestamp": "2026-12-01T09:00:03.000Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1033.2,
+            62.1,
+            1070.7,
+            99.2
+          ],
+          "gt_east_m": 214.2,
+          "gt_north_m": 46.5,
+          "gt_lat": 29.76081947,
+          "gt_lon": -95.36758529
+        },
+        {
+          "track_id": 3,
+          "object_class": "person",
+          "bbox": [
+            690.4,
+            75.4,
+            705.7,
+            97.4
+          ],
+          "gt_east_m": 185.3,
+          "gt_north_m": 82.0,
+          "gt_lat": 29.76113974,
+          "gt_lon": -95.36788409
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            696.1,
+            25.5,
+            711.0,
+            47.5
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.3,
+          "gt_lat": 29.76117853,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            229.0,
+            -126.3,
+            468.0,
+            70.2
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 31,
+      "timestamp": "2026-12-01T09:00:03.100Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1035.2,
+            95.4,
+            1073.5,
+            133.6
+          ],
+          "gt_east_m": 214.34,
+          "gt_north_m": 46.55,
+          "gt_lat": 29.76081992,
+          "gt_lon": -95.36758384
+        },
+        {
+          "track_id": 3,
+          "object_class": "person",
+          "bbox": [
+            686.8,
+            109.1,
+            702.4,
+            131.1
+          ],
+          "gt_east_m": 185.31,
+          "gt_north_m": 82.0,
+          "gt_lat": 29.76113974,
+          "gt_lon": -95.36788399
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            692.9,
+            57.7,
+            708.1,
+            79.7
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.31,
+          "gt_lat": 29.76117862,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            218.8,
+            -101.1,
+            461.4,
+            101.3
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 32,
+      "timestamp": "2026-12-01T09:00:03.200Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1036.9,
+            129.4,
+            1075.9,
+            168.8
+          ],
+          "gt_east_m": 214.48,
+          "gt_north_m": 46.6,
+          "gt_lat": 29.76082038,
+          "gt_lon": -95.36758239
+        },
+        {
+          "track_id": 3,
+          "object_class": "person",
+          "bbox": [
+            682.6,
+            143.5,
+            698.5,
+            165.5
+          ],
+          "gt_east_m": 185.32,
+          "gt_north_m": 82.0,
+          "gt_lat": 29.76113974,
+          "gt_lon": -95.36788388
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            689.2,
+            90.5,
+            704.6,
+            112.5
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.32,
+          "gt_lat": 29.76117871,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            207.8,
+            -75.5,
+            454.2,
+            133.0
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 33,
+      "timestamp": "2026-12-01T09:00:03.299Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1038.2,
+            164.2,
+            1078.0,
+            204.7
+          ],
+          "gt_east_m": 214.62,
+          "gt_north_m": 46.65,
+          "gt_lat": 29.76082083,
+          "gt_lon": -95.36758094
+        },
+        {
+          "track_id": 3,
+          "object_class": "person",
+          "bbox": [
+            677.9,
+            178.7,
+            694.0,
+            200.7
+          ],
+          "gt_east_m": 185.33,
+          "gt_north_m": 82.0,
+          "gt_lat": 29.76113974,
+          "gt_lon": -95.36788378
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            684.9,
+            124.1,
+            700.5,
+            146.1
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.33,
+          "gt_lat": 29.7611788,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            196.0,
+            -49.5,
+            446.2,
+            165.3
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 34,
+      "timestamp": "2026-12-01T09:00:03.399Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1039.1,
+            199.7,
+            1079.6,
+            241.6
+          ],
+          "gt_east_m": 214.76,
+          "gt_north_m": 46.7,
+          "gt_lat": 29.76082128,
+          "gt_lon": -95.3675795
+        },
+        {
+          "track_id": 3,
+          "object_class": "person",
+          "bbox": [
+            672.5,
+            214.7,
+            688.9,
+            236.7
+          ],
+          "gt_east_m": 185.34,
+          "gt_north_m": 82.0,
+          "gt_lat": 29.76113974,
+          "gt_lon": -95.36788368
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            679.9,
+            158.3,
+            695.9,
+            180.3
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.34,
+          "gt_lat": 29.76117889,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            183.4,
+            -23.0,
+            437.6,
+            198.4
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 35,
+      "timestamp": "2026-12-01T09:00:03.500Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1039.5,
+            236.1,
+            1080.9,
+            279.3
+          ],
+          "gt_east_m": 214.9,
+          "gt_north_m": 46.75,
+          "gt_lat": 29.76082173,
+          "gt_lon": -95.36757805
+        },
+        {
+          "track_id": 3,
+          "object_class": "person",
+          "bbox": [
+            666.5,
+            251.6,
+            683.1,
+            273.6
+          ],
+          "gt_east_m": 185.35,
+          "gt_north_m": 82.0,
+          "gt_lat": 29.76113974,
+          "gt_lon": -95.36788357
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            674.4,
+            193.5,
+            690.6,
+            215.5
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.35,
+          "gt_lat": 29.76117898,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            170.0,
+            3.9,
+            428.3,
+            232.2
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 36,
+      "timestamp": "2026-12-01T09:00:03.600Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1039.4,
+            273.3,
+            1081.7,
+            317.9
+          ],
+          "gt_east_m": 215.04,
+          "gt_north_m": 46.8,
+          "gt_lat": 29.76082218,
+          "gt_lon": -95.3675766
+        },
+        {
+          "track_id": 3,
+          "object_class": "person",
+          "bbox": [
+            659.8,
+            289.5,
+            676.7,
+            311.5
+          ],
+          "gt_east_m": 185.36,
+          "gt_north_m": 82.0,
+          "gt_lat": 29.76113974,
+          "gt_lon": -95.36788347
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            668.2,
+            229.4,
+            684.8,
+            251.4
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.36,
+          "gt_lat": 29.76117907,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            155.7,
+            31.5,
+            418.2,
+            266.8
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 37,
+      "timestamp": "2026-12-01T09:00:03.700Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1038.9,
+            311.5,
+            1082.1,
+            357.5
+          ],
+          "gt_east_m": 215.18,
+          "gt_north_m": 46.85,
+          "gt_lat": 29.76082263,
+          "gt_lon": -95.36757515
+        },
+        {
+          "track_id": 3,
+          "object_class": "person",
+          "bbox": [
+            652.4,
+            328.3,
+            669.6,
+            350.3
+          ],
+          "gt_east_m": 185.37,
+          "gt_north_m": 82.0,
+          "gt_lat": 29.76113974,
+          "gt_lon": -95.36788337
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            661.4,
+            266.3,
+            678.2,
+            288.3
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.37,
+          "gt_lat": 29.76117916,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            140.5,
+            59.6,
+            407.3,
+            302.2
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 38,
+      "timestamp": "2026-12-01T09:00:03.799Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1037.8,
+            350.8,
+            1082.0,
+            398.2
+          ],
+          "gt_east_m": 215.32,
+          "gt_north_m": 46.9,
+          "gt_lat": 29.76082308,
+          "gt_lon": -95.36757371
+        },
+        {
+          "track_id": 3,
+          "object_class": "person",
+          "bbox": [
+            644.2,
+            368.2,
+            661.8,
+            390.2
+          ],
+          "gt_east_m": 185.38,
+          "gt_north_m": 82.0,
+          "gt_lat": 29.76113974,
+          "gt_lon": -95.36788326
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            653.8,
+            304.2,
+            670.9,
+            326.2
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.38,
+          "gt_lat": 29.76117925,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            124.5,
+            88.4,
+            395.6,
+            338.6
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 39,
+      "timestamp": "2026-12-01T09:00:03.899Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1036.2,
+            391.0,
+            1081.3,
+            440.0
+          ],
+          "gt_east_m": 215.46,
+          "gt_north_m": 46.95,
+          "gt_lat": 29.76082353,
+          "gt_lon": -95.36757226
+        },
+        {
+          "track_id": 3,
+          "object_class": "person",
+          "bbox": [
+            635.4,
+            409.2,
+            653.2,
+            431.2
+          ],
+          "gt_east_m": 185.39,
+          "gt_north_m": 82.0,
+          "gt_lat": 29.76113974,
+          "gt_lon": -95.36788316
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            645.6,
+            343.1,
+            663.0,
+            365.1
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.39,
+          "gt_lat": 29.76117934,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            107.6,
+            117.9,
+            383.1,
+            375.9
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 40,
+      "timestamp": "2026-12-01T09:00:04.000Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1034.1,
+            432.4,
+            1080.2,
+            483.0
+          ],
+          "gt_east_m": 215.6,
+          "gt_north_m": 47.0,
+          "gt_lat": 29.76082398,
+          "gt_lon": -95.36757081
+        },
+        {
+          "track_id": 3,
+          "object_class": "person",
+          "bbox": [
+            625.8,
+            451.3,
+            643.9,
+            473.3
+          ],
+          "gt_east_m": 185.4,
+          "gt_north_m": 82.0,
+          "gt_lat": 29.76113974,
+          "gt_lon": -95.36788306
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            636.6,
+            383.2,
+            654.3,
+            405.2
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.4,
+          "gt_lat": 29.76117943,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            89.8,
+            148.2,
+            369.8,
+            414.3
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 41,
+      "timestamp": "2026-12-01T09:00:04.099Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1031.4,
+            474.9,
+            1078.5,
+            527.2
+          ],
+          "gt_east_m": 215.74,
+          "gt_north_m": 47.05,
+          "gt_lat": 29.76082443,
+          "gt_lon": -95.36756936
+        },
+        {
+          "track_id": 3,
+          "object_class": "person",
+          "bbox": [
+            615.4,
+            494.7,
+            633.9,
+            516.7
+          ],
+          "gt_east_m": 185.41,
+          "gt_north_m": 82.0,
+          "gt_lat": 29.76113974,
+          "gt_lon": -95.36788295
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            626.9,
+            424.3,
+            644.9,
+            446.3
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.41,
+          "gt_lat": 29.76117952,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            71.1,
+            179.4,
+            355.7,
+            453.7
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 42,
+      "timestamp": "2026-12-01T09:00:04.200Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1028.1,
+            518.7,
+            1076.3,
+            572.6
+          ],
+          "gt_east_m": 215.88,
+          "gt_north_m": 47.1,
+          "gt_lat": 29.76082489,
+          "gt_lon": -95.36756792
+        },
+        {
+          "track_id": 3,
+          "object_class": "person",
+          "bbox": [
+            604.3,
+            539.3,
+            623.1,
+            561.3
+          ],
+          "gt_east_m": 185.42,
+          "gt_north_m": 82.0,
+          "gt_lat": 29.76113974,
+          "gt_lon": -95.36788285
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            616.4,
+            466.7,
+            634.8,
+            488.7
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.42,
+          "gt_lat": 29.76117961,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            51.5,
+            211.4,
+            340.8,
+            494.2
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 43,
+      "timestamp": "2026-12-01T09:00:04.299Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1024.1,
+            563.7,
+            1073.4,
+            619.4
+          ],
+          "gt_east_m": 216.02,
+          "gt_north_m": 47.15,
+          "gt_lat": 29.76082534,
+          "gt_lon": -95.36756647
+        },
+        {
+          "track_id": 2,
+          "object_class": "boat",
+          "bbox": [
+            839.0,
+            -9.8,
+            877.8,
+            23.8
+          ],
+          "gt_east_m": 261.56,
+          "gt_north_m": 108.87,
+          "gt_lat": 29.76138212,
+          "gt_lon": -95.36709559
+        },
+        {
+          "track_id": 3,
+          "object_class": "person",
+          "bbox": [
+            592.3,
+            585.3,
+            611.5,
+            607.3
+          ],
+          "gt_east_m": 185.43,
+          "gt_north_m": 82.0,
+          "gt_lat": 29.76113974,
+          "gt_lon": -95.36788275
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            605.1,
+            510.3,
+            623.8,
+            532.3
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.43,
+          "gt_lat": 29.7611797,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            31.0,
+            244.4,
+            325.0,
+            535.9
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 44,
+      "timestamp": "2026-12-01T09:00:04.400Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1019.6,
+            610.0,
+            1070.0,
+            667.5
+          ],
+          "gt_east_m": 216.16,
+          "gt_north_m": 47.2,
+          "gt_lat": 29.76082579,
+          "gt_lon": -95.36756502
+        },
+        {
+          "track_id": 2,
+          "object_class": "boat",
+          "bbox": [
+            834.4,
+            18.1,
+            874.0,
+            52.7
+          ],
+          "gt_east_m": 261.48,
+          "gt_north_m": 108.96,
+          "gt_lat": 29.76138294,
+          "gt_lon": -95.36709642
+        },
+        {
+          "track_id": 3,
+          "object_class": "person",
+          "bbox": [
+            579.6,
+            632.6,
+            599.1,
+            654.6
+          ],
+          "gt_east_m": 185.44,
+          "gt_north_m": 82.0,
+          "gt_lat": 29.76113974,
+          "gt_lon": -95.36788264
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            593.1,
+            555.2,
+            612.1,
+            577.2
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.44,
+          "gt_lat": 29.76117979,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            9.6,
+            278.5,
+            308.3,
+            578.9
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 45,
+      "timestamp": "2026-12-01T09:00:04.500Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1014.3,
+            657.7,
+            1065.9,
+            717.0
+          ],
+          "gt_east_m": 216.3,
+          "gt_north_m": 47.25,
+          "gt_lat": 29.76082624,
+          "gt_lon": -95.36756357
+        },
+        {
+          "track_id": 2,
+          "object_class": "boat",
+          "bbox": [
+            829.2,
+            46.7,
+            869.6,
+            82.5
+          ],
+          "gt_east_m": 261.4,
+          "gt_north_m": 109.05,
+          "gt_lat": 29.76138375,
+          "gt_lon": -95.36709725
+        },
+        {
+          "track_id": 3,
+          "object_class": "person",
+          "bbox": [
+            566.0,
+            681.3,
+            585.9,
+            703.3
+          ],
+          "gt_east_m": 185.45,
+          "gt_north_m": 82.0,
+          "gt_lat": 29.76113974,
+          "gt_lon": -95.36788254
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            580.2,
+            601.5,
+            599.6,
+            623.5
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.45,
+          "gt_lat": 29.76117988,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            -12.6,
+            313.5,
+            290.9,
+            623.0
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 46,
+      "timestamp": "2026-12-01T09:00:04.599Z",
+      "objects": [
+        {
+          "track_id": 1,
+          "object_class": "boat",
+          "bbox": [
+            1008.4,
+            706.8,
+            1061.1,
+            768.0
+          ],
+          "gt_east_m": 216.44,
+          "gt_north_m": 47.3,
+          "gt_lat": 29.76082669,
+          "gt_lon": -95.36756213
+        },
+        {
+          "track_id": 2,
+          "object_class": "boat",
+          "bbox": [
+            823.4,
+            76.3,
+            864.7,
+            113.2
+          ],
+          "gt_east_m": 261.32,
+          "gt_north_m": 109.14,
+          "gt_lat": 29.76138456,
+          "gt_lon": -95.36709808
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            566.6,
+            649.2,
+            586.3,
+            671.2
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.46,
+          "gt_lat": 29.76117997,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            -35.8,
+            349.7,
+            272.5,
+            668.5
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 47,
+      "timestamp": "2026-12-01T09:00:04.700Z",
+      "objects": [
+        {
+          "track_id": 2,
+          "object_class": "boat",
+          "bbox": [
+            817.0,
+            106.7,
+            859.2,
+            144.9
+          ],
+          "gt_east_m": 261.24,
+          "gt_north_m": 109.23,
+          "gt_lat": 29.76138537,
+          "gt_lon": -95.3670989
+        },
+        {
+          "track_id": 4,
+          "object_class": "person",
+          "bbox": [
+            552.2,
+            698.3,
+            572.2,
+            720.3
+          ],
+          "gt_east_m": 192.0,
+          "gt_north_m": 86.47,
+          "gt_lat": 29.76118006,
+          "gt_lon": -95.36781482
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            -59.9,
+            387.0,
+            253.4,
+            715.4
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 48,
+      "timestamp": "2026-12-01T09:00:04.799Z",
+      "objects": [
+        {
+          "track_id": 2,
+          "object_class": "boat",
+          "bbox": [
+            809.9,
+            138.2,
+            853.1,
+            177.5
+          ],
+          "gt_east_m": 261.16,
+          "gt_north_m": 109.32,
+          "gt_lat": 29.76138618,
+          "gt_lon": -95.36709973
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            -84.9,
+            425.4,
+            233.4,
+            763.6
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        }
+      ]
+    },
+    {
+      "frame_index": 49,
+      "timestamp": "2026-12-01T09:00:04.900Z",
+      "objects": [
+        {
+          "track_id": 2,
+          "object_class": "boat",
+          "bbox": [
+            802.3,
+            170.7,
+            846.3,
+            211.3
+          ],
+          "gt_east_m": 261.08,
+          "gt_north_m": 109.41,
+          "gt_lat": 29.761387,
+          "gt_lon": -95.36710056
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            -110.7,
+            465.0,
+            212.6,
+            813.2
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        },
+        {
+          "track_id": 11,
+          "object_class": "person",
+          "bbox": [
+            689.1,
+            2.0,
+            706.0,
+            24.0
+          ],
+          "gt_east_m": 270.0,
+          "gt_north_m": 138.0,
+          "gt_lat": 29.76164491,
+          "gt_lon": -95.36700832
+        }
+      ]
+    },
+    {
+      "frame_index": 50,
+      "timestamp": "2026-12-01T09:00:05.000Z",
+      "objects": [
+        {
+          "track_id": 2,
+          "object_class": "boat",
+          "bbox": [
+            793.9,
+            204.3,
+            838.9,
+            246.2
+          ],
+          "gt_east_m": 261.0,
+          "gt_north_m": 109.5,
+          "gt_lat": 29.76138781,
+          "gt_lon": -95.36710138
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            -137.5,
+            505.9,
+            190.9,
+            864.3
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        },
+        {
+          "track_id": 10,
+          "object_class": "building",
+          "bbox": [
+            570.4,
+            -204.9,
+            841.2,
+            19.4
+          ],
+          "gt_east_m": 275.0,
+          "gt_north_m": 140.0,
+          "gt_lat": 29.76166296,
+          "gt_lon": -95.36695662
+        },
+        {
+          "track_id": 11,
+          "object_class": "person",
+          "bbox": [
+            681.3,
+            30.5,
+            698.5,
+            52.5
+          ],
+          "gt_east_m": 270.0,
+          "gt_north_m": 138.0,
+          "gt_lat": 29.76164491,
+          "gt_lon": -95.36700832
+        }
+      ]
+    },
+    {
+      "frame_index": 51,
+      "timestamp": "2026-12-01T09:00:05.099Z",
+      "objects": [
+        {
+          "track_id": 2,
+          "object_class": "boat",
+          "bbox": [
+            784.9,
+            239.0,
+            830.9,
+            282.4
+          ],
+          "gt_east_m": 260.92,
+          "gt_north_m": 109.59,
+          "gt_lat": 29.76138862,
+          "gt_lon": -95.36710221
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            -165.2,
+            547.9,
+            168.5,
+            916.8
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        },
+        {
+          "track_id": 10,
+          "object_class": "building",
+          "bbox": [
+            560.2,
+            -183.8,
+            836.0,
+            47.8
+          ],
+          "gt_east_m": 275.0,
+          "gt_north_m": 140.0,
+          "gt_lat": 29.76166296,
+          "gt_lon": -95.36695662
+        },
+        {
+          "track_id": 11,
+          "object_class": "person",
+          "bbox": [
+            672.9,
+            60.0,
+            690.4,
+            82.0
+          ],
+          "gt_east_m": 270.0,
+          "gt_north_m": 138.0,
+          "gt_lat": 29.76164491,
+          "gt_lon": -95.36700832
+        }
+      ]
+    },
+    {
+      "frame_index": 52,
+      "timestamp": "2026-12-01T09:00:05.200Z",
+      "objects": [
+        {
+          "track_id": 2,
+          "object_class": "boat",
+          "bbox": [
+            775.2,
+            275.0,
+            822.2,
+            319.8
+          ],
+          "gt_east_m": 260.84,
+          "gt_north_m": 109.68,
+          "gt_lat": 29.76138943,
+          "gt_lon": -95.36710304
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            -193.9,
+            591.0,
+            145.2,
+            970.9
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        },
+        {
+          "track_id": 10,
+          "object_class": "building",
+          "bbox": [
+            549.3,
+            -161.9,
+            830.2,
+            77.2
+          ],
+          "gt_east_m": 275.0,
+          "gt_north_m": 140.0,
+          "gt_lat": 29.76166296,
+          "gt_lon": -95.36695662
+        },
+        {
+          "track_id": 11,
+          "object_class": "person",
+          "bbox": [
+            663.8,
+            90.5,
+            681.6,
+            112.5
+          ],
+          "gt_east_m": 270.0,
+          "gt_north_m": 138.0,
+          "gt_lat": 29.76164491,
+          "gt_lon": -95.36700832
+        }
+      ]
+    },
+    {
+      "frame_index": 53,
+      "timestamp": "2026-12-01T09:00:05.299Z",
+      "objects": [
+        {
+          "track_id": 2,
+          "object_class": "boat",
+          "bbox": [
+            764.8,
+            312.3,
+            812.8,
+            358.5
+          ],
+          "gt_east_m": 260.76,
+          "gt_north_m": 109.77,
+          "gt_lat": 29.76139024,
+          "gt_lon": -95.36710387
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            -223.6,
+            635.3,
+            121.1,
+            1026.6
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        },
+        {
+          "track_id": 10,
+          "object_class": "building",
+          "bbox": [
+            537.7,
+            -139.2,
+            823.8,
+            107.8
+          ],
+          "gt_east_m": 275.0,
+          "gt_north_m": 140.0,
+          "gt_lat": 29.76166296,
+          "gt_lon": -95.36695662
+        },
+        {
+          "track_id": 11,
+          "object_class": "person",
+          "bbox": [
+            654.1,
+            122.2,
+            672.3,
+            144.2
+          ],
+          "gt_east_m": 270.0,
+          "gt_north_m": 138.0,
+          "gt_lat": 29.76164491,
+          "gt_lon": -95.36700832
+        }
+      ]
+    },
+    {
+      "frame_index": 54,
+      "timestamp": "2026-12-01T09:00:05.400Z",
+      "objects": [
+        {
+          "track_id": 2,
+          "object_class": "boat",
+          "bbox": [
+            753.7,
+            350.9,
+            802.7,
+            398.5
+          ],
+          "gt_east_m": 260.68,
+          "gt_north_m": 109.86,
+          "gt_lat": 29.76139106,
+          "gt_lon": -95.36710469
+        },
+        {
+          "track_id": 9,
+          "object_class": "building",
+          "bbox": [
+            -254.3,
+            680.5,
+            96.2,
+            1083.9
+          ],
+          "gt_east_m": 160.0,
+          "gt_north_m": 120.0,
+          "gt_lat": 29.76148255,
+          "gt_lon": -95.36814567
+        },
+        {
+          "track_id": 10,
+          "object_class": "building",
+          "bbox": [
+            525.5,
+            -115.6,
+            816.8,
+            139.5
+          ],
+          "gt_east_m": 275.0,
+          "gt_north_m": 140.0,
+          "gt_lat": 29.76166296,
+          "gt_lon": -95.36695662
+        },
+        {
+          "track_id": 11,
+          "object_class": "person",
+          "bbox": [
+            643.7,
+            155.1,
+            662.2,
+            177.1
+          ],
+          "gt_east_m": 270.0,
+          "gt_north_m": 138.0,
+          "gt_lat": 29.76164491,
+          "gt_lon": -95.36700832
+        }
+      ]
+    },
+    {
+      "frame_index": 55,
+      "timestamp": "2026-12-01T09:00:05.500Z",
+      "objects": [
+        {
+          "track_id": 2,
+          "object_class": "boat",
+          "bbox": [
+            741.8,
+            390.9,
+            791.8,
+            440.0
+          ],
+          "gt_east_m": 260.6,
+          "gt_north_m": 109.95,
+          "gt_lat": 29.76139187,
+          "gt_lon": -95.36710552
+        },
+        {
+          "track_id": 10,
+          "object_class": "building",
+          "bbox": [
+            512.6,
+            -91.0,
+            809.3,
+            172.3
+          ],
+          "gt_east_m": 275.0,
+          "gt_north_m": 140.0,
+          "gt_lat": 29.76166296,
+          "gt_lon": -95.36695662
+        },
+        {
+          "track_id": 11,
+          "object_class": "person",
+          "bbox": [
+            632.7,
+            189.1,
+            651.5,
+            211.1
+          ],
+          "gt_east_m": 270.0,
+          "gt_north_m": 138.0,
+          "gt_lat": 29.76164491,
+          "gt_lon": -95.36700832
+        }
+      ]
+    },
+    {
+      "frame_index": 56,
+      "timestamp": "2026-12-01T09:00:05.599Z",
+      "objects": [
+        {
+          "track_id": 2,
+          "object_class": "boat",
+          "bbox": [
+            729.2,
+            432.4,
+            780.2,
+            483.0
+          ],
+          "gt_east_m": 260.52,
+          "gt_north_m": 110.04,
+          "gt_lat": 29.76139268,
+          "gt_lon": -95.36710635
+        },
+        {
+          "track_id": 10,
+          "object_class": "building",
+          "bbox": [
+            499.0,
+            -65.4,
+            801.1,
+            206.5
+          ],
+          "gt_east_m": 275.0,
+          "gt_north_m": 140.0,
+          "gt_lat": 29.76166296,
+          "gt_lon": -95.36695662
+        },
+        {
+          "track_id": 11,
+          "object_class": "person",
+          "bbox": [
+            621.0,
+            224.5,
+            640.2,
+            246.5
+          ],
+          "gt_east_m": 270.0,
+          "gt_north_m": 138.0,
+          "gt_lat": 29.76164491,
+          "gt_lon": -95.36700832
+        }
+      ]
+    },
+    {
+      "frame_index": 57,
+      "timestamp": "2026-12-01T09:00:05.700Z",
+      "objects": [
+        {
+          "track_id": 2,
+          "object_class": "boat",
+          "bbox": [
+            715.7,
+            475.3,
+            767.9,
+            527.5
+          ],
+          "gt_east_m": 260.44,
+          "gt_north_m": 110.13,
+          "gt_lat": 29.76139349,
+          "gt_lon": -95.36710717
+        },
+        {
+          "track_id": 10,
+          "object_class": "building",
+          "bbox": [
+            484.6,
+            -38.7,
+            792.2,
+            241.9
+          ],
+          "gt_east_m": 275.0,
+          "gt_north_m": 140.0,
+          "gt_lat": 29.76166296,
+          "gt_lon": -95.36695662
+        },
+        {
+          "track_id": 11,
+          "object_class": "person",
+          "bbox": [
+            608.6,
+            261.2,
+            628.1,
+            283.2
+          ],
+          "gt_east_m": 270.0,
+          "gt_north_m": 138.0,
+          "gt_lat": 29.76164491,
+          "gt_lon": -95.36700832
+        }
+      ]
+    },
+    {
+      "frame_index": 58,
+      "timestamp": "2026-12-01T09:00:05.799Z",
+      "objects": [
+        {
+          "track_id": 2,
+          "object_class": "boat",
+          "bbox": [
+            701.5,
+            519.7,
+            754.7,
+            573.4
+          ],
+          "gt_east_m": 260.36,
+          "gt_north_m": 110.22,
+          "gt_lat": 29.7613943,
+          "gt_lon": -95.367108
+        },
+        {
+          "track_id": 10,
+          "object_class": "building",
+          "bbox": [
+            469.6,
+            -10.9,
+            782.7,
+            278.7
+          ],
+          "gt_east_m": 275.0,
+          "gt_north_m": 140.0,
+          "gt_lat": 29.76166296,
+          "gt_lon": -95.36695662
+        },
+        {
+          "track_id": 11,
+          "object_class": "person",
+          "bbox": [
+            595.6,
+            299.3,
+            615.4,
+            321.3
+          ],
+          "gt_east_m": 270.0,
+          "gt_north_m": 138.0,
+          "gt_lat": 29.76164491,
+          "gt_lon": -95.36700832
+        }
+      ]
+    },
+    {
+      "frame_index": 59,
+      "timestamp": "2026-12-01T09:00:05.900Z",
+      "objects": [
+        {
+          "track_id": 2,
+          "object_class": "boat",
+          "bbox": [
+            686.4,
+            565.6,
+            740.7,
+            621.0
+          ],
+          "gt_east_m": 260.28,
+          "gt_north_m": 110.31,
+          "gt_lat": 29.76139512,
+          "gt_lon": -95.36710883
+        },
+        {
+          "track_id": 10,
+          "object_class": "building",
+          "bbox": [
+            453.8,
+            18.2,
+            772.6,
+            316.9
+          ],
+          "gt_east_m": 275.0,
+          "gt_north_m": 140.0,
+          "gt_lat": 29.76166296,
+          "gt_lon": -95.36695662
+        },
+        {
+          "track_id": 11,
+          "object_class": "person",
+          "bbox": [
+            581.7,
+            338.7,
+            601.9,
+            360.7
+          ],
+          "gt_east_m": 270.0,
+          "gt_north_m": 138.0,
+          "gt_lat": 29.76164491,
+          "gt_lon": -95.36700832
+        }
+      ]
+    }
+  ]
+}

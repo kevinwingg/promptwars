@@ -1,0 +1,100 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "facility_id": "HOSP-1",
+        "name": "West Metro Trauma Hospital",
+        "facility_type": "hospital",
+        "capacity": 250,
+        "is_depot": true,
+        "vulnerability_weight": 1.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.37476281521343,
+          29.758234787637157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facility_id": "HOSP-2",
+        "name": "Eastside Urgent Care",
+        "facility_type": "hospital",
+        "capacity": 80,
+        "is_depot": false,
+        "vulnerability_weight": 1.0,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36731843234736,
+          29.764730213150266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facility_id": "SHELTER-1",
+        "name": "Central High School Shelter",
+        "facility_type": "shelter",
+        "capacity": 400,
+        "is_depot": false,
+        "vulnerability_weight": 0.7,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.37228151430324,
+          29.762565095296527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facility_id": "SHELTER-2",
+        "name": "Bayou Community Shelter",
+        "facility_type": "shelter",
+        "capacity": 220,
+        "is_depot": false,
+        "vulnerability_weight": 0.7,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.36483718478658,
+          29.75823478763716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facility_id": "FIRE-1",
+        "name": "Central Fire & Rescue Depot",
+        "facility_type": "fire_station",
+        "capacity": 60,
+        "is_depot": true,
+        "vulnerability_weight": 0.7,
+        "synthetic": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.37228146095616,
+          29.760399976727356
+        ]
+      }
+    }
+  ]
+}
